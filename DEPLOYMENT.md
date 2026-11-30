@@ -599,3 +599,13 @@ publishes on Jan 1 / Apr 1 / Jul 1 / Oct 1. The evidence above is consistent wit
 being wrong, or with these particular series simply not moving between releases. Nothing here
 distinguishes the two. If the Oct-1 scrape also returns identical data, the boundary assumption
 itself — not the scraper — is what needs revisiting.
+
+**Second data point (2026-11-30, quick 261130-rej):** another full local scrape (exit 0,
+346/346) after the Jul-1 and Oct-1 boundaries. All 346 commune files: crime core identical.
+National/regional files: only float summation noise (~1e-15 relative) and the order of the
+unranked (`rank: null`, low-population) entries in `comuna_ranking` / `meta/index.json`;
+identical after order-normalising. Reverted, not committed. So the open question above is now
+answered in one direction: CEAD has not moved these series for two scheduled boundaries. The
+quarterly calendar is not a reliable release signal. Since 2026-11-30 the heartbeat treats an
+overdue CEAD check as a non-blocking reminder (one issue, `pipeline-failure-cead-reminder`),
+not a job failure, so this no longer turns the heartbeat red every day.
