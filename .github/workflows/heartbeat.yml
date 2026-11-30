@@ -42,8 +42,8 @@ jobs:
       issues: write
     steps:
       # fetch-depth: 0 -- the CEAD check below needs full path history
-      # ('git log -1 -- data/cead/'); a shallow clone would see only the tip commit
-      # and could falsely report "no evidence" even when data/cead/ was updated
+      # ('git log -1 -- data/cead/national.json'); a shallow clone would see only the tip
+      # commit and could falsely report "no evidence" even when national.json was updated
       # further back in history.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -61,10 +61,19 @@ jobs:
           LAST_RUN=$(gh run list --workflow=r2-archive.yml --status success --json createdAt,conclusion --jq '.[0].createdAt // empty' --limit 1)
           bash .github/scripts/check-heartbeat.sh r2 4 "$LAST_RUN"
 
+      # 261130-rej: keyed on data/cead/national.json (the file scrape_cead.py rewrites),
+      # NOT data/cead/ -- geo/enrichment commits are not a CEAD refresh (ec85567, the
+      # basemap commit, made this check falsely green from 2026-11-25).
+      # continue-on-error: this is an owner-local quarterly task that cannot be cleared
+      # when CEAD has not published (a byte-identical scrape must not be committed);
+      # failing the job daily produced 24/29 red runs in Nov 2026 and hid R2 alerts.
+      # The job now goes red ONLY for R2/news; a one-off reminder issue is opened below.
       - name: Check CEAD reminder heartbeat (git log evidence, quarter-boundary rule per F-93)
+        id: cead_hb
         if: '!cancelled()'
+        continue-on-error: true
         run: |
-          LAST_COMMIT=$(git log -1 --format=%cI -- data/cead/)
+          LAST_COMMIT=$(git log -1 --format=%cI -- data/cead/national.json)
           bash .github/scripts/check-heartbeat.sh cead "$LAST_COMMIT"
 
       - name: Check news pipeline heartbeat (newest-incident evidence per G-05, 48h threshold, matches freshness.mjs)
@@ -73,6 +82,25 @@ jobs:
         run: |
           LAST_NEWS=$(python3 pipeline/news_evidence.py data/incidents/current.json)
           bash .github/scripts/check-heartbeat.sh news 2 "$LAST_NEWS"
+
+      - name: Open CEAD quarterly reminder issue (once, no daily comments)
+        if: '!cancelled() && steps.cead_hb.outcome == ''failure'''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create pipeline-failure-cead-reminder --color f59e0b --description "CEAD quarterly local-scrape reminder (heartbeat, non-blocking)" --force || true
+          OPEN_ISSUE=$(gh issue list --label pipeline-failure-cead-reminder --state open --json number --jq '.[0].number // empty')
+          if [ -n "$OPEN_ISSUE" ]; then
+            echo "CEAD reminder issue #$OPEN_ISSUE already open; not commenting."
+          else
+            gh issue create \
+              --label pipeline-failure-cead-reminder \
+              --title "[reminder] CEAD quarterly local scrape overdue ($(date -u +%F))" \
+              --body "CEAD quarterly refresh looks overdue (heartbeat run: $RUN_URL). Run locally: PYTHONPATH=. python pipeline/scrape_cead.py and follow the DEPLOYMENT.md runbook (commit only if the crime core changed). Close this issue after a real refresh or after confirming CEAD has not published."
+          fi
+          echo "::warning::CEAD quarterly reminder overdue -- see issue"
 
       # F-87: label creation is its own non-fatal step, never the first line of the
       # alert step -- see news-pipeline.yml for the full rationale.
