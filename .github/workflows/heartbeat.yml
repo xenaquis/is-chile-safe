@@ -98,7 +98,7 @@ jobs:
             gh issue create \
               --label pipeline-failure-cead-reminder \
               --title "[reminder] CEAD quarterly local scrape overdue ($(date -u +%F))" \
-              --body "CEAD quarterly refresh looks overdue (heartbeat run: $RUN_URL). Run locally: PYTHONPATH=. python pipeline/scrape_cead.py and follow the DEPLOYMENT.md runbook (commit only if the crime core changed). Close this issue after a real refresh or after confirming CEAD has not published."
+              --body "CEAD quarterly refresh looks overdue (heartbeat run: $RUN_URL). Run locally: PYTHONPATH=. python pipeline/scrape_cead.py and follow the DEPLOYMENT.md runbook (commit only if the crime core changed). Close this issue only after a real national.json refresh lands -- while the check is still overdue, closing it makes the next daily run open a new one."
           fi
           echo "::warning::CEAD quarterly reminder overdue -- see issue"
 
