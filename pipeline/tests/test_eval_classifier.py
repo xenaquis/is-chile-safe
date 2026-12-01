@@ -231,6 +231,18 @@ def test_choose_probe_variant_falls_back_to_empty_zero():
     assert unfixable is False
 
 
+def test_choose_probe_variant_skips_erroring_variant_in_fallback():
+    # Reasoning-mandatory endpoints 400 on the disable flags: empty==0 but api_errors>0.
+    per_variant = {
+        "enabled_false": {"reasoning_tokens_total": 0, "empty": 0, "api_errors": 3},
+        "effort_none": {"reasoning_tokens_total": 0, "empty": 0, "api_errors": 3},
+        "none": {"reasoning_tokens_total": 848, "empty": 0, "api_errors": 0},
+    }
+    variant, unfixable = ev.choose_probe_variant(per_variant, ["enabled_false", "effort_none", "none"])
+    assert variant == "none"
+    assert unfixable is False
+
+
 def test_choose_probe_variant_reasoning_unfixable():
     per_variant = {
         "enabled_false": {"reasoning_tokens_total": 3, "empty": 1, "api_errors": 0},

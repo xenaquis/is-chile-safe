@@ -1,0 +1,5137 @@
+[
+  {
+    "id": "gs-001",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0.99,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.97,
+            "r06": 0.01,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 1177,
+        "output_tokens": 0,
+        "cost": 0.0001177,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001177,
+          "upstream_inference_prompt_cost": 0.0001177,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085361-w4544iUN5LDJ8GhC96Nq",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-002",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0.99,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.97,
+            "r06": 0.01,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 1181,
+        "output_tokens": 0,
+        "cost": 0.0001181,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001181,
+          "upstream_inference_prompt_cost": 0.0001181,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085362-Jhm4uIlT7bce6kmhO3w0",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-003",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0.99,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1165,
+        "output_tokens": 0,
+        "cost": 0.0001165,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001165,
+          "upstream_inference_prompt_cost": 0.0001165,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085363-T37Br9Tq1WsooQy975qH",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-004",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0.2,
+            "incivilidades": 0.18,
+            "sexuales": 0,
+            "other": 0.61
+          },
+          "confidence": 0.56
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r02",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0.98,
+            "r03": 0,
+            "r04": 0.01,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 1181,
+        "output_tokens": 0,
+        "cost": 0.0001181,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001181,
+          "upstream_inference_prompt_cost": 0.0001181,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085363-vrSC8KYY7eg0WLjV8u9L",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-005",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 1,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r01",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0.99,
+            "r02": 0.01,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.99
+        }
+      },
+      "usage": {
+        "input_tokens": 1181,
+        "output_tokens": 0,
+        "cost": 0.0001181,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001181,
+          "upstream_inference_prompt_cost": 0.0001181,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085364-9dF8tvuj5yKOUK3HOjxq",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-006",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.99,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1178,
+        "output_tokens": 0,
+        "cost": 0.0001178,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001178,
+          "upstream_inference_prompt_cost": 0.0001178,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085364-l7fSS4CHL5tS34Q1mxEc",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-007",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 1,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.98,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 1168,
+        "output_tokens": 0,
+        "cost": 0.0001168,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001168,
+          "upstream_inference_prompt_cost": 0.0001168,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085365-lcnKlCelznb1HDBuxv22",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-008",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.98,
+            "propiedad": 0.01,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.98
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0.01,
+            "r05": 0.01,
+            "r13": 0.96,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.96
+        }
+      },
+      "usage": {
+        "input_tokens": 1172,
+        "output_tokens": 0,
+        "cost": 0.0001172,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001172,
+          "upstream_inference_prompt_cost": 0.0001172,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085366-ScaqS2wuttuag0Z0iSaF",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-009",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 1,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.98,
+            "r06": 0.01,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 1172,
+        "output_tokens": 0,
+        "cost": 0.0001172,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001172,
+          "upstream_inference_prompt_cost": 0.0001172,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085367-K1xckIYiUA6fDRT600YM",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-010",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.99,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0.01,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 1,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1172,
+        "output_tokens": 0,
+        "cost": 0.0001172,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001172,
+          "upstream_inference_prompt_cost": 0.0001172,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085367-1FNbSV3a7zm3xpfjvlso",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-011",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.98,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.01
+          },
+          "confidence": 0.98
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0.01,
+            "r08": 0.98,
+            "r09": 0,
+            "r14": 0.01,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 1173,
+        "output_tokens": 0,
+        "cost": 0.0001173,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001173,
+          "upstream_inference_prompt_cost": 0.0001173,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085368-WOnHpShQDknAc4s7Lvvs",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-012",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0.98,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0.01,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.98
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 1,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1179,
+        "output_tokens": 0,
+        "cost": 0.0001179,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001179,
+          "upstream_inference_prompt_cost": 0.0001179,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085368-LQaAlOjTSpBBrjj3wtjp",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-013",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.02,
+            "robos_violentos": 0.85,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0.11,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.01
+          },
+          "confidence": 0.83
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0.01,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0.01,
+            "r05": 0.98,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 1167,
+        "output_tokens": 0,
+        "cost": 0.0001167,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001167,
+          "upstream_inference_prompt_cost": 0.0001167,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085369-iwPADpjP8O5N14DkDXWx",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-014",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 1,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 1,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1184,
+        "output_tokens": 0,
+        "cost": 0.0001184,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001184,
+          "upstream_inference_prompt_cost": 0.0001184,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085370-cOcG6lcyrUUZ1YZdzoPP",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-015",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0.01,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0.97,
+            "sexuales": 0,
+            "other": 0.01
+          },
+          "confidence": 0.97
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r06",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 1,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1182,
+        "output_tokens": 0,
+        "cost": 0.0001182,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001182,
+          "upstream_inference_prompt_cost": 0.0001182,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085370-PVJhG8qVQ0sSQs345ofT",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-016",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.99,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 1,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1176,
+        "output_tokens": 0,
+        "cost": 0.0001176,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001176,
+          "upstream_inference_prompt_cost": 0.0001176,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085371-7wnhVvgEGeoK9SpGQGct",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-017",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 1,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0.01,
+            "r08": 0.98,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 1187,
+        "output_tokens": 0,
+        "cost": 0.0001187,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001187,
+          "upstream_inference_prompt_cost": 0.0001187,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085371-HYw3bEWIFKBfxqicvx9E",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-018",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0.01,
+            "drogas": 0.99,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r10",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0.01,
+            "r10": 0.99,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.99
+        }
+      },
+      "usage": {
+        "input_tokens": 1172,
+        "output_tokens": 0,
+        "cost": 0.0001172,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001172,
+          "upstream_inference_prompt_cost": 0.0001172,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085372-VxmNmGkHWRYu1aj4RgGV",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-019",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.99,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1173,
+        "output_tokens": 0,
+        "cost": 0.0001173,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001173,
+          "upstream_inference_prompt_cost": 0.0001173,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085373-JALIv1mKMNAyCm5tZxET",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-020",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.99,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0.01,
+            "r04": 0.97,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 1166,
+        "output_tokens": 0,
+        "cost": 0.0001166,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001166,
+          "upstream_inference_prompt_cost": 0.0001166,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085373-27d49md4P1TMOWy7hdlV",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-021",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0.99,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 1,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1174,
+        "output_tokens": 0,
+        "cost": 0.0001174,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001174,
+          "upstream_inference_prompt_cost": 0.0001174,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085374-0yrLF50oM9oRi2Ho3uzq",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-022",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0.01,
+            "drogas": 0.99,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1188,
+        "output_tokens": 0,
+        "cost": 0.0001188,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001188,
+          "upstream_inference_prompt_cost": 0.0001188,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085374-tEECT4nGITztwbBNfkp0",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-023",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0.02,
+            "robos_violentos": 0.04,
+            "vif": 0.01,
+            "drogas": 0.01,
+            "armas": 0.01,
+            "propiedad": 0.6,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.31
+          },
+          "confidence": 0.55
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1172,
+        "output_tokens": 0,
+        "cost": 0.0001172,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001172,
+          "upstream_inference_prompt_cost": 0.0001172,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085375-MWJvpCIpumYLDAOiRuqf",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-024",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 1,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0.01,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0.01,
+            "r08": 0.95,
+            "r09": 0.01,
+            "r14": 0.01,
+            "r10": 0,
+            "r11": 0.01,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.95
+        }
+      },
+      "usage": {
+        "input_tokens": 1175,
+        "output_tokens": 0,
+        "cost": 0.0001175,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001175,
+          "upstream_inference_prompt_cost": 0.0001175,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085376-ZvTmOGY7GNUmnwBXDtGL",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-025",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.04
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0.97,
+            "sexuales": 0,
+            "other": 0.01
+          },
+          "confidence": 0.97
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 1,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1173,
+        "output_tokens": 0,
+        "cost": 0.0001173,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001173,
+          "upstream_inference_prompt_cost": 0.0001173,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085376-53NDKkqthr4x0SoMyRck",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-026",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 1,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.96,
+            "r06": 0.01,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.96
+        }
+      },
+      "usage": {
+        "input_tokens": 1172,
+        "output_tokens": 0,
+        "cost": 0.0001172,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001172,
+          "upstream_inference_prompt_cost": 0.0001172,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085377-PWEddskoV4pkzcNIpmbi",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-027",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.99,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r02",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 1,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1180,
+        "output_tokens": 0,
+        "cost": 0.000118,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000118,
+          "upstream_inference_prompt_cost": 0.000118,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085378-GyT6Q4nhsZDEehKDZfue",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-028",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.99,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 1,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1184,
+        "output_tokens": 0,
+        "cost": 0.0001184,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001184,
+          "upstream_inference_prompt_cost": 0.0001184,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085378-1BeMmT3tv1AJGrrQJuG8",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-029",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 1,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1183,
+        "output_tokens": 0,
+        "cost": 0.0001183,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001183,
+          "upstream_inference_prompt_cost": 0.0001183,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085379-i8POh74PLMdPWfzhKHmG",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-030",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.01
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0.02,
+            "incivilidades": 0.95,
+            "sexuales": 0,
+            "other": 0.01
+          },
+          "confidence": 0.94
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r01",
+          "probabilities": {
+            "r15": 0,
+            "r01": 1,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1187,
+        "output_tokens": 0,
+        "cost": 0.0001187,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001187,
+          "upstream_inference_prompt_cost": 0.0001187,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085379-jVHLZWJ2CwQdWpGeCdnw",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-031",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.99,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0.02,
+            "r05": 0.97,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 1181,
+        "output_tokens": 0,
+        "cost": 0.0001181,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001181,
+          "upstream_inference_prompt_cost": 0.0001181,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085380-kCDTdnVzbGueIvT4Viac",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-032",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0.01,
+            "sexuales": 0,
+            "other": 0.97
+          },
+          "confidence": 0.97
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 1,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1177,
+        "output_tokens": 0,
+        "cost": 0.0001177,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001177,
+          "upstream_inference_prompt_cost": 0.0001177,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085381-QCVdkb1Z2egmGhT62P8v",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-033",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0.99,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1179,
+        "output_tokens": 0,
+        "cost": 0.0001179,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001179,
+          "upstream_inference_prompt_cost": 0.0001179,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085381-XDSSAgNDwCscDO2nCrap",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-034",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 1,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1173,
+        "output_tokens": 0,
+        "cost": 0.0001173,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001173,
+          "upstream_inference_prompt_cost": 0.0001173,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085382-dJINvpqpUZXp7j6hNEf0",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-035",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0.01,
+            "drogas": 0.99,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 1,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1186,
+        "output_tokens": 0,
+        "cost": 0.0001186,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001186,
+          "upstream_inference_prompt_cost": 0.0001186,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085382-CICtbnnu66XqeSXRTWv2",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-036",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.99
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 1,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.02,
+            "r01": 0.02,
+            "r02": 0.05,
+            "r03": 0.01,
+            "r04": 0.01,
+            "r05": 0.06,
+            "r13": 0.33,
+            "r06": 0.07,
+            "r07": 0.01,
+            "r16": 0.01,
+            "r08": 0.01,
+            "r09": 0.02,
+            "r14": 0.01,
+            "r10": 0.01,
+            "r11": 0.01,
+            "r12": 0.01,
+            "unknown_or_abroad": 0.34
+          },
+          "confidence": 0.3
+        }
+      },
+      "usage": {
+        "input_tokens": 1171,
+        "output_tokens": 0,
+        "cost": 0.0001171,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001171,
+          "upstream_inference_prompt_cost": 0.0001171,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085383-K5B3AQQ3u5UbzFg1mO6n",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-037",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.83,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0.16,
+            "sexuales": 0,
+            "other": 0.01
+          },
+          "confidence": 0.81
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1182,
+        "output_tokens": 0,
+        "cost": 0.0001182,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001182,
+          "upstream_inference_prompt_cost": 0.0001182,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085384-hkB2XgDklguVRcyofLFn",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-038",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 1,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 1,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1176,
+        "output_tokens": 0,
+        "cost": 0.0001176,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001176,
+          "upstream_inference_prompt_cost": 0.0001176,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085385-XtZ6ZPxZpmQkFFCKoBvw",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-039",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.99,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 1,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1178,
+        "output_tokens": 0,
+        "cost": 0.0001178,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001178,
+          "upstream_inference_prompt_cost": 0.0001178,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085385-Miu3POmVYAQLH4V956In",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-040",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.99,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r06",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 1,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1178,
+        "output_tokens": 0,
+        "cost": 0.0001178,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001178,
+          "upstream_inference_prompt_cost": 0.0001178,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085386-GFggwoVy1gw17axNB4fl",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-041",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.09
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0.98,
+            "sexuales": 0,
+            "other": 0.01
+          },
+          "confidence": 0.98
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0.01,
+            "r04": 0.98,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 1177,
+        "output_tokens": 0,
+        "cost": 0.0001177,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001177,
+          "upstream_inference_prompt_cost": 0.0001177,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085386-nWyVwFB8Q1Ka3mJkjHlV",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-042",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 1,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r12",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 1,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1180,
+        "output_tokens": 0,
+        "cost": 0.000118,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000118,
+          "upstream_inference_prompt_cost": 0.000118,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085387-INzHIKQxs2NeM7s4fi5a",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-043",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.99
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0.01,
+            "r03": 0,
+            "r04": 0.01,
+            "r05": 0.05,
+            "r13": 0.13,
+            "r06": 0.02,
+            "r07": 0.01,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0.01,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0.01,
+            "unknown_or_abroad": 0.74
+          },
+          "confidence": 0.72
+        }
+      },
+      "usage": {
+        "input_tokens": 1167,
+        "output_tokens": 0,
+        "cost": 0.0001167,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001167,
+          "upstream_inference_prompt_cost": 0.0001167,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085387-ehYd6yAowhXWpFmZNqXR",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-044",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.99
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1169,
+        "output_tokens": 0,
+        "cost": 0.0001169,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001169,
+          "upstream_inference_prompt_cost": 0.0001169,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085388-wAgLeRlxcT7iqTruWla7",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-045",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 1
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r02",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 1,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1169,
+        "output_tokens": 0,
+        "cost": 0.0001169,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001169,
+          "upstream_inference_prompt_cost": 0.0001169,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085389-1QzhXG8iVujHQK5fMxTG",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-046",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.03,
+            "propiedad": 0.02,
+            "incivilidades": 0.59,
+            "sexuales": 0,
+            "other": 0.35
+          },
+          "confidence": 0.54
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1182,
+        "output_tokens": 0,
+        "cost": 0.0001182,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001182,
+          "upstream_inference_prompt_cost": 0.0001182,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085389-T9QXtL3lhWU6xItF2sKH",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs-047",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 1,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.97,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 1181,
+        "output_tokens": 0,
+        "cost": 0.0001181,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001181,
+          "upstream_inference_prompt_cost": 0.0001181,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085390-nUYndVh3ptYsRgOM1AUg",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-001",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.8
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.1,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0.01,
+            "other": 0.87
+          },
+          "confidence": 0.85
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r14",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0.01,
+            "r14": 0.97,
+            "r10": 0.01,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 1173,
+        "output_tokens": 0,
+        "cost": 0.0001173,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001173,
+          "upstream_inference_prompt_cost": 0.0001173,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085390-yFImhKop5WEsyKQN8yFH",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-002",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.02,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0.05,
+            "propiedad": 0,
+            "incivilidades": 0.01,
+            "sexuales": 0,
+            "other": 0.9
+          },
+          "confidence": 0.89
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r15": 0.96,
+            "r01": 0.04,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.96
+        }
+      },
+      "usage": {
+        "input_tokens": 1145,
+        "output_tokens": 0,
+        "cost": 0.0001145,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001145,
+          "upstream_inference_prompt_cost": 0.0001145,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085391-5qoKJAU2lyPmA0JuRhPH",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-003",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.03,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0.01,
+            "other": 0.96
+          },
+          "confidence": 0.96
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r14",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 1,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1258,
+        "output_tokens": 0,
+        "cost": 0.0001258,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001258,
+          "upstream_inference_prompt_cost": 0.0001258,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085391-mK0QnMplnPcRgNGSVWzM",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-004",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.85
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.68,
+            "robos_violentos": 0.01,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.3
+          },
+          "confidence": 0.64
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r15": 1,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1224,
+        "output_tokens": 0,
+        "cost": 0.0001224,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001224,
+          "upstream_inference_prompt_cost": 0.0001224,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085392-fvguyvbcOQKsSzOHOB1y",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-005",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.09,
+            "robos_violentos": 0.01,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.9
+          },
+          "confidence": 0.89
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1235,
+        "output_tokens": 0,
+        "cost": 0.0001235,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001235,
+          "upstream_inference_prompt_cost": 0.0001235,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085393-wda2yWfyRff2j0Hw7brZ",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-006",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.99
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 1,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1237,
+        "output_tokens": 0,
+        "cost": 0.0001237,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001237,
+          "upstream_inference_prompt_cost": 0.0001237,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085393-WblF7QLoxgbMRSxlegz3",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-007",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.86,
+            "robos_violentos": 0.01,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.13
+          },
+          "confidence": 0.84
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r15": 1,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1244,
+        "output_tokens": 0,
+        "cost": 0.0001244,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001244,
+          "upstream_inference_prompt_cost": 0.0001244,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085394-mglsUJfGyldEECFo6bZm",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-008",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.13
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.33,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0.01,
+            "other": 0.63
+          },
+          "confidence": 0.58
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 1,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1172,
+        "output_tokens": 0,
+        "cost": 0.0001172,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001172,
+          "upstream_inference_prompt_cost": 0.0001172,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085394-H1mRdg7g72j16MHyHAo4",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-009",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.05,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.93
+          },
+          "confidence": 0.92
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0.01,
+            "r09": 0.97,
+            "r14": 0.01,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0.01,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 1173,
+        "output_tokens": 0,
+        "cost": 0.0001173,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001173,
+          "upstream_inference_prompt_cost": 0.0001173,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085395-2rLtFtuInysjssGczxi5",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-010",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 1
+          },
+          "confidence": 1
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 1,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1251,
+        "output_tokens": 0,
+        "cost": 0.0001251,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001251,
+          "upstream_inference_prompt_cost": 0.0001251,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085395-zNOgXuBDq23hmnufhiss",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-011",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.12,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.86
+          },
+          "confidence": 0.84
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 1,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1249,
+        "output_tokens": 0,
+        "cost": 0.0001249,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001249,
+          "upstream_inference_prompt_cost": 0.0001249,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085396-9O4Jfo1NTQc1AMg6lRW0",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-012",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.98
+          },
+          "confidence": 0.98
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0.01,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.99
+          },
+          "confidence": 0.99
+        }
+      },
+      "usage": {
+        "input_tokens": 1151,
+        "output_tokens": 0,
+        "cost": 0.0001151,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001151,
+          "upstream_inference_prompt_cost": 0.0001151,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085397-NKn54oaEknaNw66keeHC",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-013",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.98
+          },
+          "confidence": 0.98
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.93,
+            "r06": 0.01,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0.01,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.03
+          },
+          "confidence": 0.93
+        }
+      },
+      "usage": {
+        "input_tokens": 1168,
+        "output_tokens": 0,
+        "cost": 0.0001168,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001168,
+          "upstream_inference_prompt_cost": 0.0001168,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085397-98i5PqFPRMXcW6O8NEYx",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-014",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.98
+          },
+          "confidence": 0.98
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 1
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1178,
+        "output_tokens": 0,
+        "cost": 0.0001178,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001178,
+          "upstream_inference_prompt_cost": 0.0001178,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085398-kE45ZQExELgMl5PH6RFG",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-015",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.99
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 1
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1228,
+        "output_tokens": 0,
+        "cost": 0.0001228,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001228,
+          "upstream_inference_prompt_cost": 0.0001228,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085398-iYZg8K4tw2X9M3bdrUY6",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-016",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0.01,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.95
+          },
+          "confidence": 0.94
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0.01,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.99
+          },
+          "confidence": 0.99
+        }
+      },
+      "usage": {
+        "input_tokens": 1153,
+        "output_tokens": 0,
+        "cost": 0.0001153,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001153,
+          "upstream_inference_prompt_cost": 0.0001153,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085399-9i5l13Jyx518QDb3lVTX",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-017",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0.67,
+            "sexuales": 0,
+            "other": 0.33
+          },
+          "confidence": 0.63
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0.11,
+            "r06": 0.01,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0.01,
+            "unknown_or_abroad": 0.86
+          },
+          "confidence": 0.85
+        }
+      },
+      "usage": {
+        "input_tokens": 1227,
+        "output_tokens": 0,
+        "cost": 0.0001227,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001227,
+          "upstream_inference_prompt_cost": 0.0001227,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085399-orl2sUV462jLemYUe1Oo",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-018",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.04,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.94
+          },
+          "confidence": 0.93
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0.01,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0.01,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0.01,
+            "unknown_or_abroad": 0.97
+          },
+          "confidence": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 1167,
+        "output_tokens": 0,
+        "cost": 0.0001167,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001167,
+          "upstream_inference_prompt_cost": 0.0001167,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085400-0WykMMrGPJsFrIqAYs9e",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-019",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.95,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.02
+          },
+          "confidence": 0.94
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.02,
+            "r01": 0.06,
+            "r02": 0.06,
+            "r03": 0.02,
+            "r04": 0.03,
+            "r05": 0.03,
+            "r13": 0.09,
+            "r06": 0.02,
+            "r07": 0.02,
+            "r16": 0.02,
+            "r08": 0.1,
+            "r09": 0.06,
+            "r14": 0.02,
+            "r10": 0.01,
+            "r11": 0.01,
+            "r12": 0.01,
+            "unknown_or_abroad": 0.42
+          },
+          "confidence": 0.38
+        }
+      },
+      "usage": {
+        "input_tokens": 1163,
+        "output_tokens": 0,
+        "cost": 0.0001163,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001163,
+          "upstream_inference_prompt_cost": 0.0001163,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085400-PBRGCI0CUUZBXOem6ukg",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-020",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.19,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0.01,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0.01,
+            "sexuales": 0.01,
+            "other": 0.75
+          },
+          "confidence": 0.72
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 1
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1253,
+        "output_tokens": 0,
+        "cost": 0.0001253,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001253,
+          "upstream_inference_prompt_cost": 0.0001253,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085401-dU8O7U74jLbWQmMp7mcU",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-021",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.74,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.26
+          },
+          "confidence": 0.71
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0.01,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0.01,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0.01,
+            "r14": 0.01,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.96
+          },
+          "confidence": 0.96
+        }
+      },
+      "usage": {
+        "input_tokens": 1239,
+        "output_tokens": 0,
+        "cost": 0.0001239,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001239,
+          "upstream_inference_prompt_cost": 0.0001239,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085402-o87G1jpkvhkDYXWkBsjw",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-022",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.06,
+            "robos_violentos": 0.01,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.92
+          },
+          "confidence": 0.91
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0.11,
+            "r02": 0.02,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0.01,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0.01,
+            "r09": 0.01,
+            "r14": 0.01,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.82
+          },
+          "confidence": 0.81
+        }
+      },
+      "usage": {
+        "input_tokens": 1171,
+        "output_tokens": 0,
+        "cost": 0.0001171,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001171,
+          "upstream_inference_prompt_cost": 0.0001171,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085402-W398qkuCEK0H7fxlSgKT",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-023",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.07,
+            "robos_violentos": 0.01,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0.01,
+            "sexuales": 0.01,
+            "other": 0.88
+          },
+          "confidence": 0.87
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0.01,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0.01,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0.01,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.97
+          },
+          "confidence": 0.97
+        }
+      },
+      "usage": {
+        "input_tokens": 1139,
+        "output_tokens": 0,
+        "cost": 0.0001139,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001139,
+          "upstream_inference_prompt_cost": 0.0001139,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085403-K4REimegGKuxAtoG01EJ",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-024",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0.99
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0.01,
+            "r02": 0.01,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0.2,
+            "r06": 0.01,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0.01,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.75
+          },
+          "confidence": 0.73
+        }
+      },
+      "usage": {
+        "input_tokens": 1171,
+        "output_tokens": 0,
+        "cost": 0.0001171,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001171,
+          "upstream_inference_prompt_cost": 0.0001171,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085403-gI3PTaa7PBcYi6Uj5dzw",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-025",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0.2,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0.8,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.78
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0.99,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.99
+        }
+      },
+      "usage": {
+        "input_tokens": 1163,
+        "output_tokens": 0,
+        "cost": 0.0001163,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001163,
+          "upstream_inference_prompt_cost": 0.0001163,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085404-MwUbBD551fOOlpTDhkgE",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-026",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0.78,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0.22,
+            "other": 0
+          },
+          "confidence": 0.75
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 1,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1169,
+        "output_tokens": 0,
+        "cost": 0.0001169,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001169,
+          "upstream_inference_prompt_cost": 0.0001169,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085404-ci99cVd8NMZuSONJ5j22",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-027",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.99,
+            "robos_violentos": 0.01,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.99
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r15": 1,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1165,
+        "output_tokens": 0,
+        "cost": 0.0001165,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001165,
+          "upstream_inference_prompt_cost": 0.0001165,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085405-VtueakF3dL7da2lWXin7",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-028",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.85,
+            "robos_violentos": 0.12,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0.01,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.83
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.99,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 0.99
+        }
+      },
+      "usage": {
+        "input_tokens": 1234,
+        "output_tokens": 0,
+        "cost": 0.0001234,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001234,
+          "upstream_inference_prompt_cost": 0.0001234,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085406-MuTtszQsr9Q6IeFZlAxx",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-029",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0.52,
+            "vif": 0.01,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0.46,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.46
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0,
+            "r13": 1,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1159,
+        "output_tokens": 0,
+        "cost": 0.0001159,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001159,
+          "upstream_inference_prompt_cost": 0.0001159,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085406-mwqwEwrCZutIt6vFQf3C",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-030",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0,
+            "robos_violentos": 0,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0.01,
+            "propiedad": 0,
+            "incivilidades": 0.97,
+            "sexuales": 0,
+            "other": 0.02
+          },
+          "confidence": 0.97
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.01,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.96,
+            "r06": 0.01,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.96
+        }
+      },
+      "usage": {
+        "input_tokens": 1168,
+        "output_tokens": 0,
+        "cost": 0.0001168,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001168,
+          "upstream_inference_prompt_cost": 0.0001168,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085407-Ik0McYfIa2fAxlPwTOXP",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-031",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "sexuales",
+          "probabilities": {
+            "vida": 0.01,
+            "robos_violentos": 0.01,
+            "vif": 0.17,
+            "drogas": 0.01,
+            "armas": 0,
+            "propiedad": 0,
+            "incivilidades": 0,
+            "sexuales": 0.8,
+            "other": 0
+          },
+          "confidence": 0.78
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 1,
+            "r13": 0,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0
+          },
+          "confidence": 1
+        }
+      },
+      "usage": {
+        "input_tokens": 1172,
+        "output_tokens": 0,
+        "cost": 0.0001172,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001172,
+          "upstream_inference_prompt_cost": 0.0001172,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085407-zsJshzMNfE3YQDLmbd8V",
+      "provider": "OpenAI"
+    }
+  },
+  {
+    "id": "gs3-032",
+    "response": {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 1
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.94,
+            "robos_violentos": 0.05,
+            "vif": 0,
+            "drogas": 0,
+            "armas": 0,
+            "propiedad": 0.01,
+            "incivilidades": 0,
+            "sexuales": 0,
+            "other": 0
+          },
+          "confidence": 0.93
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0,
+            "r01": 0,
+            "r02": 0,
+            "r03": 0,
+            "r04": 0,
+            "r05": 0.01,
+            "r13": 0.98,
+            "r06": 0,
+            "r07": 0,
+            "r16": 0,
+            "r08": 0,
+            "r09": 0,
+            "r14": 0,
+            "r10": 0,
+            "r11": 0,
+            "r12": 0,
+            "unknown_or_abroad": 0.01
+          },
+          "confidence": 0.98
+        }
+      },
+      "usage": {
+        "input_tokens": 1175,
+        "output_tokens": 0,
+        "cost": 0.0001175,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001175,
+          "upstream_inference_prompt_cost": 0.0001175,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085408-AZcgmYjJW2BRP6JimX9f",
+      "provider": "OpenAI"
+    }
+  }
+]

@@ -1,0 +1,5216 @@
+[
+  {
+    "id": "gs-001",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9824461189021105,
+          "confidence": 0.9824461189021105
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "drogas": 1.9972443149401894e-05,
+            "other": 1.3825617397205675e-05,
+            "vif": 7.949146351802254e-05,
+            "incivilidades": 1.0311470414166022e-05,
+            "vida": 0.00031326232392772955,
+            "armas": 0.00010034585184510403,
+            "robos_violentos": 0.9974987741155134,
+            "sexuales": 2.5619017755401336e-05,
+            "propiedad": 0.0019383976964795963
+          },
+          "confidence": 0.9974987741155134
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r07": 1.1776545908372027e-05,
+            "r01": 9.472254994945659e-06,
+            "r02": 2.081640744363616e-05,
+            "r05": 4.4625233766754916e-05,
+            "r13": 0.9993678951796072,
+            "r04": 2.9477747448620015e-06,
+            "r08": 1.3247850209576675e-05,
+            "r14": 2.4223015434653333e-05,
+            "r16": 1.3079679854739076e-05,
+            "r11": 1.2625235470797736e-05,
+            "r03": 4.925260698005349e-06,
+            "r10": 9.48860155454089e-06,
+            "r12": 4.081884134968092e-06,
+            "r15": 1.1521309233211644e-05,
+            "r06": 6.954400417621518e-06,
+            "unknown_or_abroad": 0.0004161610420679743,
+            "r09": 2.6158324458144382e-05
+          },
+          "confidence": 0.9993678951796072
+        }
+      },
+      "usage": {
+        "input_tokens": 1038,
+        "output_tokens": 0,
+        "cost": 0.0001038,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001038,
+          "upstream_inference_prompt_cost": 0.0001038,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085361-dEvhOH4NAuT9BuiCLW2h",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-002",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "sexuales": 0.0004021011137138366,
+            "robos_violentos": 0.9733226548611048,
+            "vif": 0.00047080373825643596,
+            "drogas": 0.00017166443756545566,
+            "propiedad": 0.0020036378708362555,
+            "other": 0.00028702415080131754,
+            "incivilidades": 9.88787587540041e-05,
+            "armas": 0.0014231326105407134,
+            "vida": 0.02182010245842716
+          },
+          "confidence": 0.9733226548611048
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "unknown_or_abroad": 0.0025784974680175387,
+            "r01": 6.178686890327227e-05,
+            "r08": 0.00010585079196007796,
+            "r07": 8.407414251816881e-05,
+            "r14": 9.556294579648568e-05,
+            "r04": 2.8911018515861504e-05,
+            "r12": 1.4870455106591442e-05,
+            "r05": 0.00011642121820083646,
+            "r03": 3.872730647125141e-05,
+            "r06": 4.1988490540975195e-05,
+            "r10": 0.00010970418809685864,
+            "r16": 0.00013300463534443057,
+            "r09": 0.00018306338351842897,
+            "r15": 2.273128939905827e-05,
+            "r11": 3.367575868549701e-05,
+            "r02": 0.0001185920419612232,
+            "r13": 0.9962325379969637
+          },
+          "confidence": 0.9962325379969637
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.978901929455187,
+          "confidence": 0.978901929455187
+        }
+      },
+      "usage": {
+        "input_tokens": 1045,
+        "output_tokens": 0,
+        "cost": 0.0001045,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001045,
+          "upstream_inference_prompt_cost": 0.0001045,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085362-mr3MlgZ0rr66gwrlYOdY",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-003",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 7.326606182962343e-06,
+            "r12": 1.089084353339858e-05,
+            "r04": 4.195399960525823e-06,
+            "r02": 4.052742031672063e-05,
+            "r14": 4.9612159071077076e-05,
+            "r16": 4.282296236112841e-05,
+            "r09": 7.644932221539632e-05,
+            "r11": 2.1249708657049023e-05,
+            "r03": 1.641474034823641e-05,
+            "unknown_or_abroad": 0.0011261386347160118,
+            "r13": 0.9984400741694957,
+            "r05": 1.2809709393871882e-05,
+            "r08": 3.5972138375306934e-05,
+            "r10": 4.3659907671847084e-05,
+            "r07": 2.8051595658250676e-05,
+            "r06": 1.9321306484367924e-05,
+            "r01": 2.4483375558124553e-05
+          },
+          "confidence": 0.9984400741694957
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9225700727425215,
+          "confidence": 0.9225700727425215
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.006133858146856121,
+            "sexuales": 7.83877587590038e-05,
+            "incivilidades": 2.995163638684398e-05,
+            "drogas": 2.801929879437694e-05,
+            "propiedad": 0.0009199966706795934,
+            "robos_violentos": 0.9925072879259693,
+            "vif": 0.00018587083996579,
+            "other": 4.985376402818981e-05,
+            "armas": 6.677395856075916e-05
+          },
+          "confidence": 0.9925072879259693
+        }
+      },
+      "usage": {
+        "input_tokens": 1026,
+        "output_tokens": 0,
+        "cost": 0.0001026,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001026,
+          "upstream_inference_prompt_cost": 0.0001026,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085363-m0Lqsxfg4XHzAN2glCzO",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-004",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r02",
+          "probabilities": {
+            "r14": 9.282032739893702e-06,
+            "r11": 8.741277155153303e-06,
+            "r03": 4.091214645637928e-06,
+            "r16": 6.743227291167234e-06,
+            "r05": 3.881264241887629e-06,
+            "r07": 1.8760872464597784e-06,
+            "r09": 2.543644492138344e-05,
+            "r01": 3.1620442774121525e-05,
+            "r13": 7.495129689543622e-06,
+            "r02": 0.9997585527892243,
+            "r10": 1.5168702895137144e-05,
+            "r12": 6.824565494764328e-07,
+            "unknown_or_abroad": 0.0001138656793488208,
+            "r04": 4.188314890037737e-06,
+            "r06": 4.090410977199548e-06,
+            "r15": 2.5974335432349023e-06,
+            "r08": 1.687091866722812e-06
+          },
+          "confidence": 0.9997585527892243
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.020063948806723977,
+            "sexuales": 0.00038178499910226894,
+            "propiedad": 0.05230972436555929,
+            "vif": 0.003350708751801924,
+            "drogas": 0.0010797107456614113,
+            "other": 0.695905688639805,
+            "robos_violentos": 0.011553161678029807,
+            "armas": 0.001973405193606586,
+            "incivilidades": 0.21338186681970991
+          },
+          "confidence": 0.695905688639805
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9078830656809428,
+          "confidence": 0.9078830656809428
+        }
+      },
+      "usage": {
+        "input_tokens": 1040,
+        "output_tokens": 0,
+        "cost": 0.000104,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000104,
+          "upstream_inference_prompt_cost": 0.000104,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085364-7rvxQy4Val5dq8G3VNfb",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-005",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "armas": 5.710797492923191e-06,
+            "robos_violentos": 5.0317553774953695e-06,
+            "incivilidades": 2.5388487124200752e-06,
+            "sexuales": 3.4356977112292616e-06,
+            "other": 1.00585357981264e-05,
+            "drogas": 0.9999451157600563,
+            "propiedad": 1.902625406278886e-06,
+            "vida": 2.2298508826569104e-06,
+            "vif": 2.397612856251619e-05
+          },
+          "confidence": 0.9999451157600563
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r01",
+          "probabilities": {
+            "r10": 6.512671486813698e-05,
+            "r13": 8.869497533724412e-05,
+            "r11": 9.535671541346603e-06,
+            "r02": 0.0002510146335769089,
+            "r16": 3.158128473988575e-05,
+            "r04": 2.326491435341554e-05,
+            "r07": 1.2207341083284989e-05,
+            "r01": 0.9965841312846642,
+            "r08": 1.5800335864149746e-05,
+            "r03": 5.629575418461492e-05,
+            "r09": 8.919152727128259e-05,
+            "r05": 3.6008327159344054e-05,
+            "unknown_or_abroad": 0.0009996038964521137,
+            "r06": 6.830795128719608e-05,
+            "r15": 0.001596299524336566,
+            "r14": 5.897910451109637e-05,
+            "r12": 1.3956758769109631e-05
+          },
+          "confidence": 0.9965841312846642
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9780377524491538,
+          "confidence": 0.9780377524491538
+        }
+      },
+      "usage": {
+        "input_tokens": 1042,
+        "output_tokens": 0,
+        "cost": 0.0001042,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001042,
+          "upstream_inference_prompt_cost": 0.0001042,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085365-p582Kih1t8EsOX35TAqZ",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-006",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r07": 1.6486758478104374e-05,
+            "r10": 1.714502047734019e-05,
+            "r13": 0.9991455819569605,
+            "r09": 5.466830981479114e-05,
+            "r16": 1.2215680701096783e-05,
+            "r02": 2.6140092496840523e-05,
+            "r15": 1.0575642540329833e-05,
+            "r11": 1.548129008470239e-05,
+            "r05": 1.8440536865986135e-05,
+            "r12": 4.266658679471554e-06,
+            "r14": 4.1146263416278775e-05,
+            "r08": 1.319998911226652e-05,
+            "unknown_or_abroad": 0.0005950104483116632,
+            "r03": 5.002626197484588e-06,
+            "r04": 3.426513040936577e-06,
+            "r01": 1.0681015161553407e-05,
+            "r06": 1.0531197660528434e-05
+          },
+          "confidence": 0.9991455819569605
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9766907246966304,
+          "confidence": 0.9766907246966304
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "other": 5.884648761057317e-05,
+            "armas": 4.810538197502847e-05,
+            "drogas": 5.8411152550646425e-05,
+            "vida": 0.009164815539208948,
+            "vif": 0.9897921146181714,
+            "robos_violentos": 0.0003587116341016936,
+            "incivilidades": 0.0004368849998242603,
+            "propiedad": 3.772177934545284e-05,
+            "sexuales": 4.4388407211997855e-05
+          },
+          "confidence": 0.9897921146181714
+        }
+      },
+      "usage": {
+        "input_tokens": 1037,
+        "output_tokens": 0,
+        "cost": 0.0001037,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001037,
+          "upstream_inference_prompt_cost": 0.0001037,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085365-kT2kFhkpCUmlmsEYFosA",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-007",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9734878913737309,
+          "confidence": 0.9734878913737309
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "robos_violentos": 0.0012757355462722471,
+            "vif": 0.001893664484063318,
+            "vida": 0.0007956002570719734,
+            "incivilidades": 0.000252214472707494,
+            "other": 0.00465188152548713,
+            "armas": 0.19192255066385142,
+            "sexuales": 0.0006124093970420229,
+            "propiedad": 0.0010982707702433133,
+            "drogas": 0.7974976728832611
+          },
+          "confidence": 0.7974976728832611
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r02": 0.0002574796146091135,
+            "r10": 0.00016507289680580282,
+            "r12": 2.3511391421286065e-05,
+            "unknown_or_abroad": 0.007077854495344352,
+            "r15": 6.0428132815652734e-05,
+            "r05": 0.0002159470881470088,
+            "r04": 4.4013707193871064e-05,
+            "r11": 6.838764001739083e-05,
+            "r09": 0.00030494921736970063,
+            "r14": 0.00015344429925508887,
+            "r07": 9.768910199130934e-05,
+            "r03": 8.446518310129741e-05,
+            "r13": 0.9909303925601521,
+            "r01": 0.00018547824929827374,
+            "r06": 0.00011000651878527016,
+            "r08": 0.00011217449129534445,
+            "r16": 0.00010870541239710913
+          },
+          "confidence": 0.9909303925601521
+        }
+      },
+      "usage": {
+        "input_tokens": 1034,
+        "output_tokens": 0,
+        "cost": 0.0001034,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001034,
+          "upstream_inference_prompt_cost": 0.0001034,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085366-8OE58NQIw9ySERJrRqZp",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-008",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9708902179718161,
+          "confidence": 0.9708902179718161
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r04": 1.369155384094552e-06,
+            "r10": 5.51493970434739e-06,
+            "r05": 5.211838268540515e-06,
+            "r11": 4.8576246159888634e-06,
+            "r13": 0.9997175901118769,
+            "r06": 6.580795203376503e-06,
+            "unknown_or_abroad": 0.00015674870958337596,
+            "r15": 4.015905775886394e-06,
+            "r03": 3.6862849107097076e-06,
+            "r07": 7.819644035984622e-06,
+            "r12": 1.0468096596894629e-06,
+            "r14": 2.583096274566988e-05,
+            "r01": 5.273887340768126e-06,
+            "r02": 1.7155811356803958e-05,
+            "r16": 1.1144203593271332e-05,
+            "r09": 1.702175183562491e-05,
+            "r08": 9.131564108851544e-06
+          },
+          "confidence": 0.9997175901118769
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "drogas": 0.0005235726088102843,
+            "vida": 0.0008445775636048072,
+            "sexuales": 0.0001309531459932815,
+            "propiedad": 0.00041473496522853094,
+            "robos_violentos": 0.006885846431882604,
+            "incivilidades": 0.00016644641517444628,
+            "other": 0.0020586954584044027,
+            "vif": 0.0004619904003557674,
+            "armas": 0.9885131830105456
+          },
+          "confidence": 0.9885131830105456
+        }
+      },
+      "usage": {
+        "input_tokens": 1032,
+        "output_tokens": 0,
+        "cost": 0.0001032,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001032,
+          "upstream_inference_prompt_cost": 0.0001032,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085367-dHV9laUmM2MRqVTz7DDs",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-009",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "incivilidades": 0.0002768830314239745,
+            "robos_violentos": 0.00013982937395091023,
+            "propiedad": 0.9994201326087375,
+            "vida": 7.083001640584494e-06,
+            "drogas": 2.176780075269511e-05,
+            "armas": 9.568196135587097e-06,
+            "vif": 3.4701813241352236e-05,
+            "other": 8.233404004138486e-05,
+            "sexuales": 7.70013407590195e-06
+          },
+          "confidence": 0.9994201326087375
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.8206167100318101,
+          "confidence": 0.8206167100318101
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r10": 1.025407497502174e-06,
+            "r14": 1.2555225288897273e-05,
+            "r12": 5.192509551622297e-07,
+            "r13": 0.9999100722836537,
+            "r04": 3.5144464592087547e-07,
+            "r15": 1.6460062927682307e-06,
+            "unknown_or_abroad": 4.812331474178037e-05,
+            "r03": 1.1690737020108997e-06,
+            "r11": 2.0125847672858977e-06,
+            "r08": 1.5934268430748054e-06,
+            "r05": 7.841801481286958e-07,
+            "r06": 7.781288117371345e-07,
+            "r09": 7.759061437732012e-06,
+            "r16": 4.084754885585316e-06,
+            "r07": 1.811717606334348e-06,
+            "r01": 1.6960549358128823e-06,
+            "r02": 4.018083786565523e-06
+          },
+          "confidence": 0.9999100722836537
+        }
+      },
+      "usage": {
+        "input_tokens": 1032,
+        "output_tokens": 0,
+        "cost": 0.0001032,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001032,
+          "upstream_inference_prompt_cost": 0.0001032,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085367-6mLK9K9ebUrPzk0Xetpn",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-010",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9772009097377732,
+          "confidence": 0.9772009097377732
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "sexuales": 0.00016243433300803354,
+            "vida": 0.97813127091209,
+            "vif": 0.0008738032537990518,
+            "propiedad": 0.00017933809783054805,
+            "robos_violentos": 0.005647191324624637,
+            "other": 0.0007546085997253273,
+            "drogas": 0.00016760749473025783,
+            "armas": 0.0018051056854388502,
+            "incivilidades": 0.012278640298753484
+          },
+          "confidence": 0.97813127091209
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r02": 5.172006173726938e-06,
+            "r01": 2.675423458259153e-06,
+            "r05": 0.9999183587050913,
+            "r12": 3.889788212746624e-07,
+            "r13": 9.346252993309033e-06,
+            "r07": 1.920278614950081e-06,
+            "r04": 1.3983787023329962e-06,
+            "r09": 6.147722570610365e-06,
+            "r14": 5.1210212691567635e-06,
+            "r15": 1.1140471888270651e-06,
+            "r03": 1.4995232905113851e-06,
+            "unknown_or_abroad": 3.16082584710965e-05,
+            "r08": 1.8829790318766182e-06,
+            "r10": 1.9015754521986953e-06,
+            "r11": 1.6772304677093046e-06,
+            "r06": 3.897056644154073e-06,
+            "r16": 5.89056175861445e-06
+          },
+          "confidence": 0.9999183587050913
+        }
+      },
+      "usage": {
+        "input_tokens": 1031,
+        "output_tokens": 0,
+        "cost": 0.0001031,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001031,
+          "upstream_inference_prompt_cost": 0.0001031,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085368-GVaDbpyKv0BJ0qgXyRPL",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-011",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "incivilidades": 0.0006247267741015345,
+            "vida": 0.9932391797492143,
+            "propiedad": 9.3827681048352e-05,
+            "armas": 0.001509643900815396,
+            "vif": 0.00037901569158612145,
+            "drogas": 9.452444940969971e-05,
+            "robos_violentos": 0.003863696884092411,
+            "other": 9.340681411849188e-05,
+            "sexuales": 0.00010197805561351147
+          },
+          "confidence": 0.9932391797492143
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r09": 0.00011286444894212048,
+            "r11": 2.0195110845373586e-05,
+            "unknown_or_abroad": 0.003391653938244571,
+            "r05": 5.146949592781247e-05,
+            "r16": 0.00027323319892473417,
+            "r14": 8.376007038623712e-05,
+            "r10": 3.44882183491777e-05,
+            "r15": 1.6657988290443104e-05,
+            "r08": 0.9956285690087727,
+            "r04": 7.4557271659547575e-06,
+            "r02": 5.9288955212880154e-05,
+            "r01": 6.322590056641837e-05,
+            "r12": 1.8556056284834788e-05,
+            "r06": 4.876436933988541e-05,
+            "r07": 2.4429048841443696e-05,
+            "r03": 2.4848940368020746e-05,
+            "r13": 0.00014053952353690433
+          },
+          "confidence": 0.9956285690087727
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9787767139900596,
+          "confidence": 0.9787767139900596
+        }
+      },
+      "usage": {
+        "input_tokens": 1030,
+        "output_tokens": 0,
+        "cost": 0.000103,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000103,
+          "upstream_inference_prompt_cost": 0.000103,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085369-GqgmNZvFjRpsDVThTRQW",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-012",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "armas": 0.00027704837146400274,
+            "other": 0.000964262460172032,
+            "vif": 0.0008518371710329745,
+            "drogas": 0.0001982741752561581,
+            "propiedad": 0.07914271569399306,
+            "vida": 0.03121752682811005,
+            "sexuales": 0.0004796078274233202,
+            "robos_violentos": 0.8867389706044354,
+            "incivilidades": 0.00012975686811316273
+          },
+          "confidence": 0.8867389706044354
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r01": 2.0517219191483974e-05,
+            "r15": 6.206855752962923e-06,
+            "r04": 4.962099775742283e-06,
+            "r08": 1.8098026800208207e-05,
+            "unknown_or_abroad": 0.00044838522950340487,
+            "r09": 0.9992203761532427,
+            "r07": 6.752581829712741e-06,
+            "r06": 1.8673339002944025e-05,
+            "r12": 9.40565864065653e-06,
+            "r05": 1.3857671206505513e-05,
+            "r10": 5.483680379074309e-05,
+            "r14": 4.5429928701065765e-05,
+            "r03": 5.602380962150082e-06,
+            "r02": 2.3226406415823803e-05,
+            "r13": 3.4933665868634e-05,
+            "r11": 8.194534482449137e-06,
+            "r16": 6.054144483269077e-05
+          },
+          "confidence": 0.9992203761532427
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9568120445814846,
+          "confidence": 0.9568120445814846
+        }
+      },
+      "usage": {
+        "input_tokens": 1043,
+        "output_tokens": 0,
+        "cost": 0.0001043,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001043,
+          "upstream_inference_prompt_cost": 0.0001043,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085369-Wd9YCNOc95e4mqCL3p1K",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-013",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9073315371822221,
+          "confidence": 0.9073315371822221
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "incivilidades": 7.745004983690485e-05,
+            "drogas": 8.470055832992072e-05,
+            "vida": 0.014971333456744727,
+            "vif": 0.0003452997212500219,
+            "sexuales": 0.00025709633725955606,
+            "other": 0.0002469492681605076,
+            "armas": 7.202688998955038e-05,
+            "robos_violentos": 0.9643340056589526,
+            "propiedad": 0.019611138059476556
+          },
+          "confidence": 0.9643340056589526
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r13": 2.1191311410628683e-05,
+            "r01": 1.1819242857322302e-05,
+            "r04": 3.0898154667675012e-06,
+            "r08": 7.270951786854095e-06,
+            "r09": 1.748734335144165e-05,
+            "r10": 1.1761739678890346e-05,
+            "r06": 8.575776338470947e-06,
+            "unknown_or_abroad": 0.00021043140325411688,
+            "r03": 4.674161984277111e-06,
+            "r14": 1.3846245250797671e-05,
+            "r15": 4.814328760645606e-06,
+            "r12": 1.029499998006349e-06,
+            "r16": 1.536353770088848e-05,
+            "r05": 0.9996450882205282,
+            "r11": 4.663040081939815e-06,
+            "r07": 5.382503693596448e-06,
+            "r02": 1.3510877857069019e-05
+          },
+          "confidence": 0.9996450882205282
+        }
+      },
+      "usage": {
+        "input_tokens": 1026,
+        "output_tokens": 0,
+        "cost": 0.0001026,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001026,
+          "upstream_inference_prompt_cost": 0.0001026,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085370-NqmxEr9cP7YRZHzanPMp",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-014",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r06": 1.4852059468953917e-05,
+            "r04": 3.1899915587568176e-06,
+            "r13": 6.151289245521051e-05,
+            "r16": 5.329511557086787e-05,
+            "r01": 2.3162874777950773e-05,
+            "r11": 7.771461623474317e-06,
+            "r10": 2.4323426319256228e-05,
+            "r03": 2.1714636186379368e-06,
+            "r15": 7.755188332788844e-06,
+            "r02": 1.4325128954993467e-05,
+            "unknown_or_abroad": 0.0002679101908437524,
+            "r08": 3.4153643744267776e-06,
+            "r14": 1.910012609561173e-05,
+            "r12": 1.8910387331222033e-06,
+            "r09": 4.1095390263887354e-05,
+            "r05": 0.9994494697890737,
+            "r07": 4.758497934559489e-06
+          },
+          "confidence": 0.9994494697890737
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.973148022614646,
+          "confidence": 0.973148022614646
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 6.322388183779651e-07,
+            "drogas": 0.9999867490957882,
+            "armas": 2.569804746151705e-06,
+            "robos_violentos": 1.2678592754567417e-06,
+            "incivilidades": 7.445659002897216e-07,
+            "propiedad": 7.185875049698303e-07,
+            "vif": 3.6124288019059167e-06,
+            "sexuales": 7.116584956845143e-07,
+            "other": 2.993760669079844e-06
+          },
+          "confidence": 0.9999867490957882
+        }
+      },
+      "usage": {
+        "input_tokens": 1044,
+        "output_tokens": 0,
+        "cost": 0.0001044,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001044,
+          "upstream_inference_prompt_cost": 0.0001044,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085371-Y2lCoh0AkNA3U5KbpOU2",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-015",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r06",
+          "probabilities": {
+            "r01": 2.2544739240309242e-05,
+            "unknown_or_abroad": 0.00012026435364085823,
+            "r04": 4.296629039222147e-06,
+            "r13": 5.757703647670192e-05,
+            "r14": 3.743444839201898e-05,
+            "r09": 6.679333349619943e-05,
+            "r12": 3.612587121895222e-06,
+            "r11": 1.8673070459729155e-05,
+            "r07": 1.1939668809027791e-05,
+            "r08": 7.469245781560859e-06,
+            "r06": 0.9994940540558068,
+            "r02": 1.787662091936164e-05,
+            "r10": 7.342233947324954e-06,
+            "r16": 6.245149772871292e-05,
+            "r15": 1.8776356696229144e-05,
+            "r05": 4.284200772399656e-05,
+            "r03": 6.052114720089259e-06
+          },
+          "confidence": 0.9994940540558068
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "propiedad": 0.0026245848635872843,
+            "sexuales": 0.0006252476161625468,
+            "incivilidades": 0.8304425378401401,
+            "robos_violentos": 0.0011350658829797104,
+            "armas": 0.001251347612906172,
+            "vif": 0.002260963300048781,
+            "other": 0.08370159926833257,
+            "vida": 0.01067083630832886,
+            "drogas": 0.06728781730751407
+          },
+          "confidence": 0.8304425378401401
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.050851320025795774,
+          "confidence": 0.9491486799742043
+        }
+      },
+      "usage": {
+        "input_tokens": 1041,
+        "output_tokens": 0,
+        "cost": 0.0001041,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001041,
+          "upstream_inference_prompt_cost": 0.0001041,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085372-KNQPARe5DwW0S9iX9ZB6",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-016",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9835298095937021,
+          "confidence": 0.9835298095937021
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r07": 5.57540009831207e-05,
+            "r09": 0.0003064558272114572,
+            "r04": 7.245125364836723e-05,
+            "r02": 0.0003571505588082754,
+            "r12": 1.0022525703280764e-05,
+            "r11": 5.2086929738624856e-05,
+            "r15": 4.5895505312873616e-05,
+            "r16": 0.000257640197224808,
+            "r13": 0.00087179337953984,
+            "r14": 0.00021006533380003053,
+            "r01": 0.0001977009177694309,
+            "r03": 6.849492953581582e-05,
+            "r10": 0.00015522666438870565,
+            "r06": 0.0002226434800937611,
+            "unknown_or_abroad": 0.002478827829339129,
+            "r08": 5.140366502775989e-05,
+            "r05": 0.9945863870018745
+          },
+          "confidence": 0.9945863870018745
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "armas": 0.01452939784811557,
+            "propiedad": 0.000335120474752839,
+            "robos_violentos": 0.020645953327299196,
+            "vif": 0.0004735473318380199,
+            "vida": 0.9623746802320717,
+            "other": 0.0005935435310099997,
+            "sexuales": 0.00026201358231201747,
+            "drogas": 0.0004847660876492365,
+            "incivilidades": 0.00030097758495147757
+          },
+          "confidence": 0.9623746802320717
+        }
+      },
+      "usage": {
+        "input_tokens": 1036,
+        "output_tokens": 0,
+        "cost": 0.0001036,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001036,
+          "upstream_inference_prompt_cost": 0.0001036,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085373-9HnYJl55BQOAtbKuffRy",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-017",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0.00011481059701565145,
+            "drogas": 0.0001767441418784523,
+            "vif": 0.00020472199334735483,
+            "sexuales": 2.8935685556332497e-05,
+            "robos_violentos": 0.00456773670555823,
+            "incivilidades": 0.00016634005471415151,
+            "armas": 6.399771448166509e-05,
+            "propiedad": 0.9940204643764441,
+            "other": 0.0006562487310038455
+          },
+          "confidence": 0.9940204643764441
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "unknown_or_abroad": 0.0023669360992207384,
+            "r03": 9.188234467747807e-05,
+            "r07": 0.001063677792364279,
+            "r11": 4.673783825812105e-05,
+            "r10": 0.000208270507966264,
+            "r13": 0.00016850471736782637,
+            "r08": 0.9889574504520239,
+            "r02": 0.00017422010281572563,
+            "r12": 3.5843483319318624e-05,
+            "r06": 0.00011326884076663841,
+            "r15": 4.680519148311363e-05,
+            "r01": 0.00017009343452532578,
+            "r09": 0.0004854560530681984,
+            "r04": 4.283239826661454e-05,
+            "r16": 0.005662097680586198,
+            "r14": 0.00017836113875051502,
+            "r05": 0.0001875619245397037
+          },
+          "confidence": 0.9889574504520239
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9357210074793102,
+          "confidence": 0.9357210074793102
+        }
+      },
+      "usage": {
+        "input_tokens": 1044,
+        "output_tokens": 0,
+        "cost": 0.0001044,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001044,
+          "upstream_inference_prompt_cost": 0.0001044,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085374-7gAICuN3gpnoRcccGB8G",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-018",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r10",
+          "probabilities": {
+            "r12": 1.0299781424974118e-05,
+            "r15": 2.3378866002163808e-05,
+            "r09": 0.00023492639587544527,
+            "r08": 2.7054448159518684e-05,
+            "r05": 4.106038930876224e-05,
+            "r11": 4.531597137648653e-05,
+            "r16": 5.7560209470480035e-05,
+            "r03": 2.0820143762902083e-05,
+            "r02": 6.885061703790972e-05,
+            "r14": 0.00047204094975482314,
+            "r04": 1.3975770591897629e-05,
+            "r10": 0.9981807631345948,
+            "unknown_or_abroad": 0.0006812419615975882,
+            "r01": 3.902079840152086e-05,
+            "r13": 3.979853619644436e-05,
+            "r06": 2.573888484414526e-05,
+            "r07": 1.815314160031026e-05
+          },
+          "confidence": 0.9981807631345948
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9753238543760036,
+          "confidence": 0.9753238543760036
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "propiedad": 1.3749041119955461e-06,
+            "armas": 2.8221318471136604e-06,
+            "vif": 1.0371607751090055e-05,
+            "vida": 1.0827300922661785e-06,
+            "other": 7.1928680985132404e-06,
+            "sexuales": 1.164767980159121e-06,
+            "drogas": 0.999973549568052,
+            "incivilidades": 1.1235957733274334e-06,
+            "robos_violentos": 1.3178262934708498e-06
+          },
+          "confidence": 0.999973549568052
+        }
+      },
+      "usage": {
+        "input_tokens": 1031,
+        "output_tokens": 0,
+        "cost": 0.0001031,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001031,
+          "upstream_inference_prompt_cost": 0.0001031,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085374-2J5wtgAee3CcfEDwD0ye",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-019",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r12": 1.596042347303995e-06,
+            "r02": 1.6641217757626565e-05,
+            "r14": 1.9871130414626398e-05,
+            "r13": 0.9995820682272211,
+            "r04": 1.6529509836516534e-06,
+            "r03": 5.595638006741332e-06,
+            "r10": 1.1426929539079498e-05,
+            "r16": 8.084844114922711e-06,
+            "r07": 1.1291604787089963e-05,
+            "r08": 1.9678020859116995e-05,
+            "r01": 1.0131618443837836e-05,
+            "unknown_or_abroad": 0.0002506477201167783,
+            "r06": 8.43274748117538e-06,
+            "r11": 1.1269916319806313e-05,
+            "r09": 2.6555386842625528e-05,
+            "r15": 5.338264772281058e-06,
+            "r05": 9.717739992258267e-06
+          },
+          "confidence": 0.9995820682272211
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9817294356418145,
+          "confidence": 0.9817294356418145
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "other": 4.837952562662158e-05,
+            "vida": 0.007964057548946725,
+            "propiedad": 2.8868519277085926e-05,
+            "drogas": 5.096454278978357e-05,
+            "incivilidades": 0.0002778452897727092,
+            "robos_violentos": 0.00010577908901660387,
+            "sexuales": 3.1943386312789154e-05,
+            "armas": 2.1282292214439085e-05,
+            "vif": 0.9914708798060432
+          },
+          "confidence": 0.9914708798060432
+        }
+      },
+      "usage": {
+        "input_tokens": 1033,
+        "output_tokens": 0,
+        "cost": 0.0001033,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001033,
+          "upstream_inference_prompt_cost": 0.0001033,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085375-LaMlBHixRCKbzCnHwoxD",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-020",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9713713963894134,
+          "confidence": 0.9713713963894134
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r02": 2.4659846740113094e-06,
+            "r08": 1.2955896638610636e-06,
+            "r09": 2.998605614851032e-05,
+            "r16": 5.953696451283957e-06,
+            "r14": 1.583234313406833e-05,
+            "r03": 5.1062582706610425e-06,
+            "r12": 9.085218534080623e-07,
+            "r07": 1.325493039853256e-06,
+            "r01": 1.3491299396826529e-06,
+            "r06": 9.716510271729583e-07,
+            "r15": 5.827360442795992e-06,
+            "r05": 5.302277928351448e-07,
+            "r04": 0.9998640355500085,
+            "r10": 6.09446580575975e-06,
+            "unknown_or_abroad": 5.0721509851381564e-05,
+            "r13": 6.682312376010198e-06,
+            "r11": 9.138495201965053e-07
+          },
+          "confidence": 0.9998640355500085
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "drogas": 0.0019970624171330095,
+            "vida": 0.0009397681067664019,
+            "incivilidades": 0.00021057396020128071,
+            "vif": 0.00023493911305840355,
+            "sexuales": 0.00018098367182452072,
+            "other": 0.005296942315603925,
+            "robos_violentos": 0.0022380162969574523,
+            "armas": 0.9883512356747515,
+            "propiedad": 0.0005504784437035379
+          },
+          "confidence": 0.9883512356747515
+        }
+      },
+      "usage": {
+        "input_tokens": 1027,
+        "output_tokens": 0,
+        "cost": 0.0001027,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001027,
+          "upstream_inference_prompt_cost": 0.0001027,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085376-4VoVRZkcA3P0S2AuMtWA",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-021",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9867439151805607,
+          "confidence": 0.9867439151805607
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r16": 2.4583563201290826e-05,
+            "unknown_or_abroad": 0.00020508989036613497,
+            "r12": 2.0579108609950005e-06,
+            "r08": 3.3879581794461136e-06,
+            "r09": 6.359462500571155e-05,
+            "r05": 3.364258009286349e-06,
+            "r14": 2.6129963841551554e-05,
+            "r06": 5.703355731192112e-06,
+            "r10": 1.068192812290129e-05,
+            "r02": 1.15569257576258e-05,
+            "r04": 0.9995801127970597,
+            "r11": 3.507080138255809e-06,
+            "r13": 3.006238515351281e-05,
+            "r03": 8.619377545092759e-06,
+            "r07": 3.591707036424786e-06,
+            "r15": 1.2261896651043592e-05,
+            "r01": 5.6943773399553804e-06
+          },
+          "confidence": 0.9995801127970597
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "propiedad": 0.02908786095917088,
+            "drogas": 0.00017998349970264996,
+            "armas": 0.0006677931940870018,
+            "robos_violentos": 0.9595955877593199,
+            "other": 0.000733214739635501,
+            "sexuales": 0.000406257961933049,
+            "incivilidades": 0.00021601727648417484,
+            "vida": 0.008496347957946064,
+            "vif": 0.0006169366517207362
+          },
+          "confidence": 0.9595955877593199
+        }
+      },
+      "usage": {
+        "input_tokens": 1034,
+        "output_tokens": 0,
+        "cost": 0.0001034,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001034,
+          "upstream_inference_prompt_cost": 0.0001034,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085377-2QBOZbhkBvHmUo9qenxD",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-022",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9596197958822683,
+          "confidence": 0.9596197958822683
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r12": 0.0001238931636144756,
+            "r06": 0.0003387664505634759,
+            "r16": 0.00013318747401024742,
+            "unknown_or_abroad": 0.008453523348356999,
+            "r07": 0.00020666561917501104,
+            "r09": 0.00044927910422186456,
+            "r05": 0.00031412766447111375,
+            "r14": 0.00019277578248534617,
+            "r02": 0.0004223243972697062,
+            "r03": 0.0001560285558808629,
+            "r13": 0.9881221833151563,
+            "r01": 0.0002484560995330681,
+            "r11": 0.0001074841202621485,
+            "r04": 5.9989145905814006e-05,
+            "r10": 0.0004286740450307365,
+            "r08": 0.00022505168505013965,
+            "r15": 1.759002901263533e-05
+          },
+          "confidence": 0.9881221833151563
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "robos_violentos": 1.739592237666349e-05,
+            "drogas": 0.9997329692497334,
+            "vida": 2.379573591608355e-05,
+            "incivilidades": 6.9015883423685216e-06,
+            "propiedad": 1.4003821248817569e-05,
+            "armas": 8.616933874260532e-05,
+            "other": 5.733768882541098e-05,
+            "sexuales": 1.3983162830407166e-05,
+            "vif": 4.7443491984388565e-05
+          },
+          "confidence": 0.9997329692497334
+        }
+      },
+      "usage": {
+        "input_tokens": 1052,
+        "output_tokens": 0,
+        "cost": 0.0001052,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001052,
+          "upstream_inference_prompt_cost": 0.0001052,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085378-wLlaWn7MpI2kjwVwVVaO",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-023",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r05": 5.142897874178486e-06,
+            "r11": 1.252846544290143e-05,
+            "r09": 5.938893626192675e-05,
+            "r07": 1.8271067759594266e-05,
+            "r10": 1.9360916760908907e-05,
+            "r15": 1.044552689299664e-05,
+            "r12": 3.860413735738127e-06,
+            "r03": 6.717436127566707e-06,
+            "r14": 2.228036857990177e-05,
+            "unknown_or_abroad": 0.0005375725209576637,
+            "r08": 2.0486603281756287e-05,
+            "r06": 6.852212474546603e-06,
+            "r01": 1.1449585713483475e-05,
+            "r02": 1.9299418705292554e-05,
+            "r04": 1.5216954670034226e-06,
+            "r16": 1.3915174632180107e-05,
+            "r13": 0.9992309067593323
+          },
+          "confidence": 0.9992309067593323
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9551527089871119,
+          "confidence": 0.9551527089871119
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "other": 0.23615309496914882,
+            "armas": 0.0001413692203974251,
+            "drogas": 0.0002926700080104773,
+            "vida": 0.0032007771445820518,
+            "sexuales": 0.0016197499926829647,
+            "propiedad": 0.6329773166780176,
+            "vif": 0.001265185390843836,
+            "robos_violentos": 0.12412533554438983,
+            "incivilidades": 0.00022450105192692145
+          },
+          "confidence": 0.6329773166780176
+        }
+      },
+      "usage": {
+        "input_tokens": 1034,
+        "output_tokens": 0,
+        "cost": 0.0001034,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001034,
+          "upstream_inference_prompt_cost": 0.0001034,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085378-ZK7EcjaHrFmDysXmj0a1",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-024",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "incivilidades": 0.00012152712285401437,
+            "armas": 0.0019744102881616844,
+            "vida": 0.9797496279826112,
+            "sexuales": 0.0001955453013973529,
+            "other": 0.0006121958333003601,
+            "vif": 0.00025909694341584474,
+            "robos_violentos": 0.0009641448290374583,
+            "drogas": 0.016023188136859354,
+            "propiedad": 0.00010026356236270381
+          },
+          "confidence": 0.9797496279826112
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r04": 1.7955199294884161e-06,
+            "r02": 9.454847591378837e-06,
+            "r12": 2.3961884844977756e-06,
+            "r07": 4.456240714410827e-06,
+            "r09": 4.0966167002280406e-05,
+            "unknown_or_abroad": 0.00030794766041328866,
+            "r03": 3.76296654502298e-06,
+            "r10": 4.75259118483194e-06,
+            "r06": 6.919583960987846e-06,
+            "r08": 0.9995210068298019,
+            "r05": 4.414239367377657e-06,
+            "r11": 5.2253283285799415e-06,
+            "r16": 3.258205570123967e-05,
+            "r15": 4.803177481251427e-06,
+            "r13": 1.3409013757181593e-05,
+            "r14": 1.9715707624770022e-05,
+            "r01": 1.6391882111632812e-05
+          },
+          "confidence": 0.9995210068298019
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9819334889311157,
+          "confidence": 0.9819334889311157
+        }
+      },
+      "usage": {
+        "input_tokens": 1034,
+        "output_tokens": 0,
+        "cost": 0.0001034,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001034,
+          "upstream_inference_prompt_cost": 0.0001034,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085379-RJLtuOwOt9Pejgy5bbd4",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-025",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.04499824593984385,
+          "confidence": 0.9550017540601562
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r14": 7.4133833181471956e-06,
+            "r04": 5.2355847083166e-07,
+            "r13": 1.1243378587842442e-05,
+            "r10": 3.220587688984715e-06,
+            "r03": 7.208217442298304e-07,
+            "r07": 8.366719806463001e-07,
+            "r16": 8.313069631182559e-06,
+            "r12": 2.859061125377847e-07,
+            "r02": 5.470312036219733e-06,
+            "unknown_or_abroad": 2.8916569694268934e-05,
+            "r06": 2.335413496694189e-06,
+            "r11": 1.4784801887705076e-06,
+            "r15": 1.2977303630083393e-06,
+            "r05": 0.9999158840330785,
+            "r09": 8.714714520450505e-06,
+            "r08": 1.6752177136019296e-06,
+            "r01": 1.6701513740616144e-06
+          },
+          "confidence": 0.9999158840330785
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "other": 0.05072038676165903,
+            "vida": 0.0011104463693691296,
+            "vif": 0.0010329514087957868,
+            "propiedad": 0.001610689949929821,
+            "sexuales": 0.00045036621570195364,
+            "incivilidades": 0.9415035168335164,
+            "armas": 0.0010137222489060036,
+            "robos_violentos": 0.0005443292179103695,
+            "drogas": 0.0020135909942115325
+          },
+          "confidence": 0.9415035168335164
+        }
+      },
+      "usage": {
+        "input_tokens": 1034,
+        "output_tokens": 0,
+        "cost": 0.0001034,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001034,
+          "upstream_inference_prompt_cost": 0.0001034,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085381-OzxjxQSPn36AARCMgVdg",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-026",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "sexuales": 1.592100139043773e-05,
+            "vif": 6.961452564268457e-05,
+            "robos_violentos": 0.9981756416884559,
+            "propiedad": 0.00149602350181066,
+            "incivilidades": 6.449927591860527e-06,
+            "other": 6.274982269506958e-06,
+            "armas": 4.245616506545776e-05,
+            "vida": 0.00017931602935605928,
+            "drogas": 8.302178417627334e-06
+          },
+          "confidence": 0.9981756416884559
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r11": 5.331091965610459e-05,
+            "r03": 2.494223314525361e-05,
+            "r10": 8.168219541832777e-05,
+            "r16": 6.434806389308996e-05,
+            "r05": 0.00010260006846104346,
+            "r08": 9.570111138822705e-05,
+            "r15": 8.287909764717158e-06,
+            "r01": 2.8922295988861776e-05,
+            "r12": 1.8060901124460305e-05,
+            "r13": 0.9974755399902905,
+            "r06": 3.5704869179488375e-05,
+            "r09": 0.00014091199996427858,
+            "r04": 4.631774781196625e-06,
+            "unknown_or_abroad": 0.001604258726052204,
+            "r14": 0.0001432935687560596,
+            "r02": 6.553654045225065e-05,
+            "r07": 5.226683168401677e-05
+          },
+          "confidence": 0.9974755399902905
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9708407767593192,
+          "confidence": 0.9708407767593192
+        }
+      },
+      "usage": {
+        "input_tokens": 1034,
+        "output_tokens": 0,
+        "cost": 0.0001034,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001034,
+          "upstream_inference_prompt_cost": 0.0001034,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085381-LsaraxsEPlofHQ20rr0w",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-027",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "vif": 0.00017697616181616674,
+            "armas": 0.9989133948980318,
+            "other": 9.15518912391088e-05,
+            "robos_violentos": 0.000420641569809921,
+            "drogas": 5.422046113611699e-05,
+            "propiedad": 0.00010082259190923649,
+            "vida": 0.00017751335073167072,
+            "incivilidades": 4.098485551534405e-05,
+            "sexuales": 2.3894219810493587e-05
+          },
+          "confidence": 0.9989133948980318
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9752894195038004,
+          "confidence": 0.9752894195038004
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r02",
+          "probabilities": {
+            "r09": 3.1178860945908876e-05,
+            "r13": 5.579047890626095e-06,
+            "r03": 5.7356955243847675e-06,
+            "r16": 3.044491379365522e-06,
+            "r15": 2.20318865252459e-06,
+            "r06": 2.300135211026907e-06,
+            "r04": 2.7962906192612493e-06,
+            "r12": 4.4796192915435275e-07,
+            "r01": 2.7038953666683703e-05,
+            "r08": 2.2440238250734e-06,
+            "r14": 6.745705858977462e-06,
+            "r05": 3.872336782220213e-06,
+            "unknown_or_abroad": 3.411088379803366e-05,
+            "r07": 2.2302585002505742e-06,
+            "r11": 6.516661091990094e-06,
+            "r10": 6.285303126464917e-06,
+            "r02": 0.9998576702011979
+          },
+          "confidence": 0.9998576702011979
+        }
+      },
+      "usage": {
+        "input_tokens": 1039,
+        "output_tokens": 0,
+        "cost": 0.0001039,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001039,
+          "upstream_inference_prompt_cost": 0.0001039,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085382-rzC53oL4jxIZrcbGKvwo",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-028",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "incivilidades": 0.015187141680643598,
+            "robos_violentos": 0.004024214955857203,
+            "other": 0.0006198477838706116,
+            "sexuales": 0.0003199949974566719,
+            "armas": 0.0046654828349351075,
+            "vida": 0.03275873862094604,
+            "vif": 0.9419817787744459,
+            "propiedad": 0.00020044416715672556,
+            "drogas": 0.0002423561846882429
+          },
+          "confidence": 0.9419817787744459
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r05": 3.229263741366631e-06,
+            "r04": 2.371939799362246e-06,
+            "r01": 4.5393013784702985e-06,
+            "r03": 3.197454511175899e-06,
+            "r15": 2.5266992839352217e-06,
+            "r11": 3.091227478664709e-06,
+            "r14": 2.622681513077904e-05,
+            "r06": 4.71116818505152e-06,
+            "r16": 2.1982648441930787e-05,
+            "r08": 7.972346275020808e-06,
+            "r12": 4.9225367224284436e-06,
+            "r10": 1.4944130368763891e-05,
+            "r02": 6.230412751982554e-06,
+            "r09": 0.9997851602328207,
+            "r13": 7.86499109069004e-06,
+            "unknown_or_abroad": 9.948469380155168e-05,
+            "r07": 1.5441382179963682e-06
+          },
+          "confidence": 0.9997851602328207
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.979996587026186,
+          "confidence": 0.979996587026186
+        }
+      },
+      "usage": {
+        "input_tokens": 1045,
+        "output_tokens": 0,
+        "cost": 0.0001045,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001045,
+          "upstream_inference_prompt_cost": 0.0001045,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085383-Jj6OMVhWWpbLwRRdvVjU",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-029",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "incivilidades": 8.419198343727764e-06,
+            "other": 1.8209052881669937e-05,
+            "drogas": 1.7431231062598437e-05,
+            "vida": 0.0008472095961726602,
+            "vif": 9.927646066794088e-05,
+            "armas": 7.722918522315256e-05,
+            "robos_violentos": 0.9982069611010655,
+            "propiedad": 0.0006991576172740759,
+            "sexuales": 2.610655730872259e-05
+          },
+          "confidence": 0.9982069611010655
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r14": 4.5592886266718115e-05,
+            "r02": 2.0125187910166073e-05,
+            "r10": 1.3036893735299394e-05,
+            "r16": 1.596753128094856e-05,
+            "unknown_or_abroad": 0.00048253099751683444,
+            "r08": 3.583674386747299e-05,
+            "r07": 4.592594205584093e-05,
+            "r01": 2.3846887590880282e-05,
+            "r09": 6.544733449849963e-05,
+            "r03": 6.924198574428161e-06,
+            "r12": 3.6804103492696713e-06,
+            "r11": 7.05797896459205e-06,
+            "r04": 4.986247849767109e-06,
+            "r06": 1.7372904261366e-05,
+            "r15": 1.2740190712814676e-05,
+            "r13": 0.9991681896289859,
+            "r05": 3.0738035578999656e-05
+          },
+          "confidence": 0.9991681896289859
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9774096282092107,
+          "confidence": 0.9774096282092107
+        }
+      },
+      "usage": {
+        "input_tokens": 1043,
+        "output_tokens": 0,
+        "cost": 0.0001043,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001043,
+          "upstream_inference_prompt_cost": 0.0001043,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085384-dzX9qx8twLsd59rSMi8m",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-030",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.03518192296919966,
+          "confidence": 0.9648180770308004
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "incivilidades": 0.6400972434281117,
+            "robos_violentos": 0.023300916146123285,
+            "armas": 0.002052410075708116,
+            "other": 0.07994706184129313,
+            "propiedad": 0.17727085354276048,
+            "vif": 0.004425066213538688,
+            "vida": 0.004950775113918718,
+            "drogas": 0.06651805351629225,
+            "sexuales": 0.0014376201222536206
+          },
+          "confidence": 0.6400972434281117
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r01",
+          "probabilities": {
+            "r01": 0.9972819544448457,
+            "unknown_or_abroad": 0.0015206681260902545,
+            "r13": 0.00041373491329696585,
+            "r06": 4.963881353564038e-05,
+            "r11": 2.0794177867554105e-05,
+            "r09": 0.00010851651207161354,
+            "r02": 0.00016680292173755268,
+            "r04": 1.3583859012384736e-05,
+            "r16": 4.7839905800284334e-05,
+            "r03": 5.0252686754621635e-05,
+            "r15": 0.0001165051903270185,
+            "r12": 1.085990727972975e-05,
+            "r07": 8.432801279644307e-06,
+            "r05": 2.049574373742676e-05,
+            "r10": 0.0001024439353225479,
+            "r08": 1.5598407740731155e-05,
+            "r14": 5.1877653300379694e-05
+          },
+          "confidence": 0.9972819544448457
+        }
+      },
+      "usage": {
+        "input_tokens": 1049,
+        "output_tokens": 0,
+        "cost": 0.0001049,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001049,
+          "upstream_inference_prompt_cost": 0.0001049,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085385-YW3p937RrgAxXP3HCw7H",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-031",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r12": 5.444252349195339e-06,
+            "r10": 8.903693214339476e-05,
+            "r06": 5.0289318899700754e-05,
+            "r09": 0.00011112573127994143,
+            "r02": 9.462470187236919e-05,
+            "r14": 8.636407756303124e-05,
+            "r07": 1.944184379798095e-05,
+            "r15": 3.726991315745506e-05,
+            "r04": 2.4782783483735874e-05,
+            "r03": 1.884314203417092e-05,
+            "r13": 0.0002109709070413506,
+            "unknown_or_abroad": 0.0012984693249223282,
+            "r08": 3.055925636341186e-05,
+            "r01": 7.748302979461888e-05,
+            "r11": 1.9057805847321853e-05,
+            "r05": 0.9976233327611636,
+            "r16": 0.00020290421828665837
+          },
+          "confidence": 0.9976233327611636
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "drogas": 0.008771774542918082,
+            "armas": 0.9792000065990313,
+            "robos_violentos": 0.005239074798167103,
+            "vida": 0.000954444946190244,
+            "propiedad": 0.0008847939710672953,
+            "other": 0.004230643139574486,
+            "vif": 0.0003071649101123257,
+            "sexuales": 0.00015551581182866083,
+            "incivilidades": 0.0002565812811106941
+          },
+          "confidence": 0.9792000065990313
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9795326306483941,
+          "confidence": 0.9795326306483941
+        }
+      },
+      "usage": {
+        "input_tokens": 1041,
+        "output_tokens": 0,
+        "cost": 0.0001041,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001041,
+          "upstream_inference_prompt_cost": 0.0001041,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085386-0CNWr6ZP6UoJexFlfLuP",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-032",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r11": 8.149173880387696e-06,
+            "r01": 1.914742839836595e-05,
+            "r14": 4.520681185679139e-05,
+            "r02": 2.123870422414408e-05,
+            "r16": 0.00010605871294032954,
+            "r10": 3.225600710541364e-05,
+            "unknown_or_abroad": 0.0018932388229164821,
+            "r04": 6.005031645328707e-06,
+            "r06": 2.5178903029860204e-05,
+            "r03": 4.351136191843713e-06,
+            "r08": 5.509034504911739e-06,
+            "r12": 2.7411825849073477e-06,
+            "r13": 7.751980406745197e-05,
+            "r07": 5.59263082277027e-06,
+            "r05": 0.9976851779785042,
+            "r09": 4.9791083162917685e-05,
+            "r15": 1.2837554163903086e-05
+          },
+          "confidence": 0.9976851779785042
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "robos_violentos": 0.001550769661336898,
+            "vif": 0.0026729559492765006,
+            "incivilidades": 0.03391791458004409,
+            "sexuales": 0.00024148592934204418,
+            "propiedad": 0.004136750488983138,
+            "vida": 0.0048401717998166095,
+            "other": 0.9503595867686274,
+            "armas": 0.0012024838073262428,
+            "drogas": 0.0010778810152470817
+          },
+          "confidence": 0.9503595867686274
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.05207537122009363,
+          "confidence": 0.9479246287799064
+        }
+      },
+      "usage": {
+        "input_tokens": 1036,
+        "output_tokens": 0,
+        "cost": 0.0001036,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001036,
+          "upstream_inference_prompt_cost": 0.0001036,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085387-GhsL3iIvPL5OMqKlXqU3",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-033",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r06": 1.9413951942306434e-05,
+            "r04": 5.103880200667312e-06,
+            "r03": 1.408946999971861e-05,
+            "r13": 0.9991298188812181,
+            "r14": 3.833686254113021e-05,
+            "r11": 2.0509678929384764e-05,
+            "r15": 1.4372923895978382e-05,
+            "r07": 2.536334403393241e-05,
+            "r12": 4.120127147545748e-06,
+            "r05": 2.5762611169297298e-05,
+            "unknown_or_abroad": 0.0005383143147302063,
+            "r09": 3.863842663391244e-05,
+            "r10": 2.1160160980514225e-05,
+            "r01": 2.407764837440273e-05,
+            "r16": 1.9554204233394597e-05,
+            "r08": 2.8211596865505064e-05,
+            "r02": 3.3151917104184534e-05
+          },
+          "confidence": 0.9991298188812181
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "armas": 9.0194007735265e-05,
+            "other": 6.707189478274312e-05,
+            "propiedad": 0.0035101509860144824,
+            "vida": 0.001402543399937949,
+            "vif": 0.00011542437976865797,
+            "sexuales": 2.9701952767875655e-05,
+            "drogas": 5.2314612024004936e-05,
+            "incivilidades": 1.5801629892720136e-05,
+            "robos_violentos": 0.9947167971370762
+          },
+          "confidence": 0.9947167971370762
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9827023718146429,
+          "confidence": 0.9827023718146429
+        }
+      },
+      "usage": {
+        "input_tokens": 1041,
+        "output_tokens": 0,
+        "cost": 0.0001041,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001041,
+          "upstream_inference_prompt_cost": 0.0001041,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085387-bsHwj3NFATpr8Ky9SDdd",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-034",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "unknown_or_abroad": 0.009112304589968683,
+            "r15": 9.697236201186511e-05,
+            "r01": 0.00019847025430081217,
+            "r05": 0.0016838041866507852,
+            "r11": 5.8127040359218715e-05,
+            "r06": 0.000325366266912817,
+            "r10": 0.00041782218622927173,
+            "r08": 0.0005012718741396553,
+            "r12": 2.587201139373416e-05,
+            "r09": 0.00021512986787167545,
+            "r13": 0.9861598345228852,
+            "r07": 0.00028487577048309055,
+            "r14": 0.0001025696535188889,
+            "r02": 0.00031351281628766317,
+            "r03": 0.0002243799637155223,
+            "r16": 0.00010078338654786124,
+            "r04": 0.00017890324672353725
+          },
+          "confidence": 0.9861598345228852
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "drogas": 0.9999061018335959,
+            "vif": 2.2652669853084685e-05,
+            "other": 2.1343341803542367e-05,
+            "vida": 3.837980136531897e-06,
+            "sexuales": 5.39115395864995e-06,
+            "armas": 2.384512217535338e-05,
+            "incivilidades": 1.9731882216686037e-06,
+            "propiedad": 6.8715090315236455e-06,
+            "robos_violentos": 7.983201223672546e-06
+          },
+          "confidence": 0.9999061018335959
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9736250140815776,
+          "confidence": 0.9736250140815776
+        }
+      },
+      "usage": {
+        "input_tokens": 1035,
+        "output_tokens": 0,
+        "cost": 0.0001035,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001035,
+          "upstream_inference_prompt_cost": 0.0001035,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085388-2Cj3Ii2eYtYbGHZl59sZ",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-035",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9785774808638277,
+          "confidence": 0.9785774808638277
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "other": 1.1300169964393591e-05,
+            "propiedad": 1.4952179051699408e-06,
+            "incivilidades": 9.425644613068072e-07,
+            "vida": 1.3059917748029077e-06,
+            "armas": 4.305322062680892e-06,
+            "vif": 1.1335551202165473e-05,
+            "sexuales": 3.166780354594775e-06,
+            "robos_violentos": 1.2749819828374222e-06,
+            "drogas": 0.999964873420292
+          },
+          "confidence": 0.999964873420292
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r15": 4.523744499862105e-06,
+            "r14": 2.7989430520502273e-05,
+            "r12": 3.1600650023757226e-06,
+            "r03": 1.1561837813741926e-05,
+            "r11": 7.853090571551565e-06,
+            "r08": 0.9987349205619405,
+            "r02": 3.2862940810171974e-05,
+            "r09": 8.656398816593545e-05,
+            "r05": 8.754613006680943e-05,
+            "r10": 2.020190996808936e-05,
+            "r01": 3.6108923240511616e-05,
+            "r06": 1.9945577782288498e-05,
+            "unknown_or_abroad": 0.0006072917089147429,
+            "r04": 5.929011055087671e-06,
+            "r16": 0.0002679762367129994,
+            "r07": 1.0624035340118798e-05,
+            "r13": 3.494080759460306e-05
+          },
+          "confidence": 0.9987349205619405
+        }
+      },
+      "usage": {
+        "input_tokens": 1044,
+        "output_tokens": 0,
+        "cost": 0.0001044,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001044,
+          "upstream_inference_prompt_cost": 0.0001044,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085389-OCZLunWI7IvO2nrPlBpK",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-036",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.941900417582535,
+          "confidence": 0.941900417582535
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r05": 0.003788163844167587,
+            "r09": 0.0007777074470928594,
+            "r14": 0.0003603180155844011,
+            "r01": 0.00048510139394624096,
+            "r02": 0.0012007428270563614,
+            "r04": 0.00012596926157636563,
+            "unknown_or_abroad": 0.01588234554180924,
+            "r10": 0.0005452144578110998,
+            "r11": 8.913003562745873e-05,
+            "r12": 6.962709988533204e-05,
+            "r06": 0.0005067023138055999,
+            "r16": 0.00023080681410339384,
+            "r13": 0.9745575673868505,
+            "r03": 0.00013251516624916286,
+            "r07": 0.0005133258433381528,
+            "r08": 0.0005505218472331824,
+            "r15": 0.00018424070386314822
+          },
+          "confidence": 0.9745575673868505
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "armas": 0.00010198732365230507,
+            "vida": 0.016209408740708003,
+            "incivilidades": 8.354820611293116e-05,
+            "robos_violentos": 0.9589161260661934,
+            "sexuales": 0.0004160124345531706,
+            "propiedad": 0.023657582395528953,
+            "other": 0.00020690294183390662,
+            "vif": 0.00035268690921590596,
+            "drogas": 5.5744982201406654e-05
+          },
+          "confidence": 0.9589161260661934
+        }
+      },
+      "usage": {
+        "input_tokens": 1032,
+        "output_tokens": 0,
+        "cost": 0.0001032,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001032,
+          "upstream_inference_prompt_cost": 0.0001032,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085390-jBwPK9gpyXKc0RxvBcXr",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-037",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r09": 0.00012078279897953098,
+            "r02": 8.983060150719232e-05,
+            "r01": 5.977038482615508e-05,
+            "r08": 4.6319923219583296e-05,
+            "r05": 0.00018553378049763943,
+            "r12": 1.3796189659110997e-05,
+            "r16": 0.0001110197536982268,
+            "unknown_or_abroad": 0.0018661554681085925,
+            "r03": 4.1998328646480276e-05,
+            "r13": 0.9970820019352049,
+            "r06": 4.8965131648646455e-05,
+            "r14": 0.00010689951039933401,
+            "r15": 3.384348683723482e-05,
+            "r07": 7.216013031257273e-05,
+            "r10": 7.762973822800055e-05,
+            "r04": 1.3925706816369076e-05,
+            "r11": 2.9367131410295662e-05
+          },
+          "confidence": 0.9970820019352049
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "robos_violentos": 0.028498358276367975,
+            "armas": 0.0037184376325773783,
+            "incivilidades": 0.365561547986989,
+            "drogas": 0.0004699682600090746,
+            "other": 0.0035739818140550174,
+            "vif": 0.005245858316898929,
+            "sexuales": 0.0005860373614687223,
+            "propiedad": 0.0005123954364841881,
+            "vida": 0.5918334149151498
+          },
+          "confidence": 0.5918334149151498
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9596393599069958,
+          "confidence": 0.9596393599069958
+        }
+      },
+      "usage": {
+        "input_tokens": 1042,
+        "output_tokens": 0,
+        "cost": 0.0001042,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001042,
+          "upstream_inference_prompt_cost": 0.0001042,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085390-uSpDK7QWNqERQ8xXZrbO",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-038",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.04605744838982587,
+          "confidence": 0.9539425516101742
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r12": 3.283327370242795e-06,
+            "r15": 1.363785670940294e-05,
+            "r04": 1.348861522605326e-05,
+            "r02": 3.605618842355448e-05,
+            "r11": 1.1712341166271295e-05,
+            "r03": 8.577140436092295e-06,
+            "r14": 6.020369742278909e-05,
+            "r16": 0.00010127282883176004,
+            "r09": 7.664592781735935e-05,
+            "r05": 0.9988588202089277,
+            "r08": 9.492616655235933e-06,
+            "r13": 0.00020342228643827623,
+            "unknown_or_abroad": 0.0004899497479743823,
+            "r07": 8.276181227450488e-06,
+            "r06": 4.0812852520378824e-05,
+            "r01": 2.4667381923840867e-05,
+            "r10": 3.968080092924187e-05
+          },
+          "confidence": 0.9988588202089277
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "drogas": 0.0005322812468268937,
+            "propiedad": 0.5129501775478441,
+            "armas": 0.0005278036618550948,
+            "vida": 0.001776805691878189,
+            "vif": 0.0018240241798958667,
+            "incivilidades": 0.0008987923365683046,
+            "robos_violentos": 0.45692749725037446,
+            "sexuales": 0.0007126474322380401,
+            "other": 0.023849970652519037
+          },
+          "confidence": 0.5129501775478441
+        }
+      },
+      "usage": {
+        "input_tokens": 1039,
+        "output_tokens": 0,
+        "cost": 0.0001039,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001039,
+          "upstream_inference_prompt_cost": 0.0001039,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085391-KszaNtqaJZkGgSTVi4GS",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-039",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r07": 1.953255056170826e-05,
+            "r12": 1.8997176380129097e-05,
+            "r16": 6.97917647150044e-05,
+            "r09": 0.0001598195516648992,
+            "r03": 8.333836258363146e-05,
+            "r04": 0.997797101705308,
+            "r06": 3.638221901633845e-05,
+            "unknown_or_abroad": 0.0013029899738504092,
+            "r10": 7.866229938454583e-05,
+            "r05": 3.058085354688889e-05,
+            "r02": 5.299046768315793e-05,
+            "r14": 9.40332047137931e-05,
+            "r08": 2.147625985836042e-05,
+            "r11": 1.5811757786919685e-05,
+            "r15": 2.656439349391469e-05,
+            "r01": 4.156248022025863e-05,
+            "r13": 0.00015036497923226163
+          },
+          "confidence": 0.997797101705308
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "sexuales": 0.00012329908459833441,
+            "robos_violentos": 0.0027815798382085535,
+            "other": 7.331485207319328e-05,
+            "armas": 0.0006446500955040097,
+            "incivilidades": 0.004939030904924492,
+            "vida": 0.9896257961196255,
+            "propiedad": 0.00010645114058999573,
+            "vif": 0.0016094281538411004,
+            "drogas": 9.644981063487209e-05
+          },
+          "confidence": 0.9896257961196255
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9729907474600245,
+          "confidence": 0.9729907474600245
+        }
+      },
+      "usage": {
+        "input_tokens": 1038,
+        "output_tokens": 0,
+        "cost": 0.0001038,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001038,
+          "upstream_inference_prompt_cost": 0.0001038,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085392-yxp42rTdxcd9m6dSkhOm",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-040",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r06",
+          "probabilities": {
+            "r11": 4.069265818627445e-05,
+            "r07": 3.3303979656792696e-05,
+            "r14": 8.796213627482263e-05,
+            "r09": 0.00015193219181489445,
+            "r02": 3.648939726258886e-05,
+            "r12": 9.44208613703023e-06,
+            "r16": 0.0002251553566805056,
+            "r05": 0.00016149762746170098,
+            "r13": 0.00019863259302367944,
+            "r01": 5.928170934547516e-05,
+            "unknown_or_abroad": 0.0005170714256002839,
+            "r10": 3.312734953238111e-05,
+            "r06": 0.998368424528891,
+            "r04": 5.822983967879404e-06,
+            "r03": 1.5688297593897163e-05,
+            "r15": 2.37331464177835e-05,
+            "r08": 3.1742532152541713e-05
+          },
+          "confidence": 0.998368424528891
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.976636426855942,
+          "confidence": 0.976636426855942
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "armas": 0.00015498688554624657,
+            "vida": 0.030658732171020164,
+            "sexuales": 6.969702347964352e-05,
+            "other": 0.00021411312356985616,
+            "propiedad": 9.260551931473343e-05,
+            "incivilidades": 0.004287709895371096,
+            "robos_violentos": 0.0004965448677438735,
+            "drogas": 0.00015999456091373741,
+            "vif": 0.9638656159530407
+          },
+          "confidence": 0.9638656159530407
+        }
+      },
+      "usage": {
+        "input_tokens": 1037,
+        "output_tokens": 0,
+        "cost": 0.0001037,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001037,
+          "upstream_inference_prompt_cost": 0.0001037,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085392-4LWIfEl1gM6WibRcYzXJ",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-041",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "unknown_or_abroad": 0.00013114963479860084,
+            "r10": 1.72767450874408e-05,
+            "r07": 2.7027591231468084e-06,
+            "r16": 1.0855937683113253e-05,
+            "r08": 2.6707259113931133e-06,
+            "r01": 8.346444765259027e-06,
+            "r09": 5.8718555050856306e-05,
+            "r06": 3.1898657444681064e-06,
+            "r15": 9.930722939681716e-06,
+            "r11": 5.02471332055072e-06,
+            "r05": 2.4821030814757496e-06,
+            "r03": 1.365965507340439e-05,
+            "r12": 2.0063471458696542e-06,
+            "r04": 0.9996729173199307,
+            "r02": 1.2104784749680538e-05,
+            "r14": 3.524758323272573e-05,
+            "r13": 1.1716102361682701e-05
+          },
+          "confidence": 0.9996729173199307
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.03464670778380721,
+          "confidence": 0.9653532922161928
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "sexuales": 0.0002676501343530939,
+            "other": 0.014762351230590266,
+            "vif": 0.001756006587967194,
+            "incivilidades": 0.9130843389655088,
+            "robos_violentos": 0.00038919103174359446,
+            "vida": 0.00061158196825912,
+            "propiedad": 0.00029318121184521866,
+            "drogas": 0.06838239320925249,
+            "armas": 0.00045330566048022876
+          },
+          "confidence": 0.9130843389655088
+        }
+      },
+      "usage": {
+        "input_tokens": 1039,
+        "output_tokens": 0,
+        "cost": 0.0001039,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001039,
+          "upstream_inference_prompt_cost": 0.0001039,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085393-7I2cOruB0whCdhk0YuWS",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-042",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 1.1618295586002665e-06,
+            "vif": 2.133680577713139e-05,
+            "armas": 8.132204439091035e-06,
+            "incivilidades": 2.14039890242115e-06,
+            "robos_violentos": 2.7738101339789226e-06,
+            "other": 1.5588144699279564e-05,
+            "propiedad": 8.115810401969977e-06,
+            "drogas": 0.9999372987722821,
+            "sexuales": 3.4522238056546083e-06
+          },
+          "confidence": 0.9999372987722821
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r12",
+          "probabilities": {
+            "r05": 1.669320518479531e-05,
+            "r04": 9.500695264633445e-06,
+            "r13": 0.00010063643461663424,
+            "r15": 1.0845810168421669e-05,
+            "r07": 8.244088436686997e-06,
+            "r01": 4.886830167230215e-05,
+            "r09": 0.00019607720016487246,
+            "r16": 8.075991327590765e-05,
+            "r10": 6.40456888477608e-05,
+            "r02": 7.521250763841435e-05,
+            "r14": 6.453311014841213e-05,
+            "r11": 0.0001000519271286339,
+            "r08": 1.8900371945962025e-05,
+            "r06": 3.818446172988214e-05,
+            "unknown_or_abroad": 0.0015704227642595818,
+            "r12": 0.9975699685186431,
+            "r03": 2.705500087383881e-05
+          },
+          "confidence": 0.9975699685186431
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.975739521030175,
+          "confidence": 0.975739521030175
+        }
+      },
+      "usage": {
+        "input_tokens": 1037,
+        "output_tokens": 0,
+        "cost": 0.0001037,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001037,
+          "upstream_inference_prompt_cost": 0.0001037,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085394-eNguKTbmBSYOG6NfjSyz",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-043",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r01": 0.0008138710960519921,
+            "r10": 0.0004794019799640113,
+            "r11": 0.0001086299350272854,
+            "r07": 0.009283258999256477,
+            "r15": 0.00011728302191167585,
+            "r04": 0.0058993804946031415,
+            "r06": 0.01479496115470875,
+            "r12": 0.00012239664139356943,
+            "r09": 0.001308449712694082,
+            "r02": 0.0017341682202355103,
+            "unknown_or_abroad": 0.844506833485511,
+            "r05": 0.03752617536580121,
+            "r03": 0.0007301688180035177,
+            "r08": 0.0042300642709182535,
+            "r14": 0.0011780164207634075,
+            "r16": 0.005917682358014458,
+            "r13": 0.07124925802514165
+          },
+          "confidence": 0.844506833485511
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.01,
+          "confidence": 0.99
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "robos_violentos": 3.323320706784331e-06,
+            "vida": 9.771118194431119e-06,
+            "sexuales": 1.4830018138035958e-06,
+            "other": 0.9999196582214702,
+            "armas": 1.2310390976321773e-06,
+            "propiedad": 1.0497570506935907e-06,
+            "vif": 5.657735481608754e-05,
+            "drogas": 2.449981660519688e-06,
+            "incivilidades": 4.456205189708378e-06
+          },
+          "confidence": 0.9999196582214702
+        }
+      },
+      "usage": {
+        "input_tokens": 1029,
+        "output_tokens": 0,
+        "cost": 0.0001029,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001029,
+          "upstream_inference_prompt_cost": 0.0001029,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085395-PJDZWcpgUw9ANB2NezuU",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-044",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r12": 3.5893398981193105e-05,
+            "r03": 6.572118613900357e-05,
+            "r07": 0.0001584830229146613,
+            "r11": 6.567607447140751e-05,
+            "r04": 2.507063409990373e-05,
+            "r15": 1.2352649699717458e-05,
+            "r05": 0.00015257043968608145,
+            "r08": 0.00012963831134799525,
+            "r06": 0.010594235666383747,
+            "r10": 0.0001910722380038119,
+            "r02": 0.0001985643544113351,
+            "r16": 0.00010777528233274994,
+            "r09": 0.0001958878821369979,
+            "r14": 0.00022423985567841996,
+            "unknown_or_abroad": 0.00982448976816883,
+            "r01": 0.00014512904863902832,
+            "r13": 0.977873200186905
+          },
+          "confidence": 0.977873200186905
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.01230346795596327,
+          "confidence": 0.9876965320440367
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 5.900225915540466e-05,
+            "robos_violentos": 2.0751599776429577e-05,
+            "vif": 0.00022486982338803198,
+            "armas": 1.3584619959958498e-05,
+            "propiedad": 2.9421882878317507e-05,
+            "sexuales": 2.5314386832015993e-05,
+            "other": 0.9995756846609628,
+            "drogas": 2.5591835658677557e-05,
+            "incivilidades": 2.5778931388418155e-05
+          },
+          "confidence": 0.9995756846609628
+        }
+      },
+      "usage": {
+        "input_tokens": 1034,
+        "output_tokens": 0,
+        "cost": 0.0001034,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001034,
+          "upstream_inference_prompt_cost": 0.0001034,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085396-xsFzD02ztnc85I66knzq",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-045",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.01,
+          "confidence": 0.99
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "robos_violentos": 1.6691856097835468e-05,
+            "other": 0.9994792063228186,
+            "vida": 0.0002477828549168281,
+            "drogas": 1.0999592011719221e-05,
+            "armas": 6.3543688921069344e-06,
+            "vif": 0.00019394763074229184,
+            "sexuales": 2.5901518269157813e-05,
+            "propiedad": 1.1509787572060688e-05,
+            "incivilidades": 7.606068679422481e-06
+          },
+          "confidence": 0.9994792063228186
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r02",
+          "probabilities": {
+            "r01": 3.3446134759366485e-05,
+            "r10": 1.6374039226839014e-05,
+            "r05": 5.641732082477257e-06,
+            "r07": 3.3085726905360586e-06,
+            "r14": 1.0436737567685668e-05,
+            "r02": 0.998874966546124,
+            "r13": 1.4612370252886647e-05,
+            "r08": 3.150373172850929e-06,
+            "r09": 2.643400955535805e-05,
+            "r12": 3.5233631217774717e-07,
+            "r03": 6.409145735878756e-06,
+            "r06": 3.801112033236964e-06,
+            "r16": 5.795495200535491e-06,
+            "r11": 8.178338081793489e-06,
+            "r15": 2.2356242630801893e-06,
+            "unknown_or_abroad": 0.0009810193043469984,
+            "r04": 3.838128594593133e-06
+          },
+          "confidence": 0.998874966546124
+        }
+      },
+      "usage": {
+        "input_tokens": 1032,
+        "output_tokens": 0,
+        "cost": 0.0001032,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001032,
+          "upstream_inference_prompt_cost": 0.0001032,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085397-Xzk17REjPUPhxoUfZUNm",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-046",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9827627063859727,
+          "confidence": 0.9827627063859727
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "incivilidades": 0.23204331474333856,
+            "sexuales": 0.00036894114360428684,
+            "drogas": 0.0035816358040828317,
+            "robos_violentos": 0.009783979528968046,
+            "other": 0.2677376620374881,
+            "armas": 0.40047634702278506,
+            "propiedad": 0.004684967849709501,
+            "vida": 0.07889351712590555,
+            "vif": 0.0024296347441181464
+          },
+          "confidence": 0.40047634702278506
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r12": 1.502639908789358e-06,
+            "r13": 0.9997493604389062,
+            "r01": 1.2498156567202379e-05,
+            "unknown_or_abroad": 9.357299850688819e-05,
+            "r06": 8.503679174762081e-06,
+            "r09": 2.7548137634310366e-05,
+            "r11": 5.579572693225463e-06,
+            "r16": 9.318219220397643e-06,
+            "r10": 8.790164046558996e-06,
+            "r05": 5.274337293535161e-06,
+            "r07": 1.1517245811800477e-05,
+            "r08": 6.213206587249272e-06,
+            "r03": 6.629003528894279e-06,
+            "r14": 2.82845969791654e-05,
+            "r04": 1.7192907958543341e-06,
+            "r15": 6.13407773562472e-06,
+            "r02": 1.7554234609584745e-05
+          },
+          "confidence": 0.9997493604389062
+        }
+      },
+      "usage": {
+        "input_tokens": 1041,
+        "output_tokens": 0,
+        "cost": 0.0001041,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001041,
+          "upstream_inference_prompt_cost": 0.0001041,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085398-qWlwA80wHuwYDFmQ3oRd",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs-047",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "sexuales": 8.370231779967779e-05,
+            "drogas": 0.003103626875440266,
+            "vida": 0.9870484487496757,
+            "propiedad": 0.00018896890255252927,
+            "robos_violentos": 0.002073317508429052,
+            "other": 0.0007450792977358239,
+            "vif": 0.0002609937833086026,
+            "incivilidades": 0.00019662553704537347,
+            "armas": 0.006299237028013175
+          },
+          "confidence": 0.9870484487496757
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9804706683236869,
+          "confidence": 0.9804706683236869
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r05": 1.5476411321611186e-05,
+            "r08": 2.7847845371100517e-05,
+            "r13": 0.9990807275971907,
+            "r04": 4.3226605312538086e-06,
+            "r06": 1.103947944404097e-05,
+            "unknown_or_abroad": 0.0006442180157945482,
+            "r07": 1.9935428431725807e-05,
+            "r09": 2.5529529795114133e-05,
+            "r10": 1.477806399548016e-05,
+            "r03": 1.5786202107457097e-05,
+            "r12": 2.130267576615144e-06,
+            "r14": 3.360424258490365e-05,
+            "r02": 4.260324018335887e-05,
+            "r16": 1.5603388404075442e-05,
+            "r01": 2.3027260883845883e-05,
+            "r15": 1.1349054575045395e-05,
+            "r11": 1.2021311809353569e-05
+          },
+          "confidence": 0.9990807275971907
+        }
+      },
+      "usage": {
+        "input_tokens": 1042,
+        "output_tokens": 0,
+        "cost": 0.0001042,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001042,
+          "upstream_inference_prompt_cost": 0.0001042,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085398-D5Nre7bPCdsUeKSsC86Q",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-001",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r14",
+          "probabilities": {
+            "r16": 5.06171568686858e-05,
+            "r14": 0.9981459405883046,
+            "r08": 8.144108136393452e-06,
+            "r05": 1.6522556880701222e-05,
+            "r15": 9.367483931591401e-06,
+            "r04": 5.538714081779351e-06,
+            "r06": 5.163607072038186e-05,
+            "r12": 1.1095618911400147e-05,
+            "r09": 0.00016543598697091484,
+            "r13": 0.00012063222740976161,
+            "r01": 2.7748665762177497e-05,
+            "r07": 1.281790689139682e-05,
+            "unknown_or_abroad": 0.0012024911214002247,
+            "r03": 1.4543109070757039e-05,
+            "r11": 2.6957277004719702e-05,
+            "r10": 9.584749897817062e-05,
+            "r02": 3.466390867644577e-05
+          },
+          "confidence": 0.9981459405883046
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.16946222305668573,
+            "incivilidades": 0.0003446010532306231,
+            "propiedad": 0.00015461860111975388,
+            "robos_violentos": 0.00030486900498194794,
+            "other": 0.8265378951477717,
+            "vif": 0.001810339220948305,
+            "drogas": 0.0003955213481157674,
+            "sexuales": 0.0005050523100461719,
+            "armas": 0.0004848802571001698
+          },
+          "confidence": 0.8265378951477717
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.3139844772898212,
+          "confidence": 0.6860155227101787
+        }
+      },
+      "usage": {
+        "input_tokens": 1033,
+        "output_tokens": 0,
+        "cost": 0.0001033,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001033,
+          "upstream_inference_prompt_cost": 0.0001033,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085399-edrJBnLKvzlqbB9yknWd",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-002",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vif": 0.00297659927689486,
+            "vida": 0.09355760422356273,
+            "sexuales": 0.0004584438486857974,
+            "armas": 0.1267066253241365,
+            "drogas": 0.006902713424986712,
+            "robos_violentos": 0.0014641075381590556,
+            "other": 0.7516349834171543,
+            "propiedad": 0.005430831193841603,
+            "incivilidades": 0.0108680917525784
+          },
+          "confidence": 0.7516349834171543
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r03": 0.00022522756584910438,
+            "r11": 0.00016560741083414973,
+            "r05": 0.00013362833736794283,
+            "r07": 0.00019843761918954825,
+            "unknown_or_abroad": 0.11782017830096128,
+            "r14": 0.00029825229946510987,
+            "r12": 7.009678108450857e-05,
+            "r10": 0.0006940938663716122,
+            "r01": 0.05009702589381447,
+            "r06": 0.000215585313436383,
+            "r16": 0.0004322940379240624,
+            "r08": 0.0002624963186632869,
+            "r04": 0.00010907404789227444,
+            "r13": 0.00021442476278389012,
+            "r09": 0.00019637729395471302,
+            "r02": 0.0006252676936338361,
+            "r15": 0.8282419324567739
+          },
+          "confidence": 0.8282419324567739
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.47780830062325474,
+          "confidence": 0.5221916993767453
+        }
+      },
+      "usage": {
+        "input_tokens": 1007,
+        "output_tokens": 0,
+        "cost": 0.0001007,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001007,
+          "upstream_inference_prompt_cost": 0.0001007,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085400-h2WIXNr9qSG9TuO6Owbr",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-003",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r14",
+          "probabilities": {
+            "r01": 1.3423211976591223e-05,
+            "r08": 1.1537988750107283e-05,
+            "r09": 7.748518790610378e-05,
+            "r12": 6.8081861568154925e-06,
+            "r14": 0.9972782311548282,
+            "r05": 1.7178638405753287e-05,
+            "unknown_or_abroad": 0.0023248229056963064,
+            "r06": 1.1152095282204442e-05,
+            "r13": 6.125410519916564e-05,
+            "r03": 9.515215250019085e-06,
+            "r07": 5.727580817720743e-06,
+            "r16": 4.753226843094076e-05,
+            "r02": 2.5331546700704078e-05,
+            "r11": 1.92971555639893e-05,
+            "r15": 9.324182411704893e-06,
+            "r04": 2.6088975479613598e-06,
+            "r10": 7.876967907593736e-05
+          },
+          "confidence": 0.9972782311548282
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.058661739652141213,
+          "confidence": 0.9413382603478588
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "drogas": 0.00031824609783116033,
+            "sexuales": 0.0003150205349387899,
+            "other": 0.9607838055810195,
+            "incivilidades": 0.00044122933049785425,
+            "vida": 0.031787446812658354,
+            "propiedad": 0.0025646135554706346,
+            "robos_violentos": 0.0011256338216659694,
+            "armas": 0.00027711630618206114,
+            "vif": 0.002386887959735581
+          },
+          "confidence": 0.9607838055810195
+        }
+      },
+      "usage": {
+        "input_tokens": 1119,
+        "output_tokens": 0,
+        "cost": 0.0001119,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001119,
+          "upstream_inference_prompt_cost": 0.0001119,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085401-tBHunPahrQv4z2BzTO1g",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-004",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.7927390361918439,
+          "confidence": 0.7927390361918439
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r13": 2.8725722826625344e-05,
+            "r10": 7.67815556196657e-05,
+            "r04": 7.146730006271914e-06,
+            "r11": 4.643847056378677e-05,
+            "r12": 5.0245943767842094e-06,
+            "r01": 0.00017978267347802706,
+            "r15": 0.9976420372491747,
+            "r09": 3.59520075106694e-05,
+            "r07": 8.084200438161829e-06,
+            "r06": 2.5014958141240903e-05,
+            "r08": 1.6972001844949147e-05,
+            "r05": 1.293903236554392e-05,
+            "r03": 4.062544007885059e-05,
+            "r16": 2.5568394079368838e-05,
+            "r14": 3.197338903786816e-05,
+            "r02": 2.530528914050128e-05,
+            "unknown_or_abroad": 0.0017916282913168439
+          },
+          "confidence": 0.9976420372491747
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "sexuales": 0.0006573067655350467,
+            "propiedad": 0.02111611052148907,
+            "other": 0.4105308740566988,
+            "vida": 0.47300867777797784,
+            "drogas": 0.07493511342005268,
+            "incivilidades": 0.0014652383711263861,
+            "vif": 0.0015567006748874433,
+            "robos_violentos": 0.003604625313247159,
+            "armas": 0.013125353098985408
+          },
+          "confidence": 0.47300867777797784
+        }
+      },
+      "usage": {
+        "input_tokens": 1088,
+        "output_tokens": 0,
+        "cost": 0.0001088,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001088,
+          "upstream_inference_prompt_cost": 0.0001088,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085402-KXQ5wJAHsIKheZbUpdRM",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-005",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.05243476056567413,
+            "armas": 0.00034769518112171146,
+            "incivilidades": 0.0007023421384744514,
+            "vif": 0.001094635560679673,
+            "robos_violentos": 0.00032061681796647425,
+            "other": 0.9442627951205684,
+            "drogas": 0.00036239359629309734,
+            "propiedad": 0.00013359180680532965,
+            "sexuales": 0.0003411692124164921
+          },
+          "confidence": 0.9442627951205684
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.3111590229249765,
+          "confidence": 0.6888409770750235
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r13": 0.9885474085535932,
+            "r07": 0.00012325778533575564,
+            "r12": 2.0612119649100776e-05,
+            "r14": 9.647489902363077e-05,
+            "r10": 0.0001511500011643582,
+            "r05": 0.00015866630839436887,
+            "r11": 3.9094791607359993e-05,
+            "r08": 9.055271644522176e-05,
+            "r03": 5.8985734844271227e-05,
+            "r04": 2.30731219777249e-05,
+            "r15": 1.4080716500145448e-05,
+            "r02": 0.0003059639248010336,
+            "r06": 4.642780769165768e-05,
+            "unknown_or_abroad": 0.010003667350965782,
+            "r16": 5.00211240588863e-05,
+            "r09": 0.00012099209317504878,
+            "r01": 0.0001495709507724415
+          },
+          "confidence": 0.9885474085535932
+        }
+      },
+      "usage": {
+        "input_tokens": 1095,
+        "output_tokens": 0,
+        "cost": 0.0001095,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001095,
+          "upstream_inference_prompt_cost": 0.0001095,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085402-eLAfPjmX3T7tt6X7D1Wk",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-006",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "armas": 2.6659197797217715e-05,
+            "vida": 0.008267721081778284,
+            "incivilidades": 6.333434309551008e-05,
+            "sexuales": 3.1801226076209486e-05,
+            "propiedad": 5.185976830016199e-05,
+            "drogas": 3.0874053714571646e-05,
+            "robos_violentos": 0.00013222992044556196,
+            "vif": 0.00019286441901260654,
+            "other": 0.9912026559897799
+          },
+          "confidence": 0.9912026559897799
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.0437138874055759,
+          "confidence": 0.9562861125944241
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r01": 1.3540456671252389e-05,
+            "r12": 6.487680645297469e-06,
+            "r06": 1.5322700265916366e-05,
+            "r14": 9.906112449096869e-05,
+            "r11": 6.081188769814674e-06,
+            "r13": 2.0700871154719974e-05,
+            "r15": 6.931305152238249e-06,
+            "r10": 4.436096549433353e-05,
+            "r09": 0.9986744574687513,
+            "unknown_or_abroad": 0.0007912474775542263,
+            "r08": 0.00013809079172205285,
+            "r16": 0.00010881666157065692,
+            "r04": 6.856945448014919e-06,
+            "r07": 9.755262247949304e-06,
+            "r03": 1.548597139328458e-05,
+            "r02": 2.7771292438124642e-05,
+            "r05": 1.5031836229861436e-05
+          },
+          "confidence": 0.9986744574687513
+        }
+      },
+      "usage": {
+        "input_tokens": 1096,
+        "output_tokens": 0,
+        "cost": 0.0001096,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001096,
+          "upstream_inference_prompt_cost": 0.0001096,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085403-3shEMoG7zvaN7sB6M6Iv",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-007",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "unknown_or_abroad": 0.0010503107907050625,
+            "r12": 3.821140406690729e-06,
+            "r06": 2.1381583393773737e-05,
+            "r03": 2.1873817063138575e-05,
+            "r16": 1.7368223706843987e-05,
+            "r11": 1.2016421397343923e-05,
+            "r15": 0.9985135582415585,
+            "r04": 4.533702361726427e-06,
+            "r01": 0.0001937348324681242,
+            "r10": 3.751332399569098e-05,
+            "r02": 2.2876434612440044e-05,
+            "r05": 1.2636965145605652e-05,
+            "r07": 4.2596447719046555e-06,
+            "r14": 3.1514701674223184e-05,
+            "r08": 8.748345954349347e-06,
+            "r13": 1.7121766513506944e-05,
+            "r09": 2.673006427101461e-05
+          },
+          "confidence": 0.9985135582415585
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.8910424949916911,
+          "confidence": 0.8910424949916911
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "incivilidades": 0.0008003561635092912,
+            "other": 0.05283702649140075,
+            "sexuales": 0.0006770222626150919,
+            "vida": 0.942353671613742,
+            "armas": 0.00041127279880882894,
+            "propiedad": 0.00036614889910687267,
+            "vif": 0.0010736353460209548,
+            "robos_violentos": 0.0008157246942559344,
+            "drogas": 0.0006651417305402345
+          },
+          "confidence": 0.942353671613742
+        }
+      },
+      "usage": {
+        "input_tokens": 1105,
+        "output_tokens": 0,
+        "cost": 0.0001105,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001105,
+          "upstream_inference_prompt_cost": 0.0001105,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085404-5GSCg6p2Z1EXQ7wUPmXE",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-008",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.2795268503436065,
+          "confidence": 0.7204731496563934
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r06": 4.2395921268086994e-05,
+            "r03": 4.5736817198544664e-05,
+            "r09": 0.9932516874662108,
+            "r14": 0.000250847237429698,
+            "r11": 4.6403489243125636e-05,
+            "r08": 0.0003991237859266593,
+            "r04": 1.6597415414557558e-05,
+            "r01": 3.219417429815824e-05,
+            "r15": 6.00675002709907e-06,
+            "r12": 1.2723155754694434e-05,
+            "r16": 0.00016610186564709162,
+            "r02": 0.00010742726862929075,
+            "r10": 0.0004065775957722864,
+            "r13": 0.00016173904424706724,
+            "r07": 3.4590004908806894e-05,
+            "unknown_or_abroad": 0.004965473245472798,
+            "r05": 5.437476255143379e-05
+          },
+          "confidence": 0.9932516874662108
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "propiedad": 0.001752444868474438,
+            "incivilidades": 0.0014312698855529526,
+            "drogas": 0.0004863793252305776,
+            "robos_violentos": 0.0018949675805474463,
+            "other": 0.8253255042280694,
+            "sexuales": 0.00043631703958589677,
+            "armas": 0.00042717010467338665,
+            "vif": 0.0015463678891917945,
+            "vida": 0.16669957907867444
+          },
+          "confidence": 0.8253255042280694
+        }
+      },
+      "usage": {
+        "input_tokens": 1035,
+        "output_tokens": 0,
+        "cost": 0.0001035,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001035,
+          "upstream_inference_prompt_cost": 0.0001035,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085405-b5bGL8PYJ61DWrHxxqIu",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-009",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r13": 4.877957082394006e-05,
+            "unknown_or_abroad": 0.005653661421290667,
+            "r04": 7.3604710106487025e-06,
+            "r12": 4.701850364447117e-06,
+            "r16": 9.511473385172656e-05,
+            "r11": 1.9308109168206337e-05,
+            "r05": 1.6762478306109634e-05,
+            "r08": 5.413285949292391e-05,
+            "r07": 1.0712895213363476e-05,
+            "r15": 6.8155596748001756e-06,
+            "r10": 0.00011950899155054054,
+            "r01": 2.2266435467818326e-05,
+            "r02": 5.23482143156675e-05,
+            "r06": 2.194808575680461e-05,
+            "r14": 0.00010063646873930614,
+            "r09": 0.9937474217437718,
+            "r03": 1.852011120130165e-05
+          },
+          "confidence": 0.9937474217437718
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.11671482298976943,
+          "confidence": 0.8832851770102306
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "other": 0.8904105721710337,
+            "armas": 0.0002970740023154007,
+            "robos_violentos": 0.00036952897876560187,
+            "vida": 0.1059390754412464,
+            "drogas": 0.00025824369228694913,
+            "sexuales": 0.00036497871162437375,
+            "propiedad": 0.0001715012372669358,
+            "vif": 0.0015899527650498155,
+            "incivilidades": 0.0005990730004107399
+          },
+          "confidence": 0.8904105721710337
+        }
+      },
+      "usage": {
+        "input_tokens": 1032,
+        "output_tokens": 0,
+        "cost": 0.0001032,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001032,
+          "upstream_inference_prompt_cost": 0.0001032,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085406-hbcMAnLBUNDhoK9LQPtp",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-010",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r02": 7.83684196428485e-05,
+            "r04": 1.2286727033844939e-05,
+            "r01": 2.9768169856189447e-05,
+            "r16": 0.00013982437576216304,
+            "r11": 2.6002568653852552e-05,
+            "unknown_or_abroad": 0.005243587020863807,
+            "r06": 3.694265409691678e-05,
+            "r07": 1.793018317910762e-05,
+            "r09": 0.9939095370473932,
+            "r14": 0.00012409604427646766,
+            "r12": 8.545429996561334e-06,
+            "r03": 2.0018136790618706e-05,
+            "r15": 6.022090163071098e-06,
+            "r05": 3.924986592606881e-05,
+            "r08": 6.597734540393035e-05,
+            "r13": 0.00010780479063767539,
+            "r10": 0.0001340391303238269
+          },
+          "confidence": 0.9939095370473932
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "drogas": 0.0004568441487573573,
+            "vif": 0.0017090900716661681,
+            "vida": 0.08847713639792906,
+            "armas": 0.00042228296164207885,
+            "other": 0.9069430012921069,
+            "robos_violentos": 0.0006283962157529992,
+            "sexuales": 0.0003706247443180035,
+            "propiedad": 0.00030781067270167,
+            "incivilidades": 0.0006848134951257686
+          },
+          "confidence": 0.9069430012921069
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.2587389513101614,
+          "confidence": 0.7412610486898386
+        }
+      },
+      "usage": {
+        "input_tokens": 1118,
+        "output_tokens": 0,
+        "cost": 0.0001118,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001118,
+          "upstream_inference_prompt_cost": 0.0001118,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085406-d65Z8z1UebPCv26Oxkcd",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-011",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.2565562962830169,
+          "confidence": 0.7434437037169831
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "other": 0.8598362356020665,
+            "sexuales": 0.0004871155035263834,
+            "propiedad": 0.0007458729440275606,
+            "vif": 0.002639360664396758,
+            "armas": 0.0005185525242102641,
+            "robos_violentos": 0.0011036541402765737,
+            "drogas": 0.0004597872663527755,
+            "incivilidades": 0.0019845759433940813,
+            "vida": 0.13222484541174936
+          },
+          "confidence": 0.8598362356020665
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r04": 8.640546488019063e-06,
+            "r12": 6.646630451969287e-06,
+            "r06": 1.85622776006529e-05,
+            "r09": 0.9983056503802114,
+            "r14": 5.043806515169906e-05,
+            "r05": 1.2211950295366366e-05,
+            "r07": 8.095442635159396e-06,
+            "r11": 8.523380464046588e-06,
+            "r10": 3.9924306233949934e-05,
+            "r03": 1.91094727911207e-05,
+            "r08": 5.71127326558813e-05,
+            "r15": 4.281135217315454e-06,
+            "r02": 3.751535960849909e-05,
+            "unknown_or_abroad": 0.0013435523227775447,
+            "r16": 4.079110203187624e-05,
+            "r01": 1.8631658603873127e-05,
+            "r13": 2.0313236781827517e-05
+          },
+          "confidence": 0.9983056503802114
+        }
+      },
+      "usage": {
+        "input_tokens": 1109,
+        "output_tokens": 0,
+        "cost": 0.0001109,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001109,
+          "upstream_inference_prompt_cost": 0.0001109,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085407-axA4N9OhaadSHIKMJdOa",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-012",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.04092587042792837,
+          "confidence": 0.9590741295720716
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r10": 0.0014462856388101509,
+            "r04": 0.0008497962082066978,
+            "r02": 0.003784604212956436,
+            "r01": 0.005571157509291229,
+            "r15": 0.001051481977544984,
+            "r12": 0.00033912792965407957,
+            "r03": 0.001213185829344128,
+            "r13": 0.0805230501979816,
+            "unknown_or_abroad": 0.867856856865823,
+            "r06": 0.0029153928440222906,
+            "r05": 0.0121501586048089,
+            "r14": 0.0014513204985332016,
+            "r11": 0.0002897922244392581,
+            "r07": 0.0021974788241536473,
+            "r16": 0.0028616664021405107,
+            "r08": 0.005861083608661212,
+            "r09": 0.009637560623628727
+          },
+          "confidence": 0.867856856865823
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "propiedad": 0.0012027727879026936,
+            "vida": 0.021299863604145083,
+            "sexuales": 0.00028856141607418363,
+            "drogas": 0.020484308416969455,
+            "other": 0.9387483509139415,
+            "robos_violentos": 0.010742016006420167,
+            "armas": 0.0037353041202096747,
+            "incivilidades": 0.0013374233491570168,
+            "vif": 0.0021613993851801586
+          },
+          "confidence": 0.9387483509139415
+        }
+      },
+      "usage": {
+        "input_tokens": 1012,
+        "output_tokens": 0,
+        "cost": 0.0001012,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001012,
+          "upstream_inference_prompt_cost": 0.0001012,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085408-N1OnA04END9mqCpybNdY",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-013",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.01215844136157872,
+          "confidence": 0.9878415586384213
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "other": 0.977103434803486,
+            "armas": 0.0003832931756012177,
+            "vida": 0.002186611534739591,
+            "propiedad": 0.0004662060258742129,
+            "sexuales": 0.00034437827475783313,
+            "robos_violentos": 0.0017462472695767282,
+            "drogas": 0.004637177828570148,
+            "vif": 0.0013576435958688234,
+            "incivilidades": 0.01177500749152572
+          },
+          "confidence": 0.977103434803486
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r07": 0.0003196803146881043,
+            "r05": 0.002842592100493453,
+            "r12": 6.404053407281777e-05,
+            "r15": 5.6985779270784515e-05,
+            "r16": 0.00035157056273957466,
+            "r03": 0.00018598232350232517,
+            "r14": 0.00042920405435425155,
+            "r08": 0.00043461720053114593,
+            "r10": 0.0007340256797398422,
+            "r11": 8.728045848877794e-05,
+            "r01": 0.0002602544239408683,
+            "r06": 0.0003759132413205735,
+            "r13": 0.9331323871364241,
+            "unknown_or_abroad": 0.05942058591235141,
+            "r02": 0.0005945591086871856,
+            "r04": 0.00019550613177592323,
+            "r09": 0.0005148150376188116
+          },
+          "confidence": 0.9331323871364241
+        }
+      },
+      "usage": {
+        "input_tokens": 1031,
+        "output_tokens": 0,
+        "cost": 0.0001031,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001031,
+          "upstream_inference_prompt_cost": 0.0001031,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085408-X7Di2UNQmOmNcsCs1QUz",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-014",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r06": 0.0006494744950732058,
+            "r01": 0.0012767883812049236,
+            "r03": 0.00021823784225114123,
+            "r10": 0.0005199736619985805,
+            "r05": 0.0032734850673649075,
+            "r08": 0.0009601943426512164,
+            "r02": 0.0019076668952255872,
+            "r11": 8.594457650740043e-05,
+            "r15": 0.0002249752805881284,
+            "r16": 0.0011452481589994579,
+            "r12": 0.00017480402235357876,
+            "r09": 0.0018940853300827797,
+            "unknown_or_abroad": 0.8465267008300628,
+            "r14": 0.0006857881626164802,
+            "r04": 0.0002901927277375178,
+            "r13": 0.1395411660944836,
+            "r07": 0.0006252741307987474
+          },
+          "confidence": 0.8465267008300628
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "armas": 0.001545142103153086,
+            "other": 0.9654986727524301,
+            "sexuales": 0.00023834826929643193,
+            "propiedad": 0.001501229441911234,
+            "drogas": 0.002511028705248778,
+            "vif": 0.0011610363844162283,
+            "robos_violentos": 0.01797395405573579,
+            "vida": 0.00786529476394141,
+            "incivilidades": 0.0017052935238669592
+          },
+          "confidence": 0.9654986727524301
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.010662586771111227,
+          "confidence": 0.9893374132288888
+        }
+      },
+      "usage": {
+        "input_tokens": 1038,
+        "output_tokens": 0,
+        "cost": 0.0001038,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001038,
+          "upstream_inference_prompt_cost": 0.0001038,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085409-1wbadqFKR6diVk5UOcM6",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-015",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "robos_violentos": 0.011614920043908595,
+            "armas": 0.0023594261012324855,
+            "propiedad": 0.0007079324602775569,
+            "vif": 0.0007074020014291699,
+            "other": 0.9639224551214539,
+            "vida": 0.00888100819120625,
+            "incivilidades": 0.0014927163586339962,
+            "sexuales": 0.0002305991293210008,
+            "drogas": 0.010083540592536695
+          },
+          "confidence": 0.9639224551214539
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.03239032696181258,
+          "confidence": 0.9676096730381875
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r10": 0.0008192420040384403,
+            "r08": 0.004108957151473062,
+            "r16": 0.001132780411579474,
+            "r01": 0.001418006627369196,
+            "r05": 0.003765366194815318,
+            "r02": 0.0018191979230076116,
+            "r13": 0.1865554529749814,
+            "r12": 0.0001575752943854751,
+            "r06": 0.0006769755299353935,
+            "r04": 0.0002704546930076499,
+            "r11": 0.00011748099999556507,
+            "r15": 0.00025561242438155036,
+            "r03": 0.0003403942857974077,
+            "unknown_or_abroad": 0.7916589223503568,
+            "r14": 0.0007959775115962107,
+            "r09": 0.0054444079402814075,
+            "r07": 0.0006631956829980469
+          },
+          "confidence": 0.7916589223503568
+        }
+      },
+      "usage": {
+        "input_tokens": 1088,
+        "output_tokens": 0,
+        "cost": 0.0001088,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001088,
+          "upstream_inference_prompt_cost": 0.0001088,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085410-LZ5ZSAXiRYqOUwXbsaZd",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-016",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "drogas": 0.03724265483818741,
+            "other": 0.9498212084841677,
+            "robos_violentos": 0.0024295568512031065,
+            "armas": 0.0007888428704584616,
+            "vida": 0.006239561703091631,
+            "propiedad": 0.0004308435331067153,
+            "vif": 0.002356986600716251,
+            "incivilidades": 0.00024048576185117652,
+            "sexuales": 0.0004498593572179296
+          },
+          "confidence": 0.9498212084841677
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r09": 0.0016799748682285423,
+            "r15": 0.0012791134437318066,
+            "r02": 0.003924885817854838,
+            "r13": 0.11333255338931401,
+            "r14": 0.00109965289271944,
+            "r10": 0.0008353552219608954,
+            "r08": 0.001324202496890932,
+            "r03": 0.0008234228989375739,
+            "r04": 0.0006027738734115672,
+            "r11": 0.00012945108936990234,
+            "r12": 0.0002488372106340769,
+            "unknown_or_abroad": 0.8389986309197499,
+            "r05": 0.02935732664578107,
+            "r16": 0.0017686764007039978,
+            "r06": 0.001562424139472786,
+            "r01": 0.002206820024980565,
+            "r07": 0.0008258986662579989
+          },
+          "confidence": 0.8389986309197499
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.02896610820185959,
+          "confidence": 0.9710338917981404
+        }
+      },
+      "usage": {
+        "input_tokens": 1016,
+        "output_tokens": 0,
+        "cost": 0.0001016,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001016,
+          "upstream_inference_prompt_cost": 0.0001016,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085411-aRvZ1dd3OJf58aqq8W1w",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-017",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 9.863443465808318e-06,
+            "r14": 0.0002518739023385239,
+            "r11": 4.681932890464766e-05,
+            "r09": 0.00016955455174698473,
+            "r03": 8.100586271682285e-05,
+            "r16": 0.00040183003270674106,
+            "r13": 0.47733498861417617,
+            "r08": 0.001735130323568685,
+            "r10": 0.0003783565809655974,
+            "r06": 0.00017022758505612836,
+            "unknown_or_abroad": 0.5157885710198183,
+            "r05": 0.0018960997856016714,
+            "r07": 0.00019798714488883994,
+            "r04": 5.791105393123315e-05,
+            "r01": 0.00040309509648915284,
+            "r02": 0.001023044712616281,
+            "r12": 5.364096100841085e-05
+          },
+          "confidence": 0.5157885710198183
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.14493765373470854,
+          "confidence": 0.8550623462652914
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "armas": 0.018493352282177453,
+            "propiedad": 0.001923516497511383,
+            "vif": 0.0018433084315557372,
+            "other": 0.10756715733814991,
+            "incivilidades": 0.837847682630296,
+            "robos_violentos": 0.0021023476153853144,
+            "sexuales": 0.0005318305350900474,
+            "drogas": 0.001820072329743399,
+            "vida": 0.02787073234009085
+          },
+          "confidence": 0.837847682630296
+        }
+      },
+      "usage": {
+        "input_tokens": 1100,
+        "output_tokens": 0,
+        "cost": 0.00011,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00011,
+          "upstream_inference_prompt_cost": 0.00011,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085411-ceZ5EwuI1T5rlnSt49OM",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-018",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "drogas": 0.0005786833327888708,
+            "vif": 0.001580452627604668,
+            "robos_violentos": 0.0006497940371231855,
+            "vida": 0.3196809775479351,
+            "armas": 0.000998455347531829,
+            "sexuales": 0.0002827935652239543,
+            "propiedad": 0.00015928467012034261,
+            "incivilidades": 0.0006641284071698872,
+            "other": 0.675405430464502
+          },
+          "confidence": 0.675405430464502
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r04": 3.2462934065295646e-05,
+            "r07": 7.495608318239254e-05,
+            "r14": 0.00021630102272532042,
+            "r10": 7.708391495033328e-05,
+            "r09": 0.00010275027752894216,
+            "r02": 0.00026110298999905705,
+            "r11": 1.5636341264516125e-05,
+            "unknown_or_abroad": 0.9591641810906602,
+            "r08": 9.184406876235766e-05,
+            "r05": 0.0003705647966036612,
+            "r01": 0.00024887786527084884,
+            "r16": 0.000213858119063234,
+            "r03": 6.587516625020296e-05,
+            "r13": 0.0389426629209888,
+            "r06": 6.0486896375815773e-05,
+            "r12": 2.2895746513792406e-05,
+            "r15": 3.8459765795276745e-05
+          },
+          "confidence": 0.9591641810906602
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.024883257599601392,
+          "confidence": 0.9751167424003986
+        }
+      },
+      "usage": {
+        "input_tokens": 1036,
+        "output_tokens": 0,
+        "cost": 0.0001036,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001036,
+          "upstream_inference_prompt_cost": 0.0001036,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085412-UF0f8rWhqJ4haa0BVbBx",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-019",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "sexuales": 0.0004771013023314866,
+            "incivilidades": 0.0009132793610465284,
+            "vida": 0.46660065150167435,
+            "drogas": 0.0003507271805587138,
+            "propiedad": 0.00029651762645236334,
+            "robos_violentos": 0.00226248009854036,
+            "armas": 0.0007882636757182191,
+            "vif": 0.0017891205818784985,
+            "other": 0.5265218586717997
+          },
+          "confidence": 0.5265218586717997
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.8259781837863888,
+          "confidence": 0.8259781837863888
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r16": 0.003118880861961761,
+            "r02": 0.002209741342844342,
+            "r14": 0.001562959385546854,
+            "r09": 0.0176233163927014,
+            "r06": 0.0021239285586654175,
+            "r10": 0.0030313527389421863,
+            "r08": 0.013968259734296372,
+            "r13": 0.1157124632599454,
+            "r01": 0.0014922569640215542,
+            "r03": 0.0004197855491846302,
+            "r07": 0.003359032328626757,
+            "r11": 0.0001360441800393909,
+            "r12": 0.00034091304757773687,
+            "unknown_or_abroad": 0.8251025541340005,
+            "r05": 0.009091261858971642,
+            "r04": 0.0004048041096413792,
+            "r15": 0.000302445553032784
+          },
+          "confidence": 0.8251025541340005
+        }
+      },
+      "usage": {
+        "input_tokens": 1020,
+        "output_tokens": 0,
+        "cost": 0.000102,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000102,
+          "upstream_inference_prompt_cost": 0.000102,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085413-cC3dM60fNCfzuWabjT6o",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-020",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.05493185785470846,
+          "confidence": 0.9450681421452916
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "other": 0.515815480252134,
+            "propiedad": 0.0004686523469159427,
+            "robos_violentos": 0.0011103590021286384,
+            "drogas": 0.0012694201087520066,
+            "armas": 0.0007710561806489291,
+            "vif": 0.00243123092551728,
+            "sexuales": 0.0002452403239159487,
+            "incivilidades": 0.003992299797274772,
+            "vida": 0.47389626106271243
+          },
+          "confidence": 0.515815480252134
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 7.159121504044658e-05,
+            "r14": 0.0005230869092684982,
+            "r13": 0.046947781653254125,
+            "r11": 3.1653731434492696e-05,
+            "r01": 0.00030536714947350434,
+            "r09": 0.000555446273062927,
+            "r02": 0.0005571099453672839,
+            "r16": 0.0005652812010810528,
+            "r12": 4.3688522467542055e-05,
+            "r06": 0.0004624553765798217,
+            "r04": 7.998040743725963e-05,
+            "unknown_or_abroad": 0.9465608939252912,
+            "r03": 0.0001742313994746162,
+            "r07": 0.00033235921586844915,
+            "r08": 0.0005111031513283667,
+            "r10": 0.00029484847144375904,
+            "r05": 0.0019831214521265537
+          },
+          "confidence": 0.9465608939252912
+        }
+      },
+      "usage": {
+        "input_tokens": 1130,
+        "output_tokens": 0,
+        "cost": 0.000113,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000113,
+          "upstream_inference_prompt_cost": 0.000113,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085413-iPDTAHlhUZFZp0BsU9j7",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-021",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.029206496778885656,
+          "confidence": 0.9707935032211144
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "robos_violentos": 0.0007300311194844867,
+            "propiedad": 0.00017583651594909257,
+            "drogas": 0.00043937985313697003,
+            "other": 0.6082116019882712,
+            "armas": 0.0009012858660568858,
+            "sexuales": 0.0009179969477655221,
+            "incivilidades": 0.0007941677392644626,
+            "vif": 0.0070426932902137255,
+            "vida": 0.38078700667985765
+          },
+          "confidence": 0.6082116019882712
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r09": 0.002210295177212565,
+            "r06": 0.0008754330079811778,
+            "unknown_or_abroad": 0.7350974372982073,
+            "r04": 0.0003446201714161705,
+            "r10": 0.0007898611936612015,
+            "r15": 0.00016641737847321637,
+            "r12": 0.00016414572602926813,
+            "r08": 0.002672983514087932,
+            "r01": 0.0013224204513105882,
+            "r02": 0.002425252755631447,
+            "r14": 0.0009071898252652867,
+            "r13": 0.24743108178160939,
+            "r16": 0.000973138960244137,
+            "r05": 0.0032238584587316113,
+            "r07": 0.000769107413252092,
+            "r11": 0.0002083475331785832,
+            "r03": 0.00041840935370799905
+          },
+          "confidence": 0.7350974372982073
+        }
+      },
+      "usage": {
+        "input_tokens": 1105,
+        "output_tokens": 0,
+        "cost": 0.0001105,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001105,
+          "upstream_inference_prompt_cost": 0.0001105,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085414-FlAx5StD72Uk0Wm3ejXe",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-022",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.017295259393243313,
+          "confidence": 0.9827047406067567
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r16": 0.0004888858073369538,
+            "r14": 0.00031613689198940216,
+            "r15": 9.393345515403329e-05,
+            "r07": 0.00015057148526327716,
+            "unknown_or_abroad": 0.9430366915287203,
+            "r09": 0.0004317423232498626,
+            "r13": 0.010404464454626554,
+            "r10": 0.00025728380175094495,
+            "r02": 0.0016974716779488,
+            "r04": 0.0001349945784407967,
+            "r05": 0.00046278038535116324,
+            "r06": 0.0001361712186012702,
+            "r03": 0.0002497354695190064,
+            "r08": 0.00020954161239371025,
+            "r01": 0.04181466771665356,
+            "r12": 7.34316857603204e-05,
+            "r11": 4.1495907239983715e-05
+          },
+          "confidence": 0.9430366915287203
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "propiedad": 0.00013363085964092597,
+            "sexuales": 0.000429364455032607,
+            "vida": 0.33223852590119096,
+            "drogas": 0.0005180546621106116,
+            "robos_violentos": 0.0005514200382801258,
+            "armas": 0.0011803532032696575,
+            "incivilidades": 0.0006954812146417841,
+            "other": 0.6624285908958931,
+            "vif": 0.0018245787699402215
+          },
+          "confidence": 0.6624285908958931
+        }
+      },
+      "usage": {
+        "input_tokens": 1044,
+        "output_tokens": 0,
+        "cost": 0.0001044,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001044,
+          "upstream_inference_prompt_cost": 0.0001044,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085415-WfBrRpoke2OTlL6haTXS",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-023",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r11": 0.00015434951398953656,
+            "r10": 0.0011430468260166114,
+            "r07": 0.001015412435686899,
+            "r02": 0.0044853056847504276,
+            "r14": 0.0010845996491477318,
+            "r05": 0.012363321059103245,
+            "r04": 0.0004233635844830711,
+            "r12": 0.00036706774089488586,
+            "r01": 0.0019195227031820721,
+            "r08": 0.005413645571853206,
+            "r13": 0.07406500584764214,
+            "r03": 0.000373463870519636,
+            "r09": 0.0035850394562303043,
+            "r06": 0.0019293414375816393,
+            "r16": 0.0019562174188554235,
+            "unknown_or_abroad": 0.88853298857836,
+            "r15": 0.0011883086217030947
+          },
+          "confidence": 0.88853298857836
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.21062411562285874,
+            "propiedad": 0.00037349615497391767,
+            "drogas": 0.0008879034971640497,
+            "sexuales": 0.00022791333549027586,
+            "incivilidades": 0.0006975817424426841,
+            "robos_violentos": 0.0012130184900616073,
+            "vif": 0.00421184585355528,
+            "armas": 0.0015479391012723736,
+            "other": 0.7802161862021811
+          },
+          "confidence": 0.7802161862021811
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.03430046384771798,
+          "confidence": 0.965699536152282
+        }
+      },
+      "usage": {
+        "input_tokens": 1002,
+        "output_tokens": 0,
+        "cost": 0.0001002,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001002,
+          "upstream_inference_prompt_cost": 0.0001002,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085415-flhiVwXa3ROtvHnwZmM3",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-024",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r09": 0.0012191193270988433,
+            "r01": 0.000658240311501774,
+            "r13": 0.14914938870028385,
+            "r11": 6.401489112868479e-05,
+            "r14": 0.0006761378248793867,
+            "r15": 0.00010878172932410647,
+            "unknown_or_abroad": 0.8416351488232396,
+            "r05": 0.0022662310703138503,
+            "r08": 0.0008030805688239366,
+            "r10": 0.0003067623071626689,
+            "r07": 0.00036996404827515186,
+            "r03": 0.00027254201703447086,
+            "r04": 0.0001676500150734734,
+            "r02": 0.001208356861758282,
+            "r12": 5.664777868347224e-05,
+            "r06": 0.0002922047886037485,
+            "r16": 0.000745728936814667
+          },
+          "confidence": 0.8416351488232396
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "propiedad": 3.210271888598568e-05,
+            "sexuales": 1.961217417671299e-05,
+            "other": 0.9980484077787836,
+            "vida": 0.0008312379689610617,
+            "armas": 0.000280046159432567,
+            "robos_violentos": 5.4026015857391674e-05,
+            "vif": 0.00019102989886233442,
+            "drogas": 0.00013534813781694628,
+            "incivilidades": 0.0004081891472235214
+          },
+          "confidence": 0.9980484077787836
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.011134752343643004,
+          "confidence": 0.988865247656357
+        }
+      },
+      "usage": {
+        "input_tokens": 1030,
+        "output_tokens": 0,
+        "cost": 0.000103,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000103,
+          "upstream_inference_prompt_cost": 0.000103,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085416-EqumuaSHAVONdynXFlPX",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-025",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9756304151795666,
+          "confidence": 0.9756304151795666
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r08": 6.514514812343593e-05,
+            "r05": 6.647590416441129e-05,
+            "r03": 1.5663071158256658e-05,
+            "r14": 0.00010065620046667983,
+            "r11": 3.7705636237642404e-05,
+            "r12": 1.733717478164556e-05,
+            "r10": 0.00014408383162150745,
+            "r15": 8.983554927997598e-06,
+            "r01": 3.667347890916885e-05,
+            "r02": 4.648295958744287e-05,
+            "r09": 0.00021445264145971218,
+            "r16": 3.941753446265966e-05,
+            "r06": 5.244403320589171e-05,
+            "r07": 4.586472015928027e-05,
+            "r13": 0.9975981238774105,
+            "unknown_or_abroad": 0.0015041138244137955,
+            "r04": 6.3764089096044305e-06
+          },
+          "confidence": 0.9975981238774105
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "other": 0.0030439464203751705,
+            "vif": 0.00105334308977886,
+            "sexuales": 0.0010612482482314153,
+            "vida": 0.04856287831826858,
+            "propiedad": 0.3201014079896124,
+            "robos_violentos": 0.6232009573608333,
+            "armas": 0.0020782710838350943,
+            "incivilidades": 0.00031239123183999254,
+            "drogas": 0.0005855562572253142
+          },
+          "confidence": 0.6232009573608333
+        }
+      },
+      "usage": {
+        "input_tokens": 1025,
+        "output_tokens": 0,
+        "cost": 0.0001025,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001025,
+          "upstream_inference_prompt_cost": 0.0001025,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085417-0mB2MOpxVwZXrluMMRCh",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-026",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.981701709782595,
+          "confidence": 0.981701709782595
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r08": 3.518965760923219e-05,
+            "r06": 1.9737312369569397e-05,
+            "r16": 0.0001101921865387764,
+            "r07": 1.4923674980102299e-05,
+            "r11": 2.2374307720279426e-05,
+            "r03": 3.840226408063988e-05,
+            "r01": 2.164955407004072e-05,
+            "r09": 0.00021000975251122763,
+            "r10": 0.00014395309203918112,
+            "r12": 9.37570991187319e-06,
+            "r02": 6.098148298405968e-05,
+            "r04": 0.9931857641136334,
+            "unknown_or_abroad": 0.005374545053508672,
+            "r15": 1.80854986363581e-05,
+            "r14": 5.4277793419570714e-05,
+            "r05": 3.6329903255898304e-05,
+            "r13": 0.0006442086427308711
+          },
+          "confidence": 0.9931857641136334
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "incivilidades": 0.0011948015362482855,
+            "vif": 0.0011662405563882916,
+            "robos_violentos": 0.6307781516325481,
+            "sexuales": 0.1763040612408526,
+            "vida": 0.01467558908454666,
+            "propiedad": 0.10320312238507115,
+            "other": 0.06541871978442272,
+            "drogas": 0.002541635045230666,
+            "armas": 0.004717678734691384
+          },
+          "confidence": 0.6307781516325481
+        }
+      },
+      "usage": {
+        "input_tokens": 1030,
+        "output_tokens": 0,
+        "cost": 0.000103,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000103,
+          "upstream_inference_prompt_cost": 0.000103,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085418-bSOXsru7JhP4C2UQkObG",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-027",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "other": 0.0025813492036314027,
+            "robos_violentos": 0.0003094824106856241,
+            "armas": 0.00018430335764061642,
+            "propiedad": 5.569379172737844e-05,
+            "vida": 0.9953048537503759,
+            "vif": 0.0010965869574021021,
+            "incivilidades": 7.079162200021824e-05,
+            "drogas": 9.953843059499238e-05,
+            "sexuales": 0.000297400475941631
+          },
+          "confidence": 0.9953048537503759
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9727058845679017,
+          "confidence": 0.9727058845679017
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r04": 4.2130856142955675e-05,
+            "r03": 8.211460615319461e-05,
+            "r11": 8.294242181173197e-05,
+            "r09": 0.00014717768693372474,
+            "r06": 0.00010356250943119694,
+            "r08": 0.00013152270803499394,
+            "r12": 1.1368037924118607e-05,
+            "r01": 0.000421463091932879,
+            "r05": 6.428723675183425e-05,
+            "r16": 7.820559468326402e-05,
+            "r07": 3.5888544633623166e-05,
+            "r14": 9.472629035053612e-05,
+            "r15": 0.9912796771628947,
+            "r13": 0.0014394399832471708,
+            "r02": 0.00021061531691127542,
+            "r10": 0.0002319089635443552,
+            "unknown_or_abroad": 0.005542968988618572
+          },
+          "confidence": 0.9912796771628947
+        }
+      },
+      "usage": {
+        "input_tokens": 1027,
+        "output_tokens": 0,
+        "cost": 0.0001027,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001027,
+          "upstream_inference_prompt_cost": 0.0001027,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085419-Cit9UWXg4U2BjmZavu83",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-028",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9701853920044453,
+          "confidence": 0.9701853920044453
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "other": 0.0017822640518110958,
+            "drogas": 0.00011488339613768921,
+            "incivilidades": 0.00011820733498980326,
+            "propiedad": 0.0026758984037627705,
+            "robos_violentos": 0.14698769496567846,
+            "sexuales": 0.00024964662957727005,
+            "vif": 0.00036845309013832197,
+            "vida": 0.847540122721263,
+            "armas": 0.0001628294066416138
+          },
+          "confidence": 0.847540122721263
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r06": 5.209131086486748e-05,
+            "r11": 3.072686997711985e-05,
+            "r08": 0.0001018477330786201,
+            "r03": 3.87418506762562e-05,
+            "r15": 9.650546047544955e-06,
+            "r16": 9.348908143754753e-05,
+            "r13": 0.9943952970394533,
+            "r05": 0.00018132926409770403,
+            "r10": 0.00010848936817855688,
+            "r12": 9.406031412428637e-06,
+            "unknown_or_abroad": 0.004368924897785172,
+            "r04": 2.1144446452970014e-05,
+            "r07": 8.261373770610396e-05,
+            "r02": 0.00015502372091897126,
+            "r09": 0.00018723734708715013,
+            "r01": 7.942582488093758e-05,
+            "r14": 8.456092994455289e-05
+          },
+          "confidence": 0.9943952970394533
+        }
+      },
+      "usage": {
+        "input_tokens": 1096,
+        "output_tokens": 0,
+        "cost": 0.0001096,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001096,
+          "upstream_inference_prompt_cost": 0.0001096,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085420-kkAXef1mBytNTXQOiP2G",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-029",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r02": 0.0001806603055166553,
+            "r12": 2.0726746031971816e-05,
+            "r13": 0.9917135122285989,
+            "r15": 1.323809733352639e-05,
+            "r14": 0.00014728845790705998,
+            "r11": 4.09843197223181e-05,
+            "unknown_or_abroad": 0.006581151135610094,
+            "r05": 0.0002549775013602034,
+            "r01": 9.016468950267306e-05,
+            "r09": 0.00016251746115284797,
+            "r10": 0.00023013296018159515,
+            "r06": 0.00013462356221192846,
+            "r16": 0.00010310396435375883,
+            "r08": 0.00014456559815310025,
+            "r07": 0.00010372628210505115,
+            "r03": 5.5399663510888284e-05,
+            "r04": 2.322702674739313e-05
+          },
+          "confidence": 0.9917135122285989
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "other": 0.011066426374390769,
+            "propiedad": 0.46978695707889806,
+            "vida": 0.008536364901987835,
+            "drogas": 0.00041495279194494783,
+            "incivilidades": 0.0004629071101675932,
+            "armas": 0.0007171738159220127,
+            "sexuales": 0.0007828580308985915,
+            "robos_violentos": 0.5071466584540963,
+            "vif": 0.0010857014416939298
+          },
+          "confidence": 0.5071466584540963
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9742509276994237,
+          "confidence": 0.9742509276994237
+        }
+      },
+      "usage": {
+        "input_tokens": 1018,
+        "output_tokens": 0,
+        "cost": 0.0001018,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001018,
+          "upstream_inference_prompt_cost": 0.0001018,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085421-qTMYVvpU7xWoO1jnmUGn",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-030",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r16": 6.194324861559446e-05,
+            "unknown_or_abroad": 0.0016506743605260007,
+            "r03": 4.935881348333549e-05,
+            "r01": 6.807989686397786e-05,
+            "r02": 0.00011481741585651544,
+            "r09": 0.0001427416720320341,
+            "r07": 8.807689805136046e-05,
+            "r14": 7.292937292293214e-05,
+            "r04": 1.896487589698244e-05,
+            "r11": 3.1665527566998804e-05,
+            "r12": 1.4985606937967547e-05,
+            "r05": 4.975561844763158e-05,
+            "r08": 7.107384336000378e-05,
+            "r06": 5.527598040684009e-05,
+            "r13": 0.997360687891485,
+            "r10": 0.00013550826663433018,
+            "r15": 1.3460710912569501e-05
+          },
+          "confidence": 0.997360687891485
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "armas": 0.1679075040944454,
+            "other": 0.3419053219681186,
+            "vida": 0.2294384459176114,
+            "incivilidades": 0.24239354151966006,
+            "sexuales": 0.0005179469166672822,
+            "propiedad": 0.0034257144953083454,
+            "robos_violentos": 0.010391164785546038,
+            "drogas": 0.0009616173976509896,
+            "vif": 0.003058742904991889
+          },
+          "confidence": 0.3419053219681186
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9481253445744736,
+          "confidence": 0.9481253445744736
+        }
+      },
+      "usage": {
+        "input_tokens": 1027,
+        "output_tokens": 0,
+        "cost": 0.0001027,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001027,
+          "upstream_inference_prompt_cost": 0.0001027,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085422-GI8AeJuFoSq6bX2FZ2lw",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-031",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r05": 0.9697041863332273,
+            "r03": 0.00015153394366377478,
+            "r14": 0.0001686756850847137,
+            "r10": 0.0005664084236018797,
+            "r02": 0.00035074977925054416,
+            "r16": 0.00042662537908556196,
+            "r11": 0.0001013997402945847,
+            "unknown_or_abroad": 0.00795662365605306,
+            "r13": 0.009141839595589788,
+            "r15": 6.179118398013705e-05,
+            "r01": 0.0003766033072655989,
+            "r04": 0.00024655052175263535,
+            "r08": 0.00029235518666126636,
+            "r06": 0.009261022265838127,
+            "r12": 4.9016318001515026e-05,
+            "r07": 0.000580434615886928,
+            "r09": 0.0005641840647627668
+          },
+          "confidence": 0.9697041863332273
+        },
+        "family": {
+          "type": "choice",
+          "choice": "sexuales",
+          "probabilities": {
+            "propiedad": 0.001398163311494647,
+            "incivilidades": 0.0009910662233262116,
+            "other": 0.006234065493326136,
+            "vida": 0.16394915689711567,
+            "armas": 0.0004024644667351292,
+            "robos_violentos": 0.011583230565244974,
+            "vif": 0.35517901424492726,
+            "sexuales": 0.4599041126217517,
+            "drogas": 0.00035872617607815463
+          },
+          "confidence": 0.4599041126217517
+        },
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9893599746599298,
+          "confidence": 0.9893599746599298
+        }
+      },
+      "usage": {
+        "input_tokens": 1030,
+        "output_tokens": 0,
+        "cost": 0.000103,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000103,
+          "upstream_inference_prompt_cost": 0.000103,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085422-nhAMgHLvVsCgkx1tG3Ao",
+      "provider": "Google AI Studio"
+    }
+  },
+  {
+    "id": "gs3-032",
+    "response": {
+      "model": "google/gemini-decision-1-20261111",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.984850088127425,
+          "confidence": 0.984850088127425
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vif": 0.00022755971592955363,
+            "vida": 0.8795777886784601,
+            "incivilidades": 3.57007994747286e-05,
+            "armas": 3.885506265706616e-05,
+            "drogas": 3.570297854510206e-05,
+            "propiedad": 0.0005872008174450564,
+            "robos_violentos": 0.11907289192156646,
+            "sexuales": 0.00013306013042933704,
+            "other": 0.00029123989549253765
+          },
+          "confidence": 0.8795777886784601
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r14": 0.00019202517463540986,
+            "r15": 1.7523778271833557e-05,
+            "r05": 9.626853063499435e-05,
+            "r01": 0.00010651037543677814,
+            "r12": 1.6614296863733916e-05,
+            "r04": 1.375420388069255e-05,
+            "r06": 6.0230094474839624e-05,
+            "r03": 4.678376213598162e-05,
+            "r08": 0.017879343554118,
+            "r07": 6.111361925690135e-05,
+            "r10": 9.193860091593938e-05,
+            "r13": 0.9774143607454054,
+            "r16": 0.0001656039445280651,
+            "unknown_or_abroad": 0.0035540419152247866,
+            "r02": 0.00011006800366303563,
+            "r11": 3.0438245903681273e-05,
+            "r09": 0.0001433811546498423
+          },
+          "confidence": 0.9774143607454054
+        }
+      },
+      "usage": {
+        "input_tokens": 1039,
+        "output_tokens": 0,
+        "cost": 0.0001039,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0001039,
+          "upstream_inference_prompt_cost": 0.0001039,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085423-yeUZGs9chSfZbg1ZZrTf",
+      "provider": "Google AI Studio"
+    }
+  }
+]

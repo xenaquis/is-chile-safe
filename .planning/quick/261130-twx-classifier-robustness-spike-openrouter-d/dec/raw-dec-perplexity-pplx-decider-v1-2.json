@@ -1,0 +1,5137 @@
+[
+  {
+    "id": "gs-001",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9971431698634895
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.0009453540586496677,
+            "robos_violentos": 0.9831524710089397,
+            "vif": 0.0008341765592102253,
+            "drogas": 0.0007134886087050004,
+            "armas": 0.000840744744153366,
+            "propiedad": 0.011844823134878951,
+            "incivilidades": 0.0008132830892317766,
+            "sexuales": 0.0003359284629916583,
+            "other": 0.0005197303332395078
+          },
+          "confidence": 0.9810465298850571
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.00040479723309770084,
+            "r01": 0.003300626114091291,
+            "r02": 0.0006366620676114951,
+            "r03": 0.00043172152258817806,
+            "r04": 0.00036663270987520813,
+            "r05": 0.0008383479061451983,
+            "r13": 0.9907669526157157,
+            "r06": 0.0002612571186709313,
+            "r07": 0.00027450677802358045,
+            "r16": 0.00034740485610157754,
+            "r08": 0.00036497511489346765,
+            "r09": 0.000353196712378766,
+            "r14": 0.00018452771835477457,
+            "r10": 0.00025772343665143475,
+            "r11": 0.0003100272713537215,
+            "r12": 0.0003015454469249974,
+            "unknown_or_abroad": 0.0005990953775220202
+          },
+          "confidence": 0.9901898871541979
+        }
+      },
+      "usage": {
+        "input_tokens": 995,
+        "output_tokens": 3,
+        "cost": 1.99e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.99e-05,
+          "upstream_inference_prompt_cost": 1.99e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085361-7u1xQTjEBqRPBka8Z5gu",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-002",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9982425176907721
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.010629822669911056,
+            "robos_violentos": 0.9690631069365726,
+            "vif": 0.0010565412684486791,
+            "drogas": 0.0008637077861570263,
+            "armas": 0.003094707346876959,
+            "propiedad": 0.010614900779416347,
+            "incivilidades": 0.002931048283351173,
+            "sexuales": 0.00046712065655407165,
+            "other": 0.0012790442727120663
+          },
+          "confidence": 0.9651959953036443
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0028454675757751753,
+            "r01": 0.010691737257987364,
+            "r02": 0.0028046754305856183,
+            "r03": 0.0020850033232348185,
+            "r04": 0.004089117436744999,
+            "r05": 0.041556394534612816,
+            "r13": 0.8076525892973222,
+            "r06": 0.0014685108860116483,
+            "r07": 0.004358662563664543,
+            "r16": 0.00524246016064508,
+            "r08": 0.050870844962719985,
+            "r09": 0.02733943622435557,
+            "r14": 0.014873538307316003,
+            "r10": 0.011011589881543778,
+            "r11": 0.0036629626383224553,
+            "r12": 0.002661225203661203,
+            "unknown_or_abroad": 0.00678578431549679
+          },
+          "confidence": 0.7956308761284049
+        }
+      },
+      "usage": {
+        "input_tokens": 996,
+        "output_tokens": 3,
+        "cost": 1.992e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.992e-05,
+          "upstream_inference_prompt_cost": 1.992e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085362-YCdrpbVArZJ7OEAlPaUF",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-003",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9850192685354124
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.01204018513288496,
+            "robos_violentos": 0.9825615443035126,
+            "vif": 0.0008833246307968431,
+            "drogas": 0.0005518447163405313,
+            "armas": 0.0005912575333237975,
+            "propiedad": 0.0012098489638198485,
+            "incivilidades": 0.0012978837747049182,
+            "sexuales": 0.0002853837487378673,
+            "other": 0.000578727195878972
+          },
+          "confidence": 0.9803817373414518
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0007526240586599027,
+            "r01": 0.0036588485527117975,
+            "r02": 0.0007676336686747542,
+            "r03": 0.000498297391575688,
+            "r04": 0.0004234505799315516,
+            "r05": 0.0007341333449686336,
+            "r13": 0.9892651877814618,
+            "r06": 0.00026184182801325086,
+            "r07": 0.00029178005713783564,
+            "r16": 0.00042317989582536726,
+            "r08": 0.000409673901184462,
+            "r09": 0.00035904640178008573,
+            "r14": 0.0001872317106808988,
+            "r10": 0.0002826345498509646,
+            "r11": 0.00037745355658466446,
+            "r12": 0.00034019515664177714,
+            "unknown_or_abroad": 0.0009667875643162135
+          },
+          "confidence": 0.9885942620178031
+        }
+      },
+      "usage": {
+        "input_tokens": 981,
+        "output_tokens": 3,
+        "cost": 1.962e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.962e-05,
+          "upstream_inference_prompt_cost": 1.962e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085362-CTOVpc3uL8J3v2vAIyCE",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-004",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.8010793506594083
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.094020181703418,
+            "robos_violentos": 0.16567416476556177,
+            "vif": 0.008414016951329775,
+            "drogas": 0.0044339916404704804,
+            "armas": 0.006957390868490756,
+            "propiedad": 0.01392878883808203,
+            "incivilidades": 0.36845493901715953,
+            "sexuales": 0.0019109616291378008,
+            "other": 0.3362055645863498
+          },
+          "confidence": 0.2895118063943045
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r02",
+          "probabilities": {
+            "r15": 0.0030787875579521454,
+            "r01": 0.0030206928481740216,
+            "r02": 0.9759638478695802,
+            "r03": 0.0014767219007683096,
+            "r04": 0.0009030334923943396,
+            "r05": 0.0009246987292680778,
+            "r13": 0.004793944492731208,
+            "r06": 0.0005247378982408879,
+            "r07": 0.0035896460077432303,
+            "r16": 0.0006277383174080645,
+            "r08": 0.0007832822714400431,
+            "r09": 0.0006425965119138619,
+            "r14": 0.0005237049048094093,
+            "r10": 0.0006709181704945776,
+            "r11": 0.0006502715373362981,
+            "r12": 0.0007417564263686604,
+            "unknown_or_abroad": 0.001083621063376449
+          },
+          "confidence": 0.974461588361429
+        }
+      },
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 3,
+        "cost": 1.988e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.988e-05,
+          "upstream_inference_prompt_cost": 1.988e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085363-FJPfuWin7uJyjmZuq12B",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-005",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9952842634046012
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0.00024375082781917203,
+            "robos_violentos": 0.002104207361651661,
+            "vif": 0.0002884550201075325,
+            "drogas": 0.9965204072178516,
+            "armas": 0.00023965300965160793,
+            "propiedad": 0.00014431494680105443,
+            "incivilidades": 0.00013399949556082273,
+            "sexuales": 7.172888275739718e-05,
+            "other": 0.00025348323779917525
+          },
+          "confidence": 0.9960854581200832
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r01",
+          "probabilities": {
+            "r15": 0.0008057196699426198,
+            "r01": 0.996580111547369,
+            "r02": 0.0004229327618762373,
+            "r03": 0.00038227415659435504,
+            "r04": 0.00016809799924808236,
+            "r05": 0.00017341506532303675,
+            "r13": 0.0001278605684234797,
+            "r06": 0.00012246280369853784,
+            "r07": 0.00018417023135538629,
+            "r16": 0.00010117989799248555,
+            "r08": 0.00011737294574701473,
+            "r09": 0.00011951805242458125,
+            "r14": 0.00010130382216315658,
+            "r10": 0.00011583346697736395,
+            "r11": 9.482226384592251e-05,
+            "r12": 0.00013575620570326432,
+            "unknown_or_abroad": 0.0002471685413156017
+          },
+          "confidence": 0.9963663685190796
+        }
+      },
+      "usage": {
+        "input_tokens": 997,
+        "output_tokens": 3,
+        "cost": 1.994e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.994e-05,
+          "upstream_inference_prompt_cost": 1.994e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085363-U2babmEpEhxCzsobgt8r",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-006",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9978731138542852
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "vida": 0.0023965909082763436,
+            "robos_violentos": 0.0008682629862821027,
+            "vif": 0.9949839869850847,
+            "drogas": 0.00025806563984418656,
+            "armas": 0.000246820336826061,
+            "propiedad": 0.0002151725080818592,
+            "incivilidades": 0.0006741244630574635,
+            "sexuales": 0.00016086374793490037,
+            "other": 0.00019611242461258424
+          },
+          "confidence": 0.9943569853582203
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0003880649045787385,
+            "r01": 0.0007714306592228608,
+            "r02": 0.0008505851271729593,
+            "r03": 0.00031878088331090425,
+            "r04": 0.0002806160132910987,
+            "r05": 0.0005081185684120506,
+            "r13": 0.9940844977415656,
+            "r06": 0.00029759927805993365,
+            "r07": 0.00018795789977272935,
+            "r16": 0.0003583831942243704,
+            "r08": 0.0003222769128448687,
+            "r09": 0.0002923491995047525,
+            "r14": 0.00014514509180164984,
+            "r10": 0.0002243998540908186,
+            "r11": 0.000267004628399457,
+            "r12": 0.0002677037525187359,
+            "unknown_or_abroad": 0.00043508629122868304
+          },
+          "confidence": 0.9937147788504135
+        }
+      },
+      "usage": {
+        "input_tokens": 991,
+        "output_tokens": 3,
+        "cost": 1.982e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.982e-05,
+          "upstream_inference_prompt_cost": 1.982e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085364-p42bQsjPB4CIZBSCTadT",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-007",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9951501737158321
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0.001810716100744154,
+            "robos_violentos": 0.010013055693148044,
+            "vif": 0.001954050292239078,
+            "drogas": 0.9001692490494401,
+            "armas": 0.07587768248021273,
+            "propiedad": 0.0022956425560848627,
+            "incivilidades": 0.0038921924426530453,
+            "sexuales": 0.0005696595229916514,
+            "other": 0.003417751862486421
+          },
+          "confidence": 0.8876904051806201
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0004597308270221137,
+            "r01": 0.0010201733830974722,
+            "r02": 0.0007124437533693434,
+            "r03": 0.0013245665664353644,
+            "r04": 0.0009040838720503253,
+            "r05": 0.000673978729415619,
+            "r13": 0.99040740993631,
+            "r06": 0.0002983289053560653,
+            "r07": 0.0003831713248664517,
+            "r16": 0.0004808697354535766,
+            "r08": 0.0007259535022125672,
+            "r09": 0.00047709367937615564,
+            "r14": 0.00022981877944267025,
+            "r10": 0.00032091767318565006,
+            "r11": 0.00035044975466272046,
+            "r12": 0.0003608480650932963,
+            "unknown_or_abroad": 0.0008701615126504055
+          },
+          "confidence": 0.9898078730573294
+        }
+      },
+      "usage": {
+        "input_tokens": 988,
+        "output_tokens": 3,
+        "cost": 1.976e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.976e-05,
+          "upstream_inference_prompt_cost": 1.976e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085364-vh8LRFLNfAQm5qbjgAAV",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-008",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9968132204194945
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "vida": 0.000709392032191021,
+            "robos_violentos": 0.003503142091388553,
+            "vif": 0.0005411171795198002,
+            "drogas": 0.000784952866313859,
+            "armas": 0.9873512319840791,
+            "propiedad": 0.0009701238768989337,
+            "incivilidades": 0.004152939132251816,
+            "sexuales": 0.00020105128539872063,
+            "other": 0.0017860495519583166
+          },
+          "confidence": 0.9857701359820891
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0004550289445282876,
+            "r01": 0.000862328341957845,
+            "r02": 0.0006630400607196702,
+            "r03": 0.0004026182654296912,
+            "r04": 0.0006157927077197156,
+            "r05": 0.0010105994021730315,
+            "r13": 0.9927081140507649,
+            "r06": 0.00024880618546152007,
+            "r07": 0.00036694644838170106,
+            "r16": 0.000338158634540962,
+            "r08": 0.0003063304408169446,
+            "r09": 0.0003265392252340248,
+            "r14": 0.0001507110742721152,
+            "r10": 0.0002383577522510713,
+            "r11": 0.00028734163996127547,
+            "r12": 0.0002904068724805355,
+            "unknown_or_abroad": 0.0007288799533068765
+          },
+          "confidence": 0.9922523711789377
+        }
+      },
+      "usage": {
+        "input_tokens": 985,
+        "output_tokens": 3,
+        "cost": 1.97e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.97e-05,
+          "upstream_inference_prompt_cost": 1.97e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085365-y7HEFZibmq415FpUY3xM",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-009",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9861201230899886
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0.0005160515292059091,
+            "robos_violentos": 0.008075514875432066,
+            "vif": 0.00046646475826479295,
+            "drogas": 0.0004770168700361257,
+            "armas": 0.0004438823100792778,
+            "propiedad": 0.9859805835894374,
+            "incivilidades": 0.002557433918143347,
+            "sexuales": 0.0002528364507655852,
+            "other": 0.0012302156986355715
+          },
+          "confidence": 0.9842281565381172
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.00034030628927824157,
+            "r01": 0.0011103190573823727,
+            "r02": 0.0005345524876684764,
+            "r03": 0.00035027533144865036,
+            "r04": 0.0002859654707995923,
+            "r05": 0.0008064546091665723,
+            "r13": 0.9936282567112791,
+            "r06": 0.0002423224656174784,
+            "r07": 0.00026713978217431566,
+            "r16": 0.00035019533594803234,
+            "r08": 0.0003216019605794036,
+            "r09": 0.0003022055489844015,
+            "r14": 0.00014780197490234912,
+            "r10": 0.0002251889110490545,
+            "r11": 0.00027883711377693903,
+            "r12": 0.00028401282594938277,
+            "unknown_or_abroad": 0.000524564123995868
+          },
+          "confidence": 0.993230022755734
+        }
+      },
+      "usage": {
+        "input_tokens": 991,
+        "output_tokens": 3,
+        "cost": 1.982e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.982e-05,
+          "upstream_inference_prompt_cost": 1.982e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085365-Dke2D37mOEcExrbPHCgT",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-010",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9661560270271137
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.7221825464948978,
+            "robos_violentos": 0.013232615900825539,
+            "vif": 0.002810299411044033,
+            "drogas": 0.0022102661130536526,
+            "armas": 0.004624359637595962,
+            "propiedad": 0.005802924316624529,
+            "incivilidades": 0.24501036151187933,
+            "sexuales": 0.0011220879035300385,
+            "other": 0.0030045387105491804
+          },
+          "confidence": 0.6874553648067601
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.0013227569049842757,
+            "r01": 0.0010162847100449628,
+            "r02": 0.0005651526334047012,
+            "r03": 0.000558685077597319,
+            "r04": 0.0006072030034434991,
+            "r05": 0.9896921193562574,
+            "r13": 0.0023514264742850594,
+            "r06": 0.0003480685537949621,
+            "r07": 0.0004139963165508359,
+            "r16": 0.0004033832467014288,
+            "r08": 0.0003545666871080747,
+            "r09": 0.0003966834732483619,
+            "r14": 0.00025935235718285086,
+            "r10": 0.0003388757871581879,
+            "r11": 0.00035656615292721896,
+            "r12": 0.0004796269176322304,
+            "unknown_or_abroad": 0.0005352523476789659
+          },
+          "confidence": 0.9890478768160236
+        }
+      },
+      "usage": {
+        "input_tokens": 985,
+        "output_tokens": 3,
+        "cost": 1.97e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.97e-05,
+          "upstream_inference_prompt_cost": 1.97e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085366-NKyPy9s7a99VtTxwZ9cC",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-011",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9933135305135015
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.9767920410254021,
+            "robos_violentos": 0.001898738694818509,
+            "vif": 0.0009166070474329939,
+            "drogas": 0.0003804796242066135,
+            "armas": 0.003252553132664274,
+            "propiedad": 0.0005184077711420552,
+            "incivilidades": 0.01404201419974226,
+            "sexuales": 0.0002913879635299017,
+            "other": 0.0019077705410614756
+          },
+          "confidence": 0.9738910461535774
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r15": 0.00029790501669461466,
+            "r01": 0.0003514377616373724,
+            "r02": 0.0002912957385097304,
+            "r03": 0.00015099215272197663,
+            "r04": 0.00019703167704743831,
+            "r05": 0.0001469424474484361,
+            "r13": 0.00035242635492582205,
+            "r06": 0.0001363913755727394,
+            "r07": 0.00015825056598119659,
+            "r16": 0.0002988448929275599,
+            "r08": 0.9965711659357372,
+            "r09": 0.0002449988079686744,
+            "r14": 0.00015559903905408345,
+            "r10": 0.00015116973378536346,
+            "r11": 0.00014895968187150608,
+            "r12": 0.0001299486119555216,
+            "unknown_or_abroad": 0.0002166402061606667
+          },
+          "confidence": 0.9963568638067208
+        }
+      },
+      "usage": {
+        "input_tokens": 988,
+        "output_tokens": 3,
+        "cost": 1.976e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.976e-05,
+          "upstream_inference_prompt_cost": 1.976e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085366-NPneSiCzJlegWjmXqH86",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-012",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.994979390793891
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.004994587774718312,
+            "robos_violentos": 0.8239161173625892,
+            "vif": 0.002627664117628972,
+            "drogas": 0.002549257895669148,
+            "armas": 0.002433386648779506,
+            "propiedad": 0.15685727432709934,
+            "incivilidades": 0.00291683955653202,
+            "sexuales": 0.0009778848559410269,
+            "other": 0.0027269874610424756
+          },
+          "confidence": 0.801905632032913
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0.0008668090441628579,
+            "r01": 0.006362452590295168,
+            "r02": 0.0007963159656466202,
+            "r03": 0.0007158936789619987,
+            "r04": 0.0005022076733906766,
+            "r05": 0.0019762424666229365,
+            "r13": 0.000514249828511848,
+            "r06": 0.0003492147898629743,
+            "r07": 0.0007693584316863682,
+            "r16": 0.000842994108666494,
+            "r08": 0.001039850482770084,
+            "r09": 0.9823831456770346,
+            "r14": 0.0005442725836693747,
+            "r10": 0.0005951108717830037,
+            "r11": 0.0005027575608052047,
+            "r12": 0.0005216842242034169,
+            "unknown_or_abroad": 0.0007174400219262241
+          },
+          "confidence": 0.9812820922818493
+        }
+      },
+      "usage": {
+        "input_tokens": 999,
+        "output_tokens": 3,
+        "cost": 1.998e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.998e-05,
+          "upstream_inference_prompt_cost": 1.998e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085367-84YdEsd8svjU7wiEMmSM",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-013",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9938793133829471
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.002420940242691637,
+            "robos_violentos": 0.8886658175625011,
+            "vif": 0.00207009426160293,
+            "drogas": 0.0019733282809828562,
+            "armas": 0.0016433381302614733,
+            "propiedad": 0.09697415875748591,
+            "incivilidades": 0.002822573118537215,
+            "sexuales": 0.0008634450074229703,
+            "other": 0.002566304638513885
+          },
+          "confidence": 0.8747490447578137
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.0005540528235979984,
+            "r01": 0.008267464853936746,
+            "r02": 0.0007198268735878017,
+            "r03": 0.0007040599797915417,
+            "r04": 0.0005997301774218449,
+            "r05": 0.9839125800729009,
+            "r13": 0.0006528954083150117,
+            "r06": 0.0003784763755739719,
+            "r07": 0.0004441833491643064,
+            "r16": 0.0004748957187931525,
+            "r08": 0.00045325714471219116,
+            "r09": 0.00046031039354120046,
+            "r14": 0.00033554708392832133,
+            "r10": 0.0004381779714702745,
+            "r11": 0.0004181920974639415,
+            "r12": 0.000593730350825096,
+            "unknown_or_abroad": 0.000592619324975705
+          },
+          "confidence": 0.9829071163274572
+        }
+      },
+      "usage": {
+        "input_tokens": 982,
+        "output_tokens": 3,
+        "cost": 1.964e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.964e-05,
+          "upstream_inference_prompt_cost": 1.964e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085367-Km1EIlhZsh8eB8n6cEdJ",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-014",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9967042430749607
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0.00022988142062495417,
+            "robos_violentos": 0.0009844939059040331,
+            "vif": 0.0002889689051148884,
+            "drogas": 0.9971515338680742,
+            "armas": 0.0002797115067721564,
+            "propiedad": 0.0004996933934120288,
+            "incivilidades": 0.00027665176143128753,
+            "sexuales": 8.807703554398169e-05,
+            "other": 0.00020098820312246064
+          },
+          "confidence": 0.9967954756015835
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.00024344649336770268,
+            "r01": 0.000579356649239273,
+            "r02": 0.0003284957846915981,
+            "r03": 0.00047651442585230387,
+            "r04": 0.0005938555275783249,
+            "r05": 0.9953103749820503,
+            "r13": 0.0003536380827067436,
+            "r06": 0.00017935089947709626,
+            "r07": 0.00018768729689618452,
+            "r16": 0.00022771963037652556,
+            "r08": 0.0001750839149850099,
+            "r09": 0.00021772003519817938,
+            "r14": 0.00013703562527404392,
+            "r10": 0.00019179737934238225,
+            "r11": 0.0001960593462370442,
+            "r12": 0.0002638319711208123,
+            "unknown_or_abroad": 0.0003380319556064811
+          },
+          "confidence": 0.9950172734184285
+        }
+      },
+      "usage": {
+        "input_tokens": 998,
+        "output_tokens": 3,
+        "cost": 1.996e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.996e-05,
+          "upstream_inference_prompt_cost": 1.996e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085368-N8iqqVfrr3LZLZbfelyu",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-015",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.4459753131143467
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.007963442197651932,
+            "robos_violentos": 0.002722639977697935,
+            "vif": 0.002128025343154421,
+            "drogas": 0.014819913491554646,
+            "armas": 0.0020668562561126356,
+            "propiedad": 0.0014893532262139212,
+            "incivilidades": 0.9523097506794826,
+            "sexuales": 0.0012794681949871206,
+            "other": 0.015220550633144722
+          },
+          "confidence": 0.946348469514418
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r06",
+          "probabilities": {
+            "r15": 0.00036602738697099333,
+            "r01": 0.0004344604388452456,
+            "r02": 0.0002525941782694563,
+            "r03": 0.00043078046253193665,
+            "r04": 0.0001753254084931771,
+            "r05": 0.0003109335754320752,
+            "r13": 0.0007817320250422975,
+            "r06": 0.9945662947208812,
+            "r07": 0.0011982591318819079,
+            "r16": 0.00030016246360347677,
+            "r08": 0.00018879157071619322,
+            "r09": 0.00018873261496582045,
+            "r14": 0.00010439569692310814,
+            "r10": 0.00017269088267198764,
+            "r11": 0.00017299170519873442,
+            "r12": 0.00014319847369159662,
+            "unknown_or_abroad": 0.00021262926388069847
+          },
+          "confidence": 0.9942266881409363
+        }
+      },
+      "usage": {
+        "input_tokens": 998,
+        "output_tokens": 3,
+        "cost": 1.996e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.996e-05,
+          "upstream_inference_prompt_cost": 1.996e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085368-M5LogiOed6CP7loTRdJG",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-016",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9872360723431168
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.6895381210840034,
+            "robos_violentos": 0.009081986112185707,
+            "vif": 0.0024297388966688055,
+            "drogas": 0.002260944895524648,
+            "armas": 0.28469094211513973,
+            "propiedad": 0.005896584758262296,
+            "incivilidades": 0.0021229030739304917,
+            "sexuales": 0.001075464851842603,
+            "other": 0.002903314212442242
+          },
+          "confidence": 0.6507303862195039
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.006165076003718757,
+            "r01": 0.0036657381005107555,
+            "r02": 0.002990105467809101,
+            "r03": 0.0027704293750132293,
+            "r04": 0.022573579205566935,
+            "r05": 0.9185551500240271,
+            "r13": 0.008266830322333702,
+            "r06": 0.0077239043895610685,
+            "r07": 0.003028605253745508,
+            "r16": 0.0036605834976329676,
+            "r08": 0.006347989902421309,
+            "r09": 0.002082089779625749,
+            "r14": 0.001794685301204239,
+            "r10": 0.0023890863224599367,
+            "r11": 0.002067512869145644,
+            "r12": 0.0020290584403406587,
+            "unknown_or_abroad": 0.0038895757448830894
+          },
+          "confidence": 0.9134648469005288
+        }
+      },
+      "usage": {
+        "input_tokens": 989,
+        "output_tokens": 3,
+        "cost": 1.978e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.978e-05,
+          "upstream_inference_prompt_cost": 1.978e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085369-ikGBU6hEcjSmk8YaHdi6",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-017",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9962112682687596
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0.00041641317812093914,
+            "robos_violentos": 0.015040494070926225,
+            "vif": 0.0005007627445047956,
+            "drogas": 0.0005086655885387292,
+            "armas": 0.0004583951496474016,
+            "propiedad": 0.9800991184349372,
+            "incivilidades": 0.0011344388126217034,
+            "sexuales": 0.00026015674800499474,
+            "other": 0.0015815552726979722
+          },
+          "confidence": 0.9776115082393044
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r15": 0.00032688254096395415,
+            "r01": 0.0016344298997298978,
+            "r02": 0.00043622636521704634,
+            "r03": 0.00041892609053793215,
+            "r04": 0.0004628228722819183,
+            "r05": 0.004746325851963813,
+            "r13": 0.00046116118913697705,
+            "r06": 0.0004262931261217178,
+            "r07": 0.006380773182848697,
+            "r16": 0.004506964957912515,
+            "r08": 0.9702452220738217,
+            "r09": 0.0006620770159047097,
+            "r14": 0.0067942769040367414,
+            "r10": 0.0007684088695888278,
+            "r11": 0.0005119036106033738,
+            "r12": 0.000484217080421524,
+            "unknown_or_abroad": 0.0007330883689088356
+          },
+          "confidence": 0.9683855484534355
+        }
+      },
+      "usage": {
+        "input_tokens": 1000,
+        "output_tokens": 3,
+        "cost": 2e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2e-05,
+          "upstream_inference_prompt_cost": 2e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085369-7JZp0qy57XlqIrUJPcI1",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-018",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9951688410402066
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0.00041711446938017276,
+            "robos_violentos": 0.001875424493113768,
+            "vif": 0.0005895437688629015,
+            "drogas": 0.9940946360604426,
+            "armas": 0.0007290238778417239,
+            "propiedad": 0.0005420526620343557,
+            "incivilidades": 0.00047296892732189645,
+            "sexuales": 0.0002790818819026553,
+            "other": 0.0010001538590997052
+          },
+          "confidence": 0.9933564655679978
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r10",
+          "probabilities": {
+            "r15": 0.0038531689899157845,
+            "r01": 0.004461149753324386,
+            "r02": 0.0032460244582295894,
+            "r03": 0.009443290429612788,
+            "r04": 0.015347010341003223,
+            "r05": 0.0283563478277451,
+            "r13": 0.006077987081876573,
+            "r06": 0.017752422075826287,
+            "r07": 0.015538381825896591,
+            "r16": 0.027013250052692214,
+            "r08": 0.010974233855685257,
+            "r09": 0.13064959781793903,
+            "r14": 0.1468976341018997,
+            "r10": 0.3914170700292268,
+            "r11": 0.1734744064847339,
+            "r12": 0.0055456907002588,
+            "unknown_or_abroad": 0.009952334174134126
+          },
+          "confidence": 0.3533806369060535
+        }
+      },
+      "usage": {
+        "input_tokens": 990,
+        "output_tokens": 3,
+        "cost": 1.98e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.98e-05,
+          "upstream_inference_prompt_cost": 1.98e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085370-4AuWIJehJRuX8iYw3V8v",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-019",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9981545698030457
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "vida": 0.0013138486369622428,
+            "robos_violentos": 0.0005360829171584804,
+            "vif": 0.9965210168860912,
+            "drogas": 0.00022953994806794572,
+            "armas": 0.00020432329953991424,
+            "propiedad": 0.0001869741894875358,
+            "incivilidades": 0.0006373264651416352,
+            "sexuales": 0.00017202395718242448,
+            "other": 0.0001988637003689705
+          },
+          "confidence": 0.9960861439968526
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0002983809609080388,
+            "r01": 0.00047972871320028156,
+            "r02": 0.0006337711591956559,
+            "r03": 0.00023955973706072365,
+            "r04": 0.00021548156108166532,
+            "r05": 0.0004005322011703201,
+            "r13": 0.9952874341085511,
+            "r06": 0.000276901444522911,
+            "r07": 0.00019329324610437078,
+            "r16": 0.0003153420575576702,
+            "r08": 0.0002381928795898838,
+            "r09": 0.00022434793389050308,
+            "r14": 9.723698944664089e-05,
+            "r10": 0.00017249411108977419,
+            "r11": 0.00018862267798048948,
+            "r12": 0.00018098712545258736,
+            "unknown_or_abroad": 0.0005576930931972403
+          },
+          "confidence": 0.9949928987403356
+        }
+      },
+      "usage": {
+        "input_tokens": 988,
+        "output_tokens": 3,
+        "cost": 1.976e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.976e-05,
+          "upstream_inference_prompt_cost": 1.976e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085371-yYKz0kviOeUjKwiHJ7FP",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-020",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9951956605490309
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "vida": 0.0003595970469937158,
+            "robos_violentos": 0.0015121600161615058,
+            "vif": 0.0002745010325889789,
+            "drogas": 0.0006372198762936526,
+            "armas": 0.9955000187918192,
+            "propiedad": 0.00032213819138455265,
+            "incivilidades": 0.0002346688230469481,
+            "sexuales": 8.76688045332853e-05,
+            "other": 0.0010720274171782318
+          },
+          "confidence": 0.9949375211407967
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0.0002666969473466297,
+            "r01": 0.00035790569734527825,
+            "r02": 0.00024669999368081614,
+            "r03": 0.00029001796370250365,
+            "r04": 0.9967662858184656,
+            "r05": 0.00031075182629141637,
+            "r13": 0.00016746210920863663,
+            "r06": 0.00010847517020578619,
+            "r07": 0.0002460770768306766,
+            "r16": 0.00011643515164417646,
+            "r08": 0.0001469841480648337,
+            "r09": 0.0001130321293801736,
+            "r14": 9.247040227975587e-05,
+            "r10": 0.00011447205191654151,
+            "r11": 0.0002128094890547556,
+            "r12": 0.00013968687416479508,
+            "unknown_or_abroad": 0.00030373715041772965
+          },
+          "confidence": 0.9965641786821197
+        }
+      },
+      "usage": {
+        "input_tokens": 980,
+        "output_tokens": 3,
+        "cost": 1.96e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.96e-05,
+          "upstream_inference_prompt_cost": 1.96e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085371-7FfcdlUfZQ1H4woG0pmR",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-021",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9989097404133148
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.0013892484464653999,
+            "robos_violentos": 0.934783331966333,
+            "vif": 0.0013038956632854496,
+            "drogas": 0.0013650622728231397,
+            "armas": 0.002670230415362149,
+            "propiedad": 0.055446729325755624,
+            "incivilidades": 0.0014204849230850165,
+            "sexuales": 0.0005062569735533432,
+            "other": 0.0011147600133368666
+          },
+          "confidence": 0.9266312484621246
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0.000827904441197885,
+            "r01": 0.006068665613426873,
+            "r02": 0.0009386505326675271,
+            "r03": 0.0011680263150035106,
+            "r04": 0.9829378172253094,
+            "r05": 0.0032608822610314865,
+            "r13": 0.00046656577757537036,
+            "r06": 0.0002880876888244391,
+            "r07": 0.00045441942695702904,
+            "r16": 0.00039067531952881085,
+            "r08": 0.00046004725710533805,
+            "r09": 0.0003363531484360901,
+            "r14": 0.0003249847017351102,
+            "r10": 0.00042795887905917835,
+            "r11": 0.0005595765318882815,
+            "r12": 0.0004268610842400725,
+            "unknown_or_abroad": 0.0006625237960136061
+          },
+          "confidence": 0.9818714308018912
+        }
+      },
+      "usage": {
+        "input_tokens": 993,
+        "output_tokens": 3,
+        "cost": 1.986e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.986e-05,
+          "upstream_inference_prompt_cost": 1.986e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085372-4FCneqTths8JiAdSlN0p",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-022",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9969732213206084
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0.00025962083108964926,
+            "robos_violentos": 0.0009697159525239698,
+            "vif": 0.00033579685841170063,
+            "drogas": 0.9967658047756754,
+            "armas": 0.00033543118250414674,
+            "propiedad": 0.00018741492476219464,
+            "incivilidades": 0.0007947818602946043,
+            "sexuales": 9.701476648115802e-05,
+            "other": 0.0002544188482571854
+          },
+          "confidence": 0.996361530372635
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.00030471840405027484,
+            "r01": 0.0006636596431106149,
+            "r02": 0.0004710977516343547,
+            "r03": 0.0004946806163138418,
+            "r04": 0.000263644029323604,
+            "r05": 0.0003880619640115987,
+            "r13": 0.9949789464265038,
+            "r06": 0.00019902005717022933,
+            "r07": 0.00021343144040736762,
+            "r16": 0.00029762895340688586,
+            "r08": 0.00026933614706907123,
+            "r09": 0.00025723296362143545,
+            "r14": 0.00012933156641524356,
+            "r10": 0.00019001532397042398,
+            "r11": 0.00023408610786747295,
+            "r12": 0.00024296180814421822,
+            "unknown_or_abroad": 0.00040214679697957173
+          },
+          "confidence": 0.9946651305781602
+        }
+      },
+      "usage": {
+        "input_tokens": 1008,
+        "output_tokens": 3,
+        "cost": 2.016e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.016e-05,
+          "upstream_inference_prompt_cost": 2.016e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085372-eiNNUWYeUWTOXxHigqe2",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-023",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9952721962490076
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.0021372004228786424,
+            "robos_violentos": 0.05931458892597785,
+            "vif": 0.0020999136453474505,
+            "drogas": 0.0013432328746923114,
+            "armas": 0.0018037359334777425,
+            "propiedad": 0.09563946693703612,
+            "incivilidades": 0.01321706379627829,
+            "sexuales": 0.001136431444810933,
+            "other": 0.8233083660195006
+          },
+          "confidence": 0.8012219117719382
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0007813542967992921,
+            "r01": 0.0028167182180768584,
+            "r02": 0.001279410376685754,
+            "r03": 0.0008179001060296528,
+            "r04": 0.0006811604030949897,
+            "r05": 0.0025593772029523587,
+            "r13": 0.9789436268650996,
+            "r06": 0.0005592787825389153,
+            "r07": 0.005283273775674275,
+            "r16": 0.000893710460385552,
+            "r08": 0.0008337859994206301,
+            "r09": 0.0006875321150753236,
+            "r14": 0.00039349501492558003,
+            "r10": 0.0005741395241052031,
+            "r11": 0.0007071396034697487,
+            "r12": 0.0006414184196480957,
+            "unknown_or_abroad": 0.0015466788360177456
+          },
+          "confidence": 0.9776276035441683
+        }
+      },
+      "usage": {
+        "input_tokens": 987,
+        "output_tokens": 3,
+        "cost": 1.974e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.974e-05,
+          "upstream_inference_prompt_cost": 1.974e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085373-9VqfcZ1e3UatKenhtAwY",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-024",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9859487778125499
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.9032068384469362,
+            "robos_violentos": 0.004466507644317967,
+            "vif": 0.0013638886436390099,
+            "drogas": 0.011831501340380687,
+            "armas": 0.06490010017053796,
+            "propiedad": 0.0014087453937092194,
+            "incivilidades": 0.010797729376765309,
+            "sexuales": 0.0004522676525821719,
+            "other": 0.0015724213311315443
+          },
+          "confidence": 0.8911076932528033
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r15": 0.0005585029770656226,
+            "r01": 0.0004628980097164138,
+            "r02": 0.0003642400421577104,
+            "r03": 0.0004960996840319542,
+            "r04": 0.0008888404361154959,
+            "r05": 0.00021357431425790934,
+            "r13": 0.0003827367544235224,
+            "r06": 0.00020254633242885631,
+            "r07": 0.0002100900714612717,
+            "r16": 0.00041491277984282294,
+            "r08": 0.9944241888050542,
+            "r09": 0.00028043683458912525,
+            "r14": 0.00017839322895255515,
+            "r10": 0.0002121773783734521,
+            "r11": 0.00019842009269683636,
+            "r12": 0.00018797721507035902,
+            "unknown_or_abroad": 0.00032396504376201496
+          },
+          "confidence": 0.9940757006053701
+        }
+      },
+      "usage": {
+        "input_tokens": 991,
+        "output_tokens": 3,
+        "cost": 1.982e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.982e-05,
+          "upstream_inference_prompt_cost": 1.982e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085373-qdTHs1SpB5X9KYXB3jQW",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-025",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.5718128356400102
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.0018036524883648728,
+            "robos_violentos": 0.002365441854069132,
+            "vif": 0.0011239084399535962,
+            "drogas": 0.0007947056574205805,
+            "armas": 0.0010148032492348384,
+            "propiedad": 0.00306062171864809,
+            "incivilidades": 0.9756351049184274,
+            "sexuales": 0.0005309301724006942,
+            "other": 0.013670831501481025
+          },
+          "confidence": 0.972589493033231
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.00045465417857391675,
+            "r01": 0.0008322276666260383,
+            "r02": 0.0005049733374230583,
+            "r03": 0.0004686683602858163,
+            "r04": 0.00044542113724767226,
+            "r05": 0.9922632812574738,
+            "r13": 0.0013299391470717524,
+            "r06": 0.0002841739091512582,
+            "r07": 0.0007275306162551367,
+            "r16": 0.0003352213070953425,
+            "r08": 0.0002856201597403186,
+            "r09": 0.0003413241262278677,
+            "r14": 0.00018778611108342526,
+            "r10": 0.0002909173382154323,
+            "r11": 0.000287308354734598,
+            "r12": 0.00039042588478111986,
+            "unknown_or_abroad": 0.000570527108013291
+          },
+          "confidence": 0.9917797363360659
+        }
+      },
+      "usage": {
+        "input_tokens": 988,
+        "output_tokens": 3,
+        "cost": 1.976e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.976e-05,
+          "upstream_inference_prompt_cost": 1.976e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085374-Q76W05uREhc9NehMgUrA",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-026",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9957837334198112
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.0009622926933977088,
+            "robos_violentos": 0.9910376075199067,
+            "vif": 0.0006334947301032351,
+            "drogas": 0.0004933631335661592,
+            "armas": 0.000977341269257977,
+            "propiedad": 0.003908066008827604,
+            "incivilidades": 0.001267268609582915,
+            "sexuales": 0.0002717691482921442,
+            "other": 0.00044879688706561617
+          },
+          "confidence": 0.9899173084598951
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0006231265180981451,
+            "r01": 0.0030437348778140287,
+            "r02": 0.0009081156851069014,
+            "r03": 0.000509596717876189,
+            "r04": 0.000581180982748092,
+            "r05": 0.0013508243547917047,
+            "r13": 0.9865478595068117,
+            "r06": 0.0003274659872087507,
+            "r07": 0.0004387471651450025,
+            "r16": 0.0005375517038207724,
+            "r08": 0.0008731227068358796,
+            "r09": 0.000678793887312212,
+            "r14": 0.00045391323493764845,
+            "r10": 0.0006375334626952982,
+            "r11": 0.0004428683996733502,
+            "r12": 0.0004592736753526933,
+            "unknown_or_abroad": 0.0015862911337713298
+          },
+          "confidence": 0.9857071007259874
+        }
+      },
+      "usage": {
+        "input_tokens": 988,
+        "output_tokens": 3,
+        "cost": 1.976e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.976e-05,
+          "upstream_inference_prompt_cost": 1.976e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085374-7pWAZNZbBKdooRViB2M9",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-027",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9954334353764289
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "vida": 0.0004094918398396315,
+            "robos_violentos": 0.0016705808345080907,
+            "vif": 0.0010476109666908658,
+            "drogas": 0.00047930271275561253,
+            "armas": 0.9949452640698279,
+            "propiedad": 0.0003454025088106144,
+            "incivilidades": 0.00033802898303201916,
+            "sexuales": 0.0001279599485241951,
+            "other": 0.000636358136011144
+          },
+          "confidence": 0.9943134220785564
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r02",
+          "probabilities": {
+            "r15": 0.0004839686896535649,
+            "r01": 0.0010007853045267167,
+            "r02": 0.9946378305352926,
+            "r03": 0.0005793661657532141,
+            "r04": 0.0005278492731858852,
+            "r05": 0.00024861894445569815,
+            "r13": 0.00028850721228455584,
+            "r06": 0.00013709699329696447,
+            "r07": 0.00021979624036336595,
+            "r16": 0.0001746738882729562,
+            "r08": 0.00024097514420381332,
+            "r09": 0.00017942223383164206,
+            "r14": 0.00014512003998183858,
+            "r10": 0.0001924864967542208,
+            "r11": 0.00020945325084457893,
+            "r12": 0.000243171116975818,
+            "unknown_or_abroad": 0.0004908784703222327
+          },
+          "confidence": 0.9943026949437485
+        }
+      },
+      "usage": {
+        "input_tokens": 995,
+        "output_tokens": 3,
+        "cost": 1.99e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.99e-05,
+          "upstream_inference_prompt_cost": 1.99e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085375-KVAkaykDChvXM9wXzzGL",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-028",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.997262024373929
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "vida": 0.0030199491124155713,
+            "robos_violentos": 0.001966227199534746,
+            "vif": 0.9602505966817044,
+            "drogas": 0.0006822381026485761,
+            "armas": 0.005029894434461444,
+            "propiedad": 0.0009100082735450624,
+            "incivilidades": 0.026691540857540344,
+            "sexuales": 0.000530746939091225,
+            "other": 0.0009187983990583261
+          },
+          "confidence": 0.9552819212669176
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0.0006296954100704687,
+            "r01": 0.0006902067150304907,
+            "r02": 0.002627689914104697,
+            "r03": 0.0005079809641891578,
+            "r04": 0.0005748416006120395,
+            "r05": 0.0004219905542519465,
+            "r13": 0.0010721965741655455,
+            "r06": 0.00036206820672432494,
+            "r07": 0.0005900099323391127,
+            "r16": 0.0007321936569029623,
+            "r08": 0.0012417733176388755,
+            "r09": 0.9879898630119955,
+            "r14": 0.0004869320945008776,
+            "r10": 0.0005537597876650482,
+            "r11": 0.0004082018104969529,
+            "r12": 0.0004255545516863387,
+            "unknown_or_abroad": 0.0006850418976256569
+          },
+          "confidence": 0.9872392294502452
+        }
+      },
+      "usage": {
+        "input_tokens": 999,
+        "output_tokens": 3,
+        "cost": 1.998e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.998e-05,
+          "upstream_inference_prompt_cost": 1.998e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085375-21ECItmRSQAnMw4WjSk8",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-029",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9989276886163273
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.0005385090282091861,
+            "robos_violentos": 0.992021060509773,
+            "vif": 0.00038323711837453774,
+            "drogas": 0.0003968914481548867,
+            "armas": 0.0009002071559586857,
+            "propiedad": 0.004830465753950392,
+            "incivilidades": 0.0005035661989745364,
+            "sexuales": 0.00018182100019267886,
+            "other": 0.0002442417864122615
+          },
+          "confidence": 0.9910236930734946
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0002638878965352912,
+            "r01": 0.0014184391363937167,
+            "r02": 0.0004348469524392098,
+            "r03": 0.0002701096229127208,
+            "r04": 0.00025789776300092485,
+            "r05": 0.0004454641849295697,
+            "r13": 0.9946482866788555,
+            "r06": 0.00015177446852757115,
+            "r07": 0.00016341134481149893,
+            "r16": 0.00026509472989075516,
+            "r08": 0.00028520842397558523,
+            "r09": 0.00025597267402229445,
+            "r14": 0.00011905424279774453,
+            "r10": 0.00017450006705762672,
+            "r11": 0.00020479532022613805,
+            "r12": 0.00018270928463142943,
+            "unknown_or_abroad": 0.00045854720899246544
+          },
+          "confidence": 0.9943138045962839
+        }
+      },
+      "usage": {
+        "input_tokens": 1000,
+        "output_tokens": 3,
+        "cost": 2e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2e-05,
+          "upstream_inference_prompt_cost": 2e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085376-RcHIJAp6kBbvh3hXT6lO",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-030",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.2727183851669904
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.011463221025190097,
+            "robos_violentos": 0.03454985322491916,
+            "vif": 0.0037731925427333837,
+            "drogas": 0.02638676385426562,
+            "armas": 0.00430434444278026,
+            "propiedad": 0.0811758259970986,
+            "incivilidades": 0.732003795245356,
+            "sexuales": 0.0015733177290041366,
+            "other": 0.10476968593865267
+          },
+          "confidence": 0.6985042696510254
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r01",
+          "probabilities": {
+            "r15": 0.002355567413135141,
+            "r01": 0.9888000723819179,
+            "r02": 0.0009234740527110683,
+            "r03": 0.0008619944163623769,
+            "r04": 0.0004718205051441246,
+            "r05": 0.0011241679633038103,
+            "r13": 0.0013723880405178631,
+            "r06": 0.00033972144868700684,
+            "r07": 0.0013165071500781842,
+            "r16": 0.00025437367625281797,
+            "r08": 0.0003078347328795761,
+            "r09": 0.00028155135856996186,
+            "r14": 0.0002550253776631115,
+            "r10": 0.000318652702648503,
+            "r11": 0.0002756457056417459,
+            "r12": 0.00036455933746685327,
+            "unknown_or_abroad": 0.0003766437370196528
+          },
+          "confidence": 0.9881000769057878
+        }
+      },
+      "usage": {
+        "input_tokens": 1003,
+        "output_tokens": 3,
+        "cost": 2.006e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.006e-05,
+          "upstream_inference_prompt_cost": 2.006e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085376-IIiQ4UtNLA2U4BfZRxIb",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-031",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9979057879431907
+        },
+        "family": {
+          "type": "choice",
+          "choice": "armas",
+          "probabilities": {
+            "vida": 0.0004885735025334533,
+            "robos_violentos": 0.0015109363963716922,
+            "vif": 0.0004275257935276746,
+            "drogas": 0.0022422133808796692,
+            "armas": 0.9898602611935807,
+            "propiedad": 0.0012929524089713715,
+            "incivilidades": 0.00034744427302635785,
+            "sexuales": 0.00019380982675446968,
+            "other": 0.0036362832243546366
+          },
+          "confidence": 0.9885927938427783
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.0005755998604078112,
+            "r01": 0.00124817432047017,
+            "r02": 0.0007208875844922111,
+            "r03": 0.0009680506828559365,
+            "r04": 0.00312466599058625,
+            "r05": 0.9808677277007527,
+            "r13": 0.001304699156341856,
+            "r06": 0.0033765836849381134,
+            "r07": 0.0017761091284126645,
+            "r16": 0.0010256265652547145,
+            "r08": 0.0008859414872411448,
+            "r09": 0.0005276337295162986,
+            "r14": 0.00032072616598243116,
+            "r10": 0.0005611904070647589,
+            "r11": 0.0004595193652130586,
+            "r12": 0.0005451439883640271,
+            "unknown_or_abroad": 0.0017117201821057909
+          },
+          "confidence": 0.9796719606820498
+        }
+      },
+      "usage": {
+        "input_tokens": 995,
+        "output_tokens": 3,
+        "cost": 1.99e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.99e-05,
+          "upstream_inference_prompt_cost": 1.99e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085377-9FFATEexQjAqnrtij0LP",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-032",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.07706780852476422
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.12647268531463085,
+            "robos_violentos": 0.005983217874586395,
+            "vif": 0.0030352255523258356,
+            "drogas": 0.0027989675069231626,
+            "armas": 0.005412141555754279,
+            "propiedad": 0.035510637690068264,
+            "incivilidades": 0.19339961005151723,
+            "sexuales": 0.0015783915698384331,
+            "other": 0.6258091228843556
+          },
+          "confidence": 0.5790352632449001
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.002840250269897907,
+            "r01": 0.0018513826334020595,
+            "r02": 0.0015239802098422,
+            "r03": 0.0013252147397245567,
+            "r04": 0.0013571382094924108,
+            "r05": 0.9575402433712097,
+            "r13": 0.004797582577059944,
+            "r06": 0.0007623040983952195,
+            "r07": 0.008421770356514015,
+            "r16": 0.0010934549716147147,
+            "r08": 0.0009197216770341955,
+            "r09": 0.00103135952071702,
+            "r14": 0.0006389237712340386,
+            "r10": 0.0008918265922952932,
+            "r11": 0.001062681143279981,
+            "r12": 0.0011287584743501172,
+            "unknown_or_abroad": 0.012813407383936484
+          },
+          "confidence": 0.9548865085819103
+        }
+      },
+      "usage": {
+        "input_tokens": 991,
+        "output_tokens": 3,
+        "cost": 1.982e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.982e-05,
+          "upstream_inference_prompt_cost": 1.982e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085377-W7F2eNluarzqgZnjurXJ",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-033",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9917678389709584
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.002797620716167259,
+            "robos_violentos": 0.975227887850836,
+            "vif": 0.0008687945990317428,
+            "drogas": 0.0007311317853799054,
+            "armas": 0.0007623015773348874,
+            "propiedad": 0.015013701428996086,
+            "incivilidades": 0.0013267448892581842,
+            "sexuales": 0.00037805753593679814,
+            "other": 0.0028937596170592757
+          },
+          "confidence": 0.9721313738321905
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0006788142236868066,
+            "r01": 0.004488723242064623,
+            "r02": 0.0008383344041640488,
+            "r03": 0.0005183616611340784,
+            "r04": 0.00044392465697583685,
+            "r05": 0.001311837793539892,
+            "r13": 0.987557822668393,
+            "r06": 0.00029638431048523535,
+            "r07": 0.0006083542946699813,
+            "r16": 0.0004180444136862673,
+            "r08": 0.00046013971745888617,
+            "r09": 0.00041220704186504685,
+            "r14": 0.00023557927216817878,
+            "r10": 0.00029532111070106987,
+            "r11": 0.0003993131658451833,
+            "r12": 0.00037447376334376494,
+            "unknown_or_abroad": 0.0006623642598181658
+          },
+          "confidence": 0.9867801865851675
+        }
+      },
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 3,
+        "cost": 1.988e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.988e-05,
+          "upstream_inference_prompt_cost": 1.988e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085378-z1xyY69RVXOcW2bBM611",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-034",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9977187178881215
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0.00024253240416958325,
+            "robos_violentos": 0.0007128508755378913,
+            "vif": 0.000350236434075947,
+            "drogas": 0.9973284400430436,
+            "armas": 0.00028561675498872956,
+            "propiedad": 0.00020224125638602073,
+            "incivilidades": 0.00046367692125525947,
+            "sexuales": 0.0001022843625077614,
+            "other": 0.00031212094803528167
+          },
+          "confidence": 0.996994495048424
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0002915971988136983,
+            "r01": 0.0004539454251657072,
+            "r02": 0.0004390859495652429,
+            "r03": 0.00041741077472753305,
+            "r04": 0.0002539386050233976,
+            "r05": 0.0005862784644981712,
+            "r13": 0.9947547987905072,
+            "r06": 0.0003871403469286404,
+            "r07": 0.0002190399060812791,
+            "r16": 0.00030563233559989435,
+            "r08": 0.00038278988679532616,
+            "r09": 0.0002878400240149101,
+            "r14": 0.00012886332269472362,
+            "r10": 0.00018476999087820159,
+            "r11": 0.00021153066090198633,
+            "r12": 0.00022155267119607384,
+            "unknown_or_abroad": 0.00047378564660826997
+          },
+          "confidence": 0.994426973714914
+        }
+      },
+      "usage": {
+        "input_tokens": 990,
+        "output_tokens": 3,
+        "cost": 1.98e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.98e-05,
+          "upstream_inference_prompt_cost": 1.98e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085379-eMkiXNorWHxTBQ3P3xkF",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-035",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9971626634985802
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0.00017268019783022164,
+            "robos_violentos": 0.000569297965815241,
+            "vif": 0.0002305519368875365,
+            "drogas": 0.9981034460976692,
+            "armas": 0.00019261388136254445,
+            "propiedad": 0.00019995428584387577,
+            "incivilidades": 0.00015268642906636173,
+            "sexuales": 6.599226286470827e-05,
+            "other": 0.00031277694266023987
+          },
+          "confidence": 0.9978663768598779
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r08",
+          "probabilities": {
+            "r15": 0.0003180153868454281,
+            "r01": 0.0007251600779648775,
+            "r02": 0.0003986329023280907,
+            "r03": 0.0005670691796824476,
+            "r04": 0.00046301313314527055,
+            "r05": 0.00699310701904426,
+            "r13": 0.0004190475492632052,
+            "r06": 0.0003702233210784358,
+            "r07": 0.007372684409068309,
+            "r16": 0.0014060356943783295,
+            "r08": 0.977057910440839,
+            "r09": 0.0005556817286826304,
+            "r14": 0.0013984693134797177,
+            "r10": 0.00045768564378694497,
+            "r11": 0.0004448895410769026,
+            "r12": 0.00036096331308460735,
+            "unknown_or_abroad": 0.000691411346251513
+          },
+          "confidence": 0.9756240298433915
+        }
+      },
+      "usage": {
+        "input_tokens": 1000,
+        "output_tokens": 3,
+        "cost": 2e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2e-05,
+          "upstream_inference_prompt_cost": 2e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085379-jUY7Z2EAircFRxil0q8J",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-036",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.997693940274707
+        },
+        "family": {
+          "type": "choice",
+          "choice": "robos_violentos",
+          "probabilities": {
+            "vida": 0.0013490250952173486,
+            "robos_violentos": 0.9722619757662725,
+            "vif": 0.0010476157473768134,
+            "drogas": 0.000900954923514731,
+            "armas": 0.0010888941170730938,
+            "propiedad": 0.018688313408631706,
+            "incivilidades": 0.0012296216174894875,
+            "sexuales": 0.0006425005470540939,
+            "other": 0.002791098777370094
+          },
+          "confidence": 0.9687947227370566
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r07",
+          "probabilities": {
+            "r15": 0.009139887021746703,
+            "r01": 0.050029867507741986,
+            "r02": 0.009351298655472857,
+            "r03": 0.009920496600570022,
+            "r04": 0.05581604973031746,
+            "r05": 0.07151952766927663,
+            "r13": 0.05687253877303956,
+            "r06": 0.12900448593288652,
+            "r07": 0.2461817899777772,
+            "r16": 0.17768440977069563,
+            "r08": 0.059156077010335484,
+            "r09": 0.03231554478034997,
+            "r14": 0.020198265762294568,
+            "r10": 0.022036204564899093,
+            "r11": 0.011357207850801765,
+            "r12": 0.006803509736327547,
+            "unknown_or_abroad": 0.03261283865546694
+          },
+          "confidence": 0.1990681518513883
+        }
+      },
+      "usage": {
+        "input_tokens": 987,
+        "output_tokens": 3,
+        "cost": 1.974e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.974e-05,
+          "upstream_inference_prompt_cost": 1.974e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085380-kpI91JOsFr23kmdzPT0G",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-037",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9206032710213109
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.2926457410862437,
+            "robos_violentos": 0.010539708025110436,
+            "vif": 0.002762175201576247,
+            "drogas": 0.0018834170940653166,
+            "armas": 0.003846715096263193,
+            "propiedad": 0.002992305494731348,
+            "incivilidades": 0.6812690764326492,
+            "sexuales": 0.001073098543330356,
+            "other": 0.002987763026030284
+          },
+          "confidence": 0.6414277109867303
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.01043822241054233,
+            "r01": 0.002730598867981685,
+            "r02": 0.001972657124582335,
+            "r03": 0.0012619437596005313,
+            "r04": 0.0014108327949080117,
+            "r05": 0.006337541502344343,
+            "r13": 0.965016532713411,
+            "r06": 0.0008552083464421312,
+            "r07": 0.001002185880512379,
+            "r16": 0.0009557827803156156,
+            "r08": 0.0009967476066663028,
+            "r09": 0.0010573665414597127,
+            "r14": 0.0005516844983968441,
+            "r10": 0.0008549266064343142,
+            "r11": 0.001107441883541296,
+            "r12": 0.0009657520491728628,
+            "unknown_or_abroad": 0.002484574633688431
+          },
+          "confidence": 0.9628300660079993
+        }
+      },
+      "usage": {
+        "input_tokens": 997,
+        "output_tokens": 3,
+        "cost": 1.994e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.994e-05,
+          "upstream_inference_prompt_cost": 1.994e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085380-GgsW7VfinReXMpdWUdNp",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-038",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.16007181136131382
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0.11616867586526718,
+            "robos_violentos": 0.10453351419704958,
+            "vif": 0.0034898011534818265,
+            "drogas": 0.002678665889522661,
+            "armas": 0.0039402292855596505,
+            "propiedad": 0.5126976112867466,
+            "incivilidades": 0.004458996760062506,
+            "sexuales": 0.0016844551256077734,
+            "other": 0.25034805043670216
+          },
+          "confidence": 0.45178481269758997
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.0034812540154315658,
+            "r01": 0.0025355239327424723,
+            "r02": 0.0009572316759215981,
+            "r03": 0.0009942136214539374,
+            "r04": 0.0016621483024668643,
+            "r05": 0.9798533670801529,
+            "r13": 0.0006769639400150655,
+            "r06": 0.0005829516708937879,
+            "r07": 0.004191607918005138,
+            "r16": 0.0007097739075496286,
+            "r08": 0.0005204150044414373,
+            "r09": 0.0006772732545544593,
+            "r14": 0.0004424012488785056,
+            "r10": 0.0006251060728153351,
+            "r11": 0.0006028954005853804,
+            "r12": 0.0007627430666251085,
+            "unknown_or_abroad": 0.000724129887466612
+          },
+          "confidence": 0.9785942025226625
+        }
+      },
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 3,
+        "cost": 1.988e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.988e-05,
+          "upstream_inference_prompt_cost": 1.988e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085381-t7ft61DvoBufNrdAHvPN",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-039",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9935776019687688
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.9255864946708048,
+            "robos_violentos": 0.002591493126794936,
+            "vif": 0.0022657629900356456,
+            "drogas": 0.0007148193902686073,
+            "armas": 0.003833707808381804,
+            "propiedad": 0.0009940960715015146,
+            "incivilidades": 0.06212941015187942,
+            "sexuales": 0.0004165907539484139,
+            "other": 0.0014676250363848799
+          },
+          "confidence": 0.9162848065046554
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0.0009041152652821892,
+            "r01": 0.00044129019442157617,
+            "r02": 0.00042724918519428427,
+            "r03": 0.00033918924727659015,
+            "r04": 0.9945681770559703,
+            "r05": 0.0003814143702650619,
+            "r13": 0.0009512180805236937,
+            "r06": 0.00013723098392323207,
+            "r07": 0.0002525691229627646,
+            "r16": 0.000167188055115048,
+            "r08": 0.00021011528159520704,
+            "r09": 0.00015303533241903654,
+            "r14": 0.00013611769955774916,
+            "r10": 0.0001644992611596228,
+            "r11": 0.0002929759481639256,
+            "r12": 0.00018015618027566676,
+            "unknown_or_abroad": 0.0002934587358938029
+          },
+          "confidence": 0.9942286881219685
+        }
+      },
+      "usage": {
+        "input_tokens": 999,
+        "output_tokens": 3,
+        "cost": 1.998e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.998e-05,
+          "upstream_inference_prompt_cost": 1.998e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085381-hXmWD1DcCgTu60jmcUaf",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-040",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9948959678233085
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vif",
+          "probabilities": {
+            "vida": 0.014290148005365514,
+            "robos_violentos": 0.0030411353307626815,
+            "vif": 0.9375024885242382,
+            "drogas": 0.0008998915564579803,
+            "armas": 0.0012762598516677618,
+            "propiedad": 0.0008727423118597677,
+            "incivilidades": 0.040145611069019,
+            "sexuales": 0.00086617605956439,
+            "other": 0.0011055472910647284
+          },
+          "confidence": 0.929690299589768
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r06",
+          "probabilities": {
+            "r15": 0.0003924923961184577,
+            "r01": 0.0005802885855920145,
+            "r02": 0.001500296541774932,
+            "r03": 0.00030954774364247304,
+            "r04": 0.0002046317383564286,
+            "r05": 0.00036820683309982604,
+            "r13": 0.0007741631683573141,
+            "r06": 0.9932227606195569,
+            "r07": 0.0008705773450312704,
+            "r16": 0.0003263894607654609,
+            "r08": 0.00023169886562502472,
+            "r09": 0.00021340896574848937,
+            "r14": 0.00014222950102240267,
+            "r10": 0.00021751765582318536,
+            "r11": 0.000231761849282354,
+            "r12": 0.00017134201548871787,
+            "unknown_or_abroad": 0.00024268671471485353
+          },
+          "confidence": 0.9927991831582792
+        }
+      },
+      "usage": {
+        "input_tokens": 993,
+        "output_tokens": 3,
+        "cost": 1.986e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.986e-05,
+          "upstream_inference_prompt_cost": 1.986e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085382-Sfy0Iz7ZHiZTh6JbtxYr",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-041",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.2992478594410888
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.003173361800469458,
+            "robos_violentos": 0.0018828102392111313,
+            "vif": 0.0015373491601734406,
+            "drogas": 0.011702626381678028,
+            "armas": 0.0025039828850546234,
+            "propiedad": 0.0019556538108596836,
+            "incivilidades": 0.9492394557524367,
+            "sexuales": 0.0006859650290568698,
+            "other": 0.027318794941060185
+          },
+          "confidence": 0.9428943877214915
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0.0005876963723123518,
+            "r01": 0.0005341934996710607,
+            "r02": 0.0004607697953254206,
+            "r03": 0.0007271688913012298,
+            "r04": 0.9930727161458932,
+            "r05": 0.0005532821724910228,
+            "r13": 0.0010692457638834408,
+            "r06": 0.0001857929660883006,
+            "r07": 0.000707271064324744,
+            "r16": 0.00021937039523830615,
+            "r08": 0.00023713550627328726,
+            "r09": 0.00020400335574021316,
+            "r14": 0.00016239522817534073,
+            "r10": 0.00021131731811968306,
+            "r11": 0.00034769602308139274,
+            "r12": 0.00023019711989407207,
+            "unknown_or_abroad": 0.0004897483821869079
+          },
+          "confidence": 0.9926397609050115
+        }
+      },
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 3,
+        "cost": 1.988e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.988e-05,
+          "upstream_inference_prompt_cost": 1.988e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085382-hVaZObo6dSCyiPow2zQX",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-042",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9982770416797456
+        },
+        "family": {
+          "type": "choice",
+          "choice": "drogas",
+          "probabilities": {
+            "vida": 0.0002423543204404876,
+            "robos_violentos": 0.0011778605752951633,
+            "vif": 0.0002979104915965195,
+            "drogas": 0.9974223982910483,
+            "armas": 0.00024259296101306543,
+            "propiedad": 0.00017392450216108352,
+            "incivilidades": 0.00015226128835749614,
+            "sexuales": 9.350925589765585e-05,
+            "other": 0.00019718831419035675
+          },
+          "confidence": 0.9971001980774294
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r12",
+          "probabilities": {
+            "r15": 0.00024510701000981047,
+            "r01": 0.00046255157401670506,
+            "r02": 0.00020104169168749653,
+            "r03": 0.0004310574930776983,
+            "r04": 0.00014983201727333792,
+            "r05": 0.00023408513485145946,
+            "r13": 0.0001686500250528444,
+            "r06": 0.00010387796756990478,
+            "r07": 0.00018745822212277752,
+            "r16": 0.00018183400620078145,
+            "r08": 0.00016750023692920155,
+            "r09": 0.0001603366976525247,
+            "r14": 0.00014205403123256752,
+            "r10": 0.00021050009104750772,
+            "r11": 0.0002080872772129154,
+            "r12": 0.9964015276513638,
+            "unknown_or_abroad": 0.0003444988726985543
+          },
+          "confidence": 0.996176623129574
+        }
+      },
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 3,
+        "cost": 1.988e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.988e-05,
+          "upstream_inference_prompt_cost": 1.988e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085383-oYZEUu54Ujfr0Id8iA6p",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-043",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.0006454240701357944
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.00018450027202121126,
+            "robos_violentos": 0.00010096674471344858,
+            "vif": 0.00014157281093781548,
+            "drogas": 7.465882416037306e-05,
+            "armas": 0.0001434620728410611,
+            "propiedad": 0.0001384503146267733,
+            "incivilidades": 0.00032102017538524044,
+            "sexuales": 8.603608470423614e-05,
+            "other": 0.9988093327006098
+          },
+          "confidence": 0.998660499288186
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.0019930771828450145,
+            "r01": 0.001414315261762283,
+            "r02": 0.0026333244084307994,
+            "r03": 0.002083472793204753,
+            "r04": 0.0030135090979611645,
+            "r05": 0.016336164953871652,
+            "r13": 0.0853779126015346,
+            "r06": 0.041236047479573164,
+            "r07": 0.043364745242361974,
+            "r16": 0.005869152285832262,
+            "r08": 0.003687108759336162,
+            "r09": 0.0015122292005962403,
+            "r14": 0.0011977009620383354,
+            "r10": 0.0015292984851679532,
+            "r11": 0.0026392641234047735,
+            "r12": 0.001495748363567147,
+            "unknown_or_abroad": 0.7846169287985117
+          },
+          "confidence": 0.7711554868484187
+        }
+      },
+      "usage": {
+        "input_tokens": 983,
+        "output_tokens": 3,
+        "cost": 1.966e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.966e-05,
+          "upstream_inference_prompt_cost": 1.966e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085384-muWNTdEYMVDgG9OTYjdQ",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-044",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.0003789164932016417
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.0002917502260740826,
+            "robos_violentos": 9.474652133878192e-05,
+            "vif": 0.00011956984871813621,
+            "drogas": 6.514945079576139e-05,
+            "armas": 0.00010918666478961716,
+            "propiedad": 9.549131225157366e-05,
+            "incivilidades": 0.0007068969676321405,
+            "sexuales": 5.5568896758020774e-05,
+            "other": 0.9984616401116418
+          },
+          "confidence": 0.9982693451255972
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.00021722628158092502,
+            "r01": 0.00018335138024775491,
+            "r02": 0.00030165613483810533,
+            "r03": 0.00015559100776654385,
+            "r04": 0.00014189282583114063,
+            "r05": 0.000232104126488054,
+            "r13": 0.9969417747263006,
+            "r06": 0.00016342896404697725,
+            "r07": 0.0002739722209374336,
+            "r16": 0.00015918218832010065,
+            "r08": 0.00013670350091565957,
+            "r09": 0.00012939815929959535,
+            "r14": 5.384672270801273e-05,
+            "r10": 9.342106590519387e-05,
+            "r11": 0.00014442850615861068,
+            "r12": 0.00012232672760192174,
+            "unknown_or_abroad": 0.0005496954610534462
+          },
+          "confidence": 0.9967506356466944
+        }
+      },
+      "usage": {
+        "input_tokens": 987,
+        "output_tokens": 3,
+        "cost": 1.974e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.974e-05,
+          "upstream_inference_prompt_cost": 1.974e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085384-2FCQf7JMPgjyMERKe5zs",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-045",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.0007031172413356324
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.0007149610621156384,
+            "robos_violentos": 0.00019825985427250636,
+            "vif": 0.0010841920869077196,
+            "drogas": 0.0001435721266874229,
+            "armas": 0.000215462039309248,
+            "propiedad": 0.00016625783786990473,
+            "incivilidades": 0.00019859641008579794,
+            "sexuales": 0.00010012822745739546,
+            "other": 0.9971785703552944
+          },
+          "confidence": 0.9968258916497063
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r02",
+          "probabilities": {
+            "r15": 0.0005252397874693253,
+            "r01": 0.000548294308595249,
+            "r02": 0.9956408544722767,
+            "r03": 0.0007171861415206189,
+            "r04": 0.00017724662520978609,
+            "r05": 0.00015447161660358017,
+            "r13": 0.0002169005151727073,
+            "r06": 9.234267745902112e-05,
+            "r07": 0.0002630325894218941,
+            "r16": 0.00013088346012813583,
+            "r08": 0.0001537442694258827,
+            "r09": 0.00012375546400563532,
+            "r14": 9.203937497466943e-05,
+            "r10": 0.00011830598217933814,
+            "r11": 0.000149911477136033,
+            "r12": 0.00018922928259822055,
+            "unknown_or_abroad": 0.0007065619558228982
+          },
+          "confidence": 0.9953684078767939
+        }
+      },
+      "usage": {
+        "input_tokens": 987,
+        "output_tokens": 3,
+        "cost": 1.974e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.974e-05,
+          "upstream_inference_prompt_cost": 1.974e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085385-n51x5Zymz63COsY6PV0V",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-046",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9887606176978948
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.04000539005166293,
+            "robos_violentos": 0.06523909218289836,
+            "vif": 0.003593968626915635,
+            "drogas": 0.003023847269811432,
+            "armas": 0.06116267226146539,
+            "propiedad": 0.018129990677005145,
+            "incivilidades": 0.6940421422388633,
+            "sexuales": 0.001319038933604067,
+            "other": 0.11348385775777381
+          },
+          "confidence": 0.6557974100187213
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.00121350781817865,
+            "r01": 0.002019202053517264,
+            "r02": 0.001316028532267929,
+            "r03": 0.0009167063775017128,
+            "r04": 0.0020251910584289943,
+            "r05": 0.00490407416081453,
+            "r13": 0.9734610683310505,
+            "r06": 0.00197485157351677,
+            "r07": 0.003587538042574768,
+            "r16": 0.0016271447386834057,
+            "r08": 0.001990872075601942,
+            "r09": 0.0011416251904628994,
+            "r14": 0.0004978917732127149,
+            "r10": 0.0007275025624755346,
+            "r11": 0.0007386990625793167,
+            "r12": 0.0007681236565611041,
+            "unknown_or_abroad": 0.0010899729925722022
+          },
+          "confidence": 0.9718023851017411
+        }
+      },
+      "usage": {
+        "input_tokens": 997,
+        "output_tokens": 3,
+        "cost": 1.994e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.994e-05,
+          "upstream_inference_prompt_cost": 1.994e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085385-df8JVQ9Dm7ohzgMhZ7PH",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs-047",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9863074251400712
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.7553401531523274,
+            "robos_violentos": 0.00869084827133875,
+            "vif": 0.0022291790110567887,
+            "drogas": 0.0032863119014433285,
+            "armas": 0.2158425900164042,
+            "propiedad": 0.0025252970591761073,
+            "incivilidades": 0.008994058572708016,
+            "sexuales": 0.00069908271629079,
+            "other": 0.0023924792992549905
+          },
+          "confidence": 0.7247576722963683
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.001727747625267982,
+            "r01": 0.0011257721036312335,
+            "r02": 0.0008823213342429295,
+            "r03": 0.0006842402684647292,
+            "r04": 0.0019348250130454554,
+            "r05": 0.0011286407070221379,
+            "r13": 0.988187512020002,
+            "r06": 0.0003235270052069861,
+            "r07": 0.00040030313175759325,
+            "r16": 0.0004692855909127416,
+            "r08": 0.00044202315020281513,
+            "r09": 0.00043866570482690824,
+            "r14": 0.00024632126479533987,
+            "r10": 0.00035361016436114457,
+            "r11": 0.0004694841193743436,
+            "r12": 0.0004382147525402363,
+            "unknown_or_abroad": 0.0007475060443455182
+          },
+          "confidence": 0.9874492315212521
+        }
+      },
+      "usage": {
+        "input_tokens": 995,
+        "output_tokens": 3,
+        "cost": 1.99e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.99e-05,
+          "upstream_inference_prompt_cost": 1.99e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085386-i851zUVyuNJNkYuxe1nD",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-001",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.09014636512187761
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.16737427489812837,
+            "robos_violentos": 0.005229702860393021,
+            "vif": 0.00288501238895117,
+            "drogas": 0.0014345396910918544,
+            "armas": 0.00290337954825536,
+            "propiedad": 0.0023761607019874326,
+            "incivilidades": 0.002458006198406393,
+            "sexuales": 0.0013691273801900166,
+            "other": 0.8139697963325965
+          },
+          "confidence": 0.790716020874171
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r14",
+          "probabilities": {
+            "r15": 0.0058186468156018875,
+            "r01": 0.0024601413930529234,
+            "r02": 0.0010696216090881222,
+            "r03": 0.0009929267972689268,
+            "r04": 0.0007983223998974338,
+            "r05": 0.0006536732488338451,
+            "r13": 0.0007404457453267628,
+            "r06": 0.0006481024961615722,
+            "r07": 0.004470655714948977,
+            "r16": 0.0015565782183959928,
+            "r08": 0.002566441938575266,
+            "r09": 0.005362692114063841,
+            "r14": 0.9664116228302173,
+            "r10": 0.0033347510094078403,
+            "r11": 0.0008006387033574197,
+            "r12": 0.000953177421617706,
+            "unknown_or_abroad": 0.0013615615441840948
+          },
+          "confidence": 0.9643123492571058
+        }
+      },
+      "usage": {
+        "input_tokens": 986,
+        "output_tokens": 3,
+        "cost": 1.972e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.972e-05,
+          "upstream_inference_prompt_cost": 1.972e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085386-be1XEHL5ybdFrQtqVzQw",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-002",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.40446104073154043
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.24530690166871846,
+            "robos_violentos": 0.05680930012806015,
+            "vif": 0.007844794819998002,
+            "drogas": 0.010237109483910488,
+            "armas": 0.07424901866634344,
+            "propiedad": 0.016364448297546345,
+            "incivilidades": 0.06499403140282102,
+            "sexuales": 0.0022546440508309502,
+            "other": 0.5219397514817711
+          },
+          "confidence": 0.4621822204169925
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r15": 0.667471147095852,
+            "r01": 0.08949677649371768,
+            "r02": 0.04630166364845078,
+            "r03": 0.019230868774819956,
+            "r04": 0.006316811086158084,
+            "r05": 0.004608344775574431,
+            "r13": 0.0048142093247112985,
+            "r06": 0.0015433416085526611,
+            "r07": 0.008838163001172265,
+            "r16": 0.004953242125919187,
+            "r08": 0.003726600554751499,
+            "r09": 0.0077483957533590175,
+            "r14": 0.003779752390292958,
+            "r10": 0.005013641934277617,
+            "r11": 0.048196737954572376,
+            "r12": 0.02136004243954655,
+            "unknown_or_abroad": 0.05660026103827169
+          },
+          "confidence": 0.6466880937893428
+        }
+      },
+      "usage": {
+        "input_tokens": 960,
+        "output_tokens": 3,
+        "cost": 1.92e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.92e-05,
+          "upstream_inference_prompt_cost": 1.92e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085387-luNQfh4oyX2UeFxU8jp5",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-003",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.01245751187209932
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.05925071428773707,
+            "robos_violentos": 0.0010056389660208734,
+            "vif": 0.00121764103912448,
+            "drogas": 0.0005547319089175629,
+            "armas": 0.0011842194411239822,
+            "propiedad": 0.0009587380792329703,
+            "incivilidades": 0.0009629724934215192,
+            "sexuales": 0.0005843380982175708,
+            "other": 0.9342810056862039
+          },
+          "confidence": 0.9260661313969794
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r14",
+          "probabilities": {
+            "r15": 0.0008687883057732479,
+            "r01": 0.0006230850052224303,
+            "r02": 0.0004245469659841564,
+            "r03": 0.0003816133977253832,
+            "r04": 0.0003179023088661103,
+            "r05": 0.00030239653068985564,
+            "r13": 0.00028553093847215517,
+            "r06": 0.00023711337272714188,
+            "r07": 0.0013508361309941333,
+            "r16": 0.0003401300921980969,
+            "r08": 0.0006532824117032415,
+            "r09": 0.0006707463260153968,
+            "r14": 0.9910025731954908,
+            "r10": 0.001185453274939267,
+            "r11": 0.00031825782892563534,
+            "r12": 0.00046747824077804107,
+            "unknown_or_abroad": 0.0005702656734950645
+          },
+          "confidence": 0.990440234020209
+        }
+      },
+      "usage": {
+        "input_tokens": 1075,
+        "output_tokens": 3,
+        "cost": 2.15e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.15e-05,
+          "upstream_inference_prompt_cost": 2.15e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085387-ZyKaDypJtWyYufX0Smp8",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-004",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.5997564493376434
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.3202595976275628,
+            "robos_violentos": 0.052224855943528985,
+            "vif": 0.005190956978056816,
+            "drogas": 0.01499414053185687,
+            "armas": 0.02922955905011894,
+            "propiedad": 0.008790826089748046,
+            "incivilidades": 0.020028397610840347,
+            "sexuales": 0.0018571031920519314,
+            "other": 0.5474245629762353
+          },
+          "confidence": 0.4908526333482648
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r15": 0.969746054545163,
+            "r01": 0.0072427849322548865,
+            "r02": 0.0017933297203930616,
+            "r03": 0.0013396144034398102,
+            "r04": 0.0014387865709594133,
+            "r05": 0.0010885313266306284,
+            "r13": 0.0011765694423035893,
+            "r06": 0.0005958865912163473,
+            "r07": 0.006922347172853892,
+            "r16": 0.0006616128708340185,
+            "r08": 0.000714168738616181,
+            "r09": 0.0008981167543655872,
+            "r14": 0.0005853802974664126,
+            "r10": 0.0008086252480690579,
+            "r11": 0.000915207994705062,
+            "r12": 0.0009966972204788931,
+            "unknown_or_abroad": 0.0030762861702504254
+          },
+          "confidence": 0.9678551829542358
+        }
+      },
+      "usage": {
+        "input_tokens": 1042,
+        "output_tokens": 3,
+        "cost": 2.084e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.084e-05,
+          "upstream_inference_prompt_cost": 2.084e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085388-sJjASr6Aigw4jXXtco7A",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-005",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.01916805829344901
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.04574197656893577,
+            "robos_violentos": 0.0010959307366734034,
+            "vif": 0.0014185961888787575,
+            "drogas": 0.000443277498298557,
+            "armas": 0.0009722092890001615,
+            "propiedad": 0.0007065186521836747,
+            "incivilidades": 0.0022792372607665133,
+            "sexuales": 0.00045577440965697343,
+            "other": 0.9468864793956062
+          },
+          "confidence": 0.940247289320057
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0019389782402190266,
+            "r01": 0.0010089276643945205,
+            "r02": 0.0011838361066742048,
+            "r03": 0.0007268904798287777,
+            "r04": 0.0007009269229254028,
+            "r05": 0.0009281837563293984,
+            "r13": 0.9850058172634152,
+            "r06": 0.00045302062583058825,
+            "r07": 0.0013733138538871864,
+            "r16": 0.000647586259691925,
+            "r08": 0.0006033488593004979,
+            "r09": 0.0005941350220030879,
+            "r14": 0.0003258372809780069,
+            "r10": 0.0004889389142112417,
+            "r11": 0.0006151411906012153,
+            "r12": 0.0006004578143711677,
+            "unknown_or_abroad": 0.0028046597453392054
+          },
+          "confidence": 0.9840686808423786
+        }
+      },
+      "usage": {
+        "input_tokens": 1051,
+        "output_tokens": 3,
+        "cost": 2.102e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.102e-05,
+          "upstream_inference_prompt_cost": 2.102e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085388-t1NuPwvUrJ7Kc9fMuzxF",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-006",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.010355858825982332
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.038803724344981125,
+            "robos_violentos": 0.0006785380657320113,
+            "vif": 0.0007649509544960136,
+            "drogas": 0.0003723345791338213,
+            "armas": 0.0007452542159130645,
+            "propiedad": 0.0005507090033107402,
+            "incivilidades": 0.0008755138710792358,
+            "sexuales": 0.0003369133762204651,
+            "other": 0.9568720615891335
+          },
+          "confidence": 0.9514810692877752
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0.001356108421599645,
+            "r01": 0.0006380652275644189,
+            "r02": 0.00089310075666631,
+            "r03": 0.0006230500116971238,
+            "r04": 0.0005704041585694272,
+            "r05": 0.0005084383443375001,
+            "r13": 0.0005833756798029246,
+            "r06": 0.00045847054334988434,
+            "r07": 0.0018503554096292692,
+            "r16": 0.0011917251884091312,
+            "r08": 0.0016777586179889743,
+            "r09": 0.9803608198706442,
+            "r14": 0.0028247450817173217,
+            "r10": 0.002211166670763184,
+            "r11": 0.0011322047029778258,
+            "r12": 0.000775708170649838,
+            "unknown_or_abroad": 0.0023445031436329583
+          },
+          "confidence": 0.9791333711125594
+        }
+      },
+      "usage": {
+        "input_tokens": 1057,
+        "output_tokens": 3,
+        "cost": 2.114e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.114e-05,
+          "upstream_inference_prompt_cost": 2.114e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085389-Hzs4RnOm1tZt6TfUEzGc",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-007",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.7464060679918063
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.6097463360666934,
+            "robos_violentos": 0.08777349578303222,
+            "vif": 0.0049443882971235845,
+            "drogas": 0.0032037084544435314,
+            "armas": 0.005224367145056994,
+            "propiedad": 0.0037537177906686197,
+            "incivilidades": 0.003544373140184911,
+            "sexuales": 0.0019324561037685206,
+            "other": 0.2798771572190281
+          },
+          "confidence": 0.5609646280750301
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r15",
+          "probabilities": {
+            "r15": 0.9811070119251305,
+            "r01": 0.007423277553621209,
+            "r02": 0.0011215026628855179,
+            "r03": 0.0007494173997950358,
+            "r04": 0.0007390910325327905,
+            "r05": 0.0006800214358241657,
+            "r13": 0.0005012877475172878,
+            "r06": 0.0004854345928942917,
+            "r07": 0.002860795988099169,
+            "r16": 0.0004328126264970625,
+            "r08": 0.00048864772839317,
+            "r09": 0.0005666956135493739,
+            "r14": 0.0004431984047889029,
+            "r10": 0.00059022632742302,
+            "r11": 0.0005533498703861224,
+            "r12": 0.0005537501554193421,
+            "unknown_or_abroad": 0.0007034789352428097
+          },
+          "confidence": 0.9799262001704512
+        }
+      },
+      "usage": {
+        "input_tokens": 1060,
+        "output_tokens": 3,
+        "cost": 2.12e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.12e-05,
+          "upstream_inference_prompt_cost": 2.12e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085389-ENOMUjyqcTUH4OZHNP6R",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-008",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.2770609554428131
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.35078430536684907,
+            "robos_violentos": 0.017887191596245435,
+            "vif": 0.012256086309576655,
+            "drogas": 0.0029823487873198904,
+            "armas": 0.006395519697346649,
+            "propiedad": 0.005670692437149735,
+            "incivilidades": 0.02449299964365219,
+            "sexuales": 0.0023484682459019306,
+            "other": 0.5771823879159583
+          },
+          "confidence": 0.5243301864054531
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0.01815547274443982,
+            "r01": 0.002403166385490561,
+            "r02": 0.0022796193430800666,
+            "r03": 0.001294023969500241,
+            "r04": 0.001380087498642857,
+            "r05": 0.0012340299504190449,
+            "r13": 0.002371840099088579,
+            "r06": 0.0009899434013738203,
+            "r07": 0.011992987218479361,
+            "r16": 0.007338062941550311,
+            "r08": 0.018140052159406648,
+            "r09": 0.9069321706966056,
+            "r14": 0.008195234507604905,
+            "r10": 0.007500923167402726,
+            "r11": 0.004043886829129302,
+            "r12": 0.0018493166606568135,
+            "unknown_or_abroad": 0.0038991824271295632
+          },
+          "confidence": 0.9011154313651434
+        }
+      },
+      "usage": {
+        "input_tokens": 990,
+        "output_tokens": 3,
+        "cost": 1.98e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.98e-05,
+          "upstream_inference_prompt_cost": 1.98e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085390-CEi9wYHMlPoKW8PGyizp",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-009",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.019930786301323906
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.09436556888724404,
+            "robos_violentos": 0.0017845645354825994,
+            "vif": 0.0014861007498664183,
+            "drogas": 0.000700800669983423,
+            "armas": 0.0013243734612633877,
+            "propiedad": 0.0010838480067714565,
+            "incivilidades": 0.001196445471120592,
+            "sexuales": 0.0006440768642692956,
+            "other": 0.8974142213539987
+          },
+          "confidence": 0.8845909990232487
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0.0063224574633682,
+            "r01": 0.001013694570177805,
+            "r02": 0.0010486187001961132,
+            "r03": 0.0008420798982624892,
+            "r04": 0.0007379854031928683,
+            "r05": 0.0006447866746523626,
+            "r13": 0.0007688272005905559,
+            "r06": 0.0005868056305868688,
+            "r07": 0.007477035544063477,
+            "r16": 0.0021648779951173734,
+            "r08": 0.004131728298629335,
+            "r09": 0.9520550843376555,
+            "r14": 0.016500038486016413,
+            "r10": 0.0020847482294681055,
+            "r11": 0.0007716994063504359,
+            "r12": 0.0009132378354223396,
+            "unknown_or_abroad": 0.00193629432624965
+          },
+          "confidence": 0.9490585271087589
+        }
+      },
+      "usage": {
+        "input_tokens": 992,
+        "output_tokens": 3,
+        "cost": 1.984e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.984e-05,
+          "upstream_inference_prompt_cost": 1.984e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085391-azoRXqLAeem7mOTuZ6d3",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-010",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.0708150723173398
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.05630344532262327,
+            "robos_violentos": 0.0019577457230787083,
+            "vif": 0.0013909756092563034,
+            "drogas": 0.0006595597014151932,
+            "armas": 0.0012995771169881098,
+            "propiedad": 0.0011207233259378636,
+            "incivilidades": 0.006017786065045772,
+            "sexuales": 0.0005517378549974722,
+            "other": 0.9306984492806573
+          },
+          "confidence": 0.9220357554407396
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0.0019057530785815948,
+            "r01": 0.0011822610911181755,
+            "r02": 0.001192947550620484,
+            "r03": 0.0008499791295340757,
+            "r04": 0.0006453141466875019,
+            "r05": 0.0006215763804816192,
+            "r13": 0.0009330325949198509,
+            "r06": 0.0005309989075397947,
+            "r07": 0.0033832429106273277,
+            "r16": 0.0013648883629543986,
+            "r08": 0.0027317807195026424,
+            "r09": 0.9787157465271701,
+            "r14": 0.0011618330288660416,
+            "r10": 0.0009728929089708526,
+            "r11": 0.0006110093201733627,
+            "r12": 0.0008384086144796946,
+            "unknown_or_abroad": 0.002358334727772431
+          },
+          "confidence": 0.9773854806851182
+        }
+      },
+      "usage": {
+        "input_tokens": 1073,
+        "output_tokens": 3,
+        "cost": 2.146e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.146e-05,
+          "upstream_inference_prompt_cost": 2.146e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085391-34M0JAbCqvnUXtshPSWy",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-011",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.1690264647984062
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.17281886460506188,
+            "robos_violentos": 0.008509703900811577,
+            "vif": 0.007329914071058919,
+            "drogas": 0.0014963629707216914,
+            "armas": 0.0029390861611782505,
+            "propiedad": 0.0027374480699234073,
+            "incivilidades": 0.011397036364970121,
+            "sexuales": 0.0012710335945821142,
+            "other": 0.791500550261692
+          },
+          "confidence": 0.7654381190444036
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r09",
+          "probabilities": {
+            "r15": 0.0038078517575350483,
+            "r01": 0.0028347683029457875,
+            "r02": 0.0020874322067725693,
+            "r03": 0.0012947059221050988,
+            "r04": 0.0009916928742821933,
+            "r05": 0.00098392150303995,
+            "r13": 0.0014409711726821926,
+            "r06": 0.0007894835207860597,
+            "r07": 0.00779719328355857,
+            "r16": 0.0020078286737972018,
+            "r08": 0.0024742130353550334,
+            "r09": 0.9618965820939012,
+            "r14": 0.0027696608764746487,
+            "r10": 0.0015933730452749395,
+            "r11": 0.001032171971511612,
+            "r12": 0.0012860805743935293,
+            "unknown_or_abroad": 0.004912069185584463
+          },
+          "confidence": 0.95951511847477
+        }
+      },
+      "usage": {
+        "input_tokens": 1065,
+        "output_tokens": 3,
+        "cost": 2.13e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.13e-05,
+          "upstream_inference_prompt_cost": 2.13e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085392-MyGvmLIuEys6VGLv2KYs",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-012",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.008017718519408695
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.00841294639953489,
+            "robos_violentos": 0.0018356367157482442,
+            "vif": 0.00164973346315355,
+            "drogas": 0.0038417216431853012,
+            "armas": 0.0018307633997924318,
+            "propiedad": 0.001447016059454594,
+            "incivilidades": 0.007844578116111478,
+            "sexuales": 0.0006335178494545895,
+            "other": 0.972504086353565
+          },
+          "confidence": 0.9690670971477606
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.007215033358060844,
+            "r01": 0.0024682378182832023,
+            "r02": 0.0029798494603983797,
+            "r03": 0.003091394073191967,
+            "r04": 0.003938727911574203,
+            "r05": 0.0033800092026310046,
+            "r13": 0.041891730256859626,
+            "r06": 0.0025332874242667185,
+            "r07": 0.02601517332647266,
+            "r16": 0.00783064966446143,
+            "r08": 0.006055144123838453,
+            "r09": 0.005552272274966156,
+            "r14": 0.002542123362750228,
+            "r10": 0.0030427031950277135,
+            "r11": 0.003761548179647362,
+            "r12": 0.0030721158275755574,
+            "unknown_or_abroad": 0.8746300005399946
+          },
+          "confidence": 0.8667943755737443
+        }
+      },
+      "usage": {
+        "input_tokens": 964,
+        "output_tokens": 3,
+        "cost": 1.928e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.928e-05,
+          "upstream_inference_prompt_cost": 1.928e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085392-OIOT6uU0dlcwJsjJZOaN",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-013",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.0019247779279017146
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.003996416843353277,
+            "robos_violentos": 0.0006100136896748136,
+            "vif": 0.0008711745088079824,
+            "drogas": 0.00044771063553163115,
+            "armas": 0.0007952687490005842,
+            "propiedad": 0.0006304285663900061,
+            "incivilidades": 0.010769369055599793,
+            "sexuales": 0.0003695926166020977,
+            "other": 0.9815100253350397
+          },
+          "confidence": 0.9791987785019197
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.002789759065031868,
+            "r01": 0.0017783263368491365,
+            "r02": 0.002441365847587655,
+            "r03": 0.0014934505182559058,
+            "r04": 0.0016308750381412885,
+            "r05": 0.0033100059735687126,
+            "r13": 0.9186726848584373,
+            "r06": 0.0014297589071074097,
+            "r07": 0.005146925964034229,
+            "r16": 0.0021192059097522044,
+            "r08": 0.004324538528757642,
+            "r09": 0.0017516970436352887,
+            "r14": 0.0008984478432028383,
+            "r10": 0.001146780163416856,
+            "r11": 0.001337855705378947,
+            "r12": 0.0011288734032613005,
+            "unknown_or_abroad": 0.04859944889358177
+          },
+          "confidence": 0.9135897276620897
+        }
+      },
+      "usage": {
+        "input_tokens": 988,
+        "output_tokens": 3,
+        "cost": 1.976e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.976e-05,
+          "upstream_inference_prompt_cost": 1.976e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085393-gkDTZNCqZadgbTgGCTk1",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-014",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.001823953872484343
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.0020401341009851745,
+            "robos_violentos": 0.0006545853636258428,
+            "vif": 0.000724632506209344,
+            "drogas": 0.0004396631716539048,
+            "armas": 0.0007493022360563626,
+            "propiedad": 0.0005498046587073687,
+            "incivilidades": 0.002982414980056611,
+            "sexuales": 0.00029745367739057314,
+            "other": 0.9915620093053149
+          },
+          "confidence": 0.9905072604684794
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.001362040825440876,
+            "r01": 0.0007052168480973803,
+            "r02": 0.001064143667654566,
+            "r03": 0.0007601814281085898,
+            "r04": 0.0006795571024217674,
+            "r05": 0.0007148677672389053,
+            "r13": 0.01566367884852474,
+            "r06": 0.00047464489976576025,
+            "r07": 0.0015983969095636195,
+            "r16": 0.0009863679147101366,
+            "r08": 0.0009841504210285742,
+            "r09": 0.0005942362292580745,
+            "r14": 0.0003991024063035129,
+            "r10": 0.0005796979254266584,
+            "r11": 0.0008640415040350999,
+            "r12": 0.0006577284957800252,
+            "unknown_or_abroad": 0.9719119468066417
+          },
+          "confidence": 0.9701564434820569
+        }
+      },
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 3,
+        "cost": 1.988e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.988e-05,
+          "upstream_inference_prompt_cost": 1.988e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085393-5BPOWRbPm3nl3SPzNBCa",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-015",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.0028733899253509244
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.0026143862364783315,
+            "robos_violentos": 0.0006717504746900647,
+            "vif": 0.0007609821577207227,
+            "drogas": 0.0004300808277289115,
+            "armas": 0.0008370157397872579,
+            "propiedad": 0.0005668962565863351,
+            "incivilidades": 0.0024300008350695373,
+            "sexuales": 0.00029155587525599353,
+            "other": 0.991397331596683
+          },
+          "confidence": 0.9903219980462684
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.001930542309073942,
+            "r01": 0.0010111706070605403,
+            "r02": 0.0012003145053270652,
+            "r03": 0.0009106313206048497,
+            "r04": 0.000910911871774477,
+            "r05": 0.0009039536946437143,
+            "r13": 0.013211565705876891,
+            "r06": 0.0005310125740396955,
+            "r07": 0.002173904418340918,
+            "r16": 0.0012709346450701074,
+            "r08": 0.0011765803698661511,
+            "r09": 0.0008192735841847015,
+            "r14": 0.00044333691711089635,
+            "r10": 0.0007156279104568117,
+            "r11": 0.0008818400915805919,
+            "r12": 0.0008090911573105498,
+            "unknown_or_abroad": 0.971099308317678
+          },
+          "confidence": 0.9692930150875328
+        }
+      },
+      "usage": {
+        "input_tokens": 1046,
+        "output_tokens": 3,
+        "cost": 2.092e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.092e-05,
+          "upstream_inference_prompt_cost": 2.092e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085394-sCnNPGgPdNg4lIXP5gc3",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-016",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.003915197367919787
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.006087780885978823,
+            "robos_violentos": 0.0010428536721906912,
+            "vif": 0.0010868209512455808,
+            "drogas": 0.00217704212257742,
+            "armas": 0.0011939563715987899,
+            "propiedad": 0.0008952913895913842,
+            "incivilidades": 0.0037543591925474026,
+            "sexuales": 0.0004212437974548607,
+            "other": 0.9833406516168152
+          },
+          "confidence": 0.9812582330689171
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.0035625437109011587,
+            "r01": 0.0014546097390665139,
+            "r02": 0.0019078836054808757,
+            "r03": 0.001606736974400156,
+            "r04": 0.0014026690745482212,
+            "r05": 0.001695891628630583,
+            "r13": 0.04781860816197908,
+            "r06": 0.0009050380691172981,
+            "r07": 0.0041118266826860915,
+            "r16": 0.0020156571713609585,
+            "r08": 0.001743140350558875,
+            "r09": 0.0011701372925650624,
+            "r14": 0.0008466279067119729,
+            "r10": 0.0011375019986954468,
+            "r11": 0.0014875591059526903,
+            "r12": 0.0013361138151697712,
+            "unknown_or_abroad": 0.9257974547121753
+          },
+          "confidence": 0.9211597956316863
+        }
+      },
+      "usage": {
+        "input_tokens": 970,
+        "output_tokens": 3,
+        "cost": 1.94e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.94e-05,
+          "upstream_inference_prompt_cost": 1.94e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085394-DkEJA7WcQWsSzRwTMztX",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-017",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.19122308332149465
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.09286046205550215,
+            "robos_violentos": 0.007384692437695126,
+            "vif": 0.0038009912622781073,
+            "drogas": 0.0027475820658401213,
+            "armas": 0.005694813823736684,
+            "propiedad": 0.004913126160184786,
+            "incivilidades": 0.6521899030697723,
+            "sexuales": 0.0015304579145164273,
+            "other": 0.22887797121047407
+          },
+          "confidence": 0.608713640953494
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.005223426609416528,
+            "r01": 0.0018995119784875772,
+            "r02": 0.0020766311716610493,
+            "r03": 0.0014795558749499808,
+            "r04": 0.0015551832366919906,
+            "r05": 0.0016256771709312863,
+            "r13": 0.09502126599062032,
+            "r06": 0.0008253972355211465,
+            "r07": 0.004496438386103355,
+            "r16": 0.0017454805939566178,
+            "r08": 0.0018492729328623172,
+            "r09": 0.001446813444423933,
+            "r14": 0.0007692400027539816,
+            "r10": 0.0011823517575203497,
+            "r11": 0.0014273981141468817,
+            "r12": 0.0010584699404420634,
+            "unknown_or_abroad": 0.8763178855595106
+          },
+          "confidence": 0.86858775340698
+        }
+      },
+      "usage": {
+        "input_tokens": 1054,
+        "output_tokens": 3,
+        "cost": 2.108e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.108e-05,
+          "upstream_inference_prompt_cost": 2.108e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085395-Nd4aVsitr9jLHzdsk2sm",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-018",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.003908122377531688
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.06299577815640954,
+            "robos_violentos": 0.0007973576147313277,
+            "vif": 0.001001912386770733,
+            "drogas": 0.0005220240046663491,
+            "armas": 0.0011925045773210593,
+            "propiedad": 0.000660770166635545,
+            "incivilidades": 0.0007947108149446642,
+            "sexuales": 0.00038749501534463525,
+            "other": 0.931647447263176
+          },
+          "confidence": 0.9231033781710731
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.0032163456489295176,
+            "r01": 0.00040248015450969295,
+            "r02": 0.0007233693412163125,
+            "r03": 0.0004551340779869774,
+            "r04": 0.00048421563689125975,
+            "r05": 0.00040809551295342526,
+            "r13": 0.0025023449017071106,
+            "r06": 0.0002601541821775007,
+            "r07": 0.0028111433915747703,
+            "r16": 0.0005982456281580549,
+            "r08": 0.0005911239081056777,
+            "r09": 0.0004230801244596144,
+            "r14": 0.00023095970839093644,
+            "r10": 0.00038733592777334485,
+            "r11": 0.000552132136558561,
+            "r12": 0.00047893893129505717,
+            "unknown_or_abroad": 0.9854749007873121
+          },
+          "confidence": 0.9845670820865191
+        }
+      },
+      "usage": {
+        "input_tokens": 988,
+        "output_tokens": 3,
+        "cost": 1.976e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.976e-05,
+          "upstream_inference_prompt_cost": 1.976e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085395-VTRXC4DQLl8hCPZmaAZk",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-019",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.4438165148297554
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.5392476973275233,
+            "robos_violentos": 0.04574155391561837,
+            "vif": 0.005901289327375434,
+            "drogas": 0.0035857428821942814,
+            "armas": 0.010055443260566904,
+            "propiedad": 0.0047848333619186605,
+            "incivilidades": 0.013430042557885255,
+            "sexuales": 0.0027115346842750813,
+            "other": 0.3745418626826427
+          },
+          "confidence": 0.4816536594934638
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.06502804112932455,
+            "r01": 0.017781305723595663,
+            "r02": 0.009954205782451446,
+            "r03": 0.0062696893067001455,
+            "r04": 0.012958307958300075,
+            "r05": 0.0082698282506177,
+            "r13": 0.060747692240579014,
+            "r06": 0.007745935993829468,
+            "r07": 0.02945161263202215,
+            "r16": 0.017361353615648646,
+            "r08": 0.024708956300273165,
+            "r09": 0.032980168163666036,
+            "r14": 0.009841477950838815,
+            "r10": 0.009100008806106298,
+            "r11": 0.010618239287174662,
+            "r12": 0.008323179780494946,
+            "unknown_or_abroad": 0.6688599970783772
+          },
+          "confidence": 0.6481637468957757
+        }
+      },
+      "usage": {
+        "input_tokens": 978,
+        "output_tokens": 3,
+        "cost": 1.956e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.956e-05,
+          "upstream_inference_prompt_cost": 1.956e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085396-4srdFMOVOZ4rMN0a97KX",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-020",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.003907834668550699
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.12813618747391559,
+            "robos_violentos": 0.001136642767067439,
+            "vif": 0.0015463250443621677,
+            "drogas": 0.000848972337922503,
+            "armas": 0.0017754989104342268,
+            "propiedad": 0.0011621474541027353,
+            "incivilidades": 0.0050424223020426335,
+            "sexuales": 0.000599945231069577,
+            "other": 0.8597518584790831
+          },
+          "confidence": 0.8422208407889684
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.009241096685661589,
+            "r01": 0.0006854297328092799,
+            "r02": 0.0010070616007659071,
+            "r03": 0.0007120048472686744,
+            "r04": 0.0006754347402829016,
+            "r05": 0.0006618424552892401,
+            "r13": 0.002252799049419758,
+            "r06": 0.00048074080467902476,
+            "r07": 0.007030641151074546,
+            "r16": 0.0008905044534195534,
+            "r08": 0.000879740806222854,
+            "r09": 0.0006044772963360855,
+            "r14": 0.000413600658698997,
+            "r10": 0.0005215392011679123,
+            "r11": 0.0007036916198071972,
+            "r12": 0.0007287672242141933,
+            "unknown_or_abroad": 0.9725106276728822
+          },
+          "confidence": 0.9707925419024374
+        }
+      },
+      "usage": {
+        "input_tokens": 1085,
+        "output_tokens": 3,
+        "cost": 2.17e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.17e-05,
+          "upstream_inference_prompt_cost": 2.17e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085396-K7zZtxVplrpAUHYXzxRM",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-021",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.0029831040196041463
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.024997583800417802,
+            "robos_violentos": 0.0005731946517229499,
+            "vif": 0.0009461225997657901,
+            "drogas": 0.00039477154732494706,
+            "armas": 0.0008097780249462581,
+            "propiedad": 0.0006442268695304932,
+            "incivilidades": 0.0010712531642827659,
+            "sexuales": 0.0004603967650417754,
+            "other": 0.9701026725769671
+          },
+          "confidence": 0.9663655066490882
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.002587347233982245,
+            "r01": 0.0006328726355034238,
+            "r02": 0.0008900298212235335,
+            "r03": 0.000566268521144287,
+            "r04": 0.0005576948671829829,
+            "r05": 0.0005797787421149175,
+            "r13": 0.00840343241059949,
+            "r06": 0.00043522549972229476,
+            "r07": 0.0034829879796956305,
+            "r16": 0.0008030679584842463,
+            "r08": 0.0006847061470226683,
+            "r09": 0.0006133731128850492,
+            "r14": 0.0003429463349423516,
+            "r10": 0.0004642969654555727,
+            "r11": 0.0008046360649147811,
+            "r12": 0.0005636080938534543,
+            "unknown_or_abroad": 0.977587727611273
+          },
+          "confidence": 0.9761869605869775
+        }
+      },
+      "usage": {
+        "input_tokens": 1057,
+        "output_tokens": 3,
+        "cost": 2.114e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.114e-05,
+          "upstream_inference_prompt_cost": 2.114e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085397-fnlhJ7dR9o1yXj1VXH5R",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-022",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.00439508566802442
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.0662977843724556,
+            "robos_violentos": 0.0008369638558508107,
+            "vif": 0.0010622110522081466,
+            "drogas": 0.0005652971571672851,
+            "armas": 0.0012050354240673875,
+            "propiedad": 0.0006417147983486833,
+            "incivilidades": 0.0009363807282663334,
+            "sexuales": 0.0003627960258154303,
+            "other": 0.9280918165858203
+          },
+          "confidence": 0.9191032936590479
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.00317057117960222,
+            "r01": 0.005468366913162542,
+            "r02": 0.0011564604124228168,
+            "r03": 0.0007153559137348373,
+            "r04": 0.00071749786302802,
+            "r05": 0.0006204102105783282,
+            "r13": 0.004460176771707066,
+            "r06": 0.00040295337066376515,
+            "r07": 0.003589121752707638,
+            "r16": 0.000865222524841051,
+            "r08": 0.0008332730796832813,
+            "r09": 0.0006420654698375056,
+            "r14": 0.00033973684111513044,
+            "r10": 0.0005244462782160315,
+            "r11": 0.0007544144016815566,
+            "r12": 0.0005865685732109918,
+            "unknown_or_abroad": 0.9751533584438072
+          },
+          "confidence": 0.9736004433465452
+        }
+      },
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 3,
+        "cost": 1.988e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.988e-05,
+          "upstream_inference_prompt_cost": 1.988e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085398-pnxzKLNrVs9wUB5uPGTn",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-023",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.015032910895712554
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.18904862403605266,
+            "robos_violentos": 0.003207942356629637,
+            "vif": 0.003010395963839093,
+            "drogas": 0.0019159554676207132,
+            "armas": 0.00380094514543919,
+            "propiedad": 0.0027565903931280737,
+            "incivilidades": 0.00516550030929819,
+            "sexuales": 0.001288978237649246,
+            "other": 0.7898050680903432
+          },
+          "confidence": 0.7635307016016362
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.03664277854014978,
+            "r01": 0.0029042080387669264,
+            "r02": 0.0038845256634531967,
+            "r03": 0.002839300440654727,
+            "r04": 0.0035583372191721626,
+            "r05": 0.0034372234798954616,
+            "r13": 0.028744643034625702,
+            "r06": 0.0024477268452497837,
+            "r07": 0.028105752499922695,
+            "r16": 0.004703285089840944,
+            "r08": 0.0067752014266569864,
+            "r09": 0.0050653354533976005,
+            "r14": 0.0022650935037625795,
+            "r10": 0.0029567995586932843,
+            "r11": 0.003252363300961277,
+            "r12": 0.0030598468484038517,
+            "unknown_or_abroad": 0.859357579056393
+          },
+          "confidence": 0.8505674277474176
+        }
+      },
+      "usage": {
+        "input_tokens": 952,
+        "output_tokens": 3,
+        "cost": 1.904e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.904e-05,
+          "upstream_inference_prompt_cost": 1.904e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085398-Ho5WkS7A1pGkFiE6Z5uh",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-024",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.0016072087836563826
+        },
+        "family": {
+          "type": "choice",
+          "choice": "other",
+          "probabilities": {
+            "vida": 0.0011028763551355746,
+            "robos_violentos": 0.0002459751697079479,
+            "vif": 0.0003128735866802924,
+            "drogas": 0.00017271736965557356,
+            "armas": 0.0003277614597984121,
+            "propiedad": 0.0002615533193378191,
+            "incivilidades": 0.0007837972725176457,
+            "sexuales": 0.00016715399066692343,
+            "other": 0.9966252914764998
+          },
+          "confidence": 0.9962034529110624
+        },
+        "region": {
+          "type": "choice",
+          "choice": "unknown_or_abroad",
+          "probabilities": {
+            "r15": 0.00445582762033779,
+            "r01": 0.0017943641157835296,
+            "r02": 0.002652440790938578,
+            "r03": 0.0016398296744685667,
+            "r04": 0.002185297166583098,
+            "r05": 0.0024926573275269375,
+            "r13": 0.05492799357629928,
+            "r06": 0.0017070648722183012,
+            "r07": 0.00570662830424456,
+            "r16": 0.002710296678487629,
+            "r08": 0.0027662826211395006,
+            "r09": 0.001959183842615091,
+            "r14": 0.0012176572073896222,
+            "r10": 0.0016680154048999063,
+            "r11": 0.001887705104871756,
+            "r12": 0.0015952640927120551,
+            "unknown_or_abroad": 0.9086334915994838
+          },
+          "confidence": 0.9029230848244515
+        }
+      },
+      "usage": {
+        "input_tokens": 986,
+        "output_tokens": 3,
+        "cost": 1.972e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.972e-05,
+          "upstream_inference_prompt_cost": 1.972e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085399-8LXsCAaHwyagp1ky1NRF",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-025",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9970894675315418
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0.0030304653268744307,
+            "robos_violentos": 0.15127781821658443,
+            "vif": 0.0021323288006635417,
+            "drogas": 0.002436494485606628,
+            "armas": 0.0022912574661935942,
+            "propiedad": 0.8167495088334717,
+            "incivilidades": 0.0074272965174491615,
+            "sexuales": 0.0008600056924112533,
+            "other": 0.013794824660745327
+          },
+          "confidence": 0.7938431974376557
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.00042280078837755034,
+            "r01": 0.0019971562403804472,
+            "r02": 0.0006345466409986588,
+            "r03": 0.0004270132486407058,
+            "r04": 0.00042163951618405835,
+            "r05": 0.0037504793818480524,
+            "r13": 0.9882908221124753,
+            "r06": 0.0005339004689905943,
+            "r07": 0.0004674694464589184,
+            "r16": 0.0005047502567699547,
+            "r08": 0.00041943011888629836,
+            "r09": 0.00035067515578049804,
+            "r14": 0.00016898782598605353,
+            "r10": 0.00026202210903591435,
+            "r11": 0.0003254745957671649,
+            "r12": 0.0002992061099842054,
+            "unknown_or_abroad": 0.0007236259834353876
+          },
+          "confidence": 0.987558998494505
+        }
+      },
+      "usage": {
+        "input_tokens": 983,
+        "output_tokens": 3,
+        "cost": 1.966e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.966e-05,
+          "upstream_inference_prompt_cost": 1.966e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085399-PYGRuofal9lwEtD6B6aN",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-026",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9726207050999318
+        },
+        "family": {
+          "type": "choice",
+          "choice": "sexuales",
+          "probabilities": {
+            "vida": 0.016847961149637197,
+            "robos_violentos": 0.35530182951755396,
+            "vif": 0.004397524814439966,
+            "drogas": 0.005841501545559943,
+            "armas": 0.03338870749244103,
+            "propiedad": 0.05385987435089569,
+            "incivilidades": 0.011810532152059528,
+            "sexuales": 0.44509999228577474,
+            "other": 0.07345207669163796
+          },
+          "confidence": 0.3757374913214966
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r04",
+          "probabilities": {
+            "r15": 0.0020365277295174536,
+            "r01": 0.005684808894638417,
+            "r02": 0.0015389019580881633,
+            "r03": 0.0016403662674528948,
+            "r04": 0.9667908681067803,
+            "r05": 0.003500729666699151,
+            "r13": 0.0013345307268566127,
+            "r06": 0.0036328774056857186,
+            "r07": 0.0025494291402839513,
+            "r16": 0.0008744136313683313,
+            "r08": 0.0010398506070304707,
+            "r09": 0.0006519872257414443,
+            "r14": 0.0006388252114645313,
+            "r10": 0.0008423119389514307,
+            "r11": 0.0011603099137576325,
+            "r12": 0.0008021572423851161,
+            "unknown_or_abroad": 0.005281104333298205
+          },
+          "confidence": 0.9647152973634541
+        }
+      },
+      "usage": {
+        "input_tokens": 986,
+        "output_tokens": 3,
+        "cost": 1.972e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.972e-05,
+          "upstream_inference_prompt_cost": 1.972e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085400-GCINFBRkuVcrceyq07ss",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-027",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9620108006209562
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.9851414586657188,
+            "robos_violentos": 0.005619248246366436,
+            "vif": 0.0016079828828426581,
+            "drogas": 0.000859216237032558,
+            "armas": 0.0009490592299273674,
+            "propiedad": 0.0006622775309884882,
+            "incivilidades": 0.0005581501162556099,
+            "sexuales": 0.00043483473062231866,
+            "other": 0.004167772360245509
+          },
+          "confidence": 0.9832841409989336
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r01",
+          "probabilities": {
+            "r15": 0.12374018731772976,
+            "r01": 0.6358568286430223,
+            "r02": 0.06513495998204126,
+            "r03": 0.08777016501697263,
+            "r04": 0.01687617167570251,
+            "r05": 0.005560364357566668,
+            "r13": 0.006868055620231844,
+            "r06": 0.0051246977879173174,
+            "r07": 0.010026865250625483,
+            "r16": 0.010510089052883767,
+            "r08": 0.004809963069991967,
+            "r09": 0.0032434478033184673,
+            "r14": 0.003556129275763088,
+            "r10": 0.0046566194824980344,
+            "r11": 0.0036933486568767543,
+            "r12": 0.004187661496212792,
+            "unknown_or_abroad": 0.00838444551064509
+          },
+          "confidence": 0.6130978804332112
+        }
+      },
+      "usage": {
+        "input_tokens": 979,
+        "output_tokens": 3,
+        "cost": 1.958e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.958e-05,
+          "upstream_inference_prompt_cost": 1.958e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085400-lFpdgYCPRhNpLaWf71Ln",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-028",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.989354718288165
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.9186169382896775,
+            "robos_violentos": 0.045271093239774594,
+            "vif": 0.0014732503895617038,
+            "drogas": 0.0013262415237341087,
+            "armas": 0.001735827106233135,
+            "propiedad": 0.007142183821084051,
+            "incivilidades": 0.010009750723245855,
+            "sexuales": 0.0005879554038772115,
+            "other": 0.01383675950281162
+          },
+          "confidence": 0.9084440555758873
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.004640770648286791,
+            "r01": 0.003206961813602684,
+            "r02": 0.0012967130783020258,
+            "r03": 0.0009224284953688244,
+            "r04": 0.0008281083892596242,
+            "r05": 0.001996291350781017,
+            "r13": 0.9750409498684347,
+            "r06": 0.000992147248803284,
+            "r07": 0.0009706973665179556,
+            "r16": 0.0017957663287515829,
+            "r08": 0.0011611623092714837,
+            "r09": 0.0008814508008464313,
+            "r14": 0.00037258161550436056,
+            "r10": 0.0005785670259345322,
+            "r11": 0.0007019242987314757,
+            "r12": 0.0004926928849029886,
+            "unknown_or_abroad": 0.0041207864767005995
+          },
+          "confidence": 0.9734810092352119
+        }
+      },
+      "usage": {
+        "input_tokens": 1052,
+        "output_tokens": 3,
+        "cost": 2.104e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 2.104e-05,
+          "upstream_inference_prompt_cost": 2.104e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085401-Zbwl8EBQxfaRmXSIB635",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-029",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9983011159808082
+        },
+        "family": {
+          "type": "choice",
+          "choice": "propiedad",
+          "probabilities": {
+            "vida": 0.0018403888345426163,
+            "robos_violentos": 0.22061753608162077,
+            "vif": 0.0023915317039841003,
+            "drogas": 0.0025107977170248205,
+            "armas": 0.0019679596368244526,
+            "propiedad": 0.752046793011443,
+            "incivilidades": 0.014666046466685246,
+            "sexuales": 0.0012585161469112253,
+            "other": 0.002700430400963818
+          },
+          "confidence": 0.7210526421378733
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.0008970152156660289,
+            "r01": 0.00761706342144533,
+            "r02": 0.0014448244278567031,
+            "r03": 0.0011778483181092703,
+            "r04": 0.00104096825812124,
+            "r05": 0.04312636751152443,
+            "r13": 0.9310077946009845,
+            "r06": 0.003746685308513219,
+            "r07": 0.0008500536129767644,
+            "r16": 0.0016657826823398756,
+            "r08": 0.001141461678237058,
+            "r09": 0.0008931040478471153,
+            "r14": 0.0004887752242921971,
+            "r10": 0.0008343107830338623,
+            "r11": 0.0009783763195544454,
+            "r12": 0.0006915426151718004,
+            "unknown_or_abroad": 0.002398025974326094
+          },
+          "confidence": 0.9266957817635461
+        }
+      },
+      "usage": {
+        "input_tokens": 976,
+        "output_tokens": 3,
+        "cost": 1.952e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.952e-05,
+          "upstream_inference_prompt_cost": 1.952e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085401-GU1uJdloDbeVcUlHc9Ir",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-030",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.8539646148571965
+        },
+        "family": {
+          "type": "choice",
+          "choice": "incivilidades",
+          "probabilities": {
+            "vida": 0.09030885324079879,
+            "robos_violentos": 0.05633182748012297,
+            "vif": 0.003599727679035136,
+            "drogas": 0.002649151784386768,
+            "armas": 0.011474673618685696,
+            "propiedad": 0.008824314267538656,
+            "incivilidades": 0.7756537574772765,
+            "sexuales": 0.0013117025956448632,
+            "other": 0.04984599185651053
+          },
+          "confidence": 0.7476104771619362
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.001817809796886589,
+            "r01": 0.0021553206964271252,
+            "r02": 0.0011349404678310869,
+            "r03": 0.0007288129951411913,
+            "r04": 0.0007776767109512818,
+            "r05": 0.0010724218973096051,
+            "r13": 0.9860186677831351,
+            "r06": 0.0004747818755472896,
+            "r07": 0.0007600125737598713,
+            "r16": 0.0006102776805973139,
+            "r08": 0.0005458546706325438,
+            "r09": 0.0006105064518825848,
+            "r14": 0.00027419204677625846,
+            "r10": 0.0004390126860371272,
+            "r11": 0.0005734190200082262,
+            "r12": 0.0004872369757463817,
+            "unknown_or_abroad": 0.0015190556713304778
+          },
+          "confidence": 0.985144834519581
+        }
+      },
+      "usage": {
+        "input_tokens": 985,
+        "output_tokens": 3,
+        "cost": 1.97e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.97e-05,
+          "upstream_inference_prompt_cost": 1.97e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085402-jE2AFM8Zz9b00LbPU15o",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-031",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.996633891437503
+        },
+        "family": {
+          "type": "choice",
+          "choice": "sexuales",
+          "probabilities": {
+            "vida": 0.03115189972638381,
+            "robos_violentos": 0.009084270765632082,
+            "vif": 0.2018574803970468,
+            "drogas": 0.0019475926274849051,
+            "armas": 0.003988475408286016,
+            "propiedad": 0.006430958495210937,
+            "incivilidades": 0.004373405953328626,
+            "sexuales": 0.6920911770394259,
+            "other": 0.049074739587201
+          },
+          "confidence": 0.6536025741693543
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r05",
+          "probabilities": {
+            "r15": 0.006304428487875167,
+            "r01": 0.006509035904663415,
+            "r02": 0.02572060734173587,
+            "r03": 0.0033501140252743325,
+            "r04": 0.05258490180978205,
+            "r05": 0.16318528891596265,
+            "r13": 0.013587093883614593,
+            "r06": 0.09298372185291029,
+            "r07": 0.12450300437386355,
+            "r16": 0.06674472556198525,
+            "r08": 0.14305029356679683,
+            "r09": 0.05607753573813521,
+            "r14": 0.1340125533388803,
+            "r10": 0.0771485422002847,
+            "r11": 0.013091957539937754,
+            "r12": 0.008316216873782301,
+            "unknown_or_abroad": 0.012829978584515855
+          },
+          "confidence": 0.11088436947321031
+        }
+      },
+      "usage": {
+        "input_tokens": 989,
+        "output_tokens": 3,
+        "cost": 1.978e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.978e-05,
+          "upstream_inference_prompt_cost": 1.978e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085403-GnkyH0vbIVJgj7oluKeV",
+      "provider": "Perplexity"
+    }
+  },
+  {
+    "id": "gs3-032",
+    "response": {
+      "model": "perplexity/pplx-decider-v1.2-20261016",
+      "answers": {
+        "is_crime": {
+          "type": "noul",
+          "noul": 0.9960619189580252
+        },
+        "family": {
+          "type": "choice",
+          "choice": "vida",
+          "probabilities": {
+            "vida": 0.9194872811858645,
+            "robos_violentos": 0.05806529611424594,
+            "vif": 0.001112026379292099,
+            "drogas": 0.0009924397722058374,
+            "armas": 0.0014194347647898565,
+            "propiedad": 0.011410276934023933,
+            "incivilidades": 0.0052576621911147245,
+            "sexuales": 0.0005536622476029706,
+            "other": 0.0017019204108602271
+          },
+          "confidence": 0.9094231913340975
+        },
+        "region": {
+          "type": "choice",
+          "choice": "r13",
+          "probabilities": {
+            "r15": 0.002743153615529503,
+            "r01": 0.002505202174808382,
+            "r02": 0.0010722042756359767,
+            "r03": 0.0006886905197706973,
+            "r04": 0.0007366404714726184,
+            "r05": 0.004127261573246113,
+            "r13": 0.980225104185312,
+            "r06": 0.0007549113432160651,
+            "r07": 0.0007724322399822806,
+            "r16": 0.0008541427027789367,
+            "r08": 0.002020700332597237,
+            "r09": 0.0006208931898487986,
+            "r14": 0.0003155858717088732,
+            "r10": 0.00046527681757857167,
+            "r11": 0.000574701292972189,
+            "r12": 0.0005267613108310391,
+            "unknown_or_abroad": 0.0009963380827108384
+          },
+          "confidence": 0.9789891731968939
+        }
+      },
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 3,
+        "cost": 1.988e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.988e-05,
+          "upstream_inference_prompt_cost": 1.988e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1796085403-oQiGv1wccHUN1RKqEx14",
+      "provider": "Perplexity"
+    }
+  }
+]

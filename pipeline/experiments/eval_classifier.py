@@ -391,9 +391,12 @@ def choose_probe_variant(per_variant: dict[str, dict], order: list[str]) -> tupl
         s = per_variant.get(variant)
         if s and s.get("reasoning_tokens_total", 0) == 0 and s.get("empty", 0) == 0 and s.get("api_errors", 0) == 0:
             return variant, False
+    # Second tier also requires api_errors == 0: a variant that 400s on every call
+    # ("Reasoning is mandatory for this endpoint") trivially has empty == 0
+    # (quick 261130-twx: gpt-oss-120b / glm-5.3-flash ran 79/79 api_error).
     for variant in order:
         s = per_variant.get(variant)
-        if s and s.get("empty", 0) == 0:
+        if s and s.get("empty", 0) == 0 and s.get("api_errors", 0) == 0:
             return variant, False
     return order[0], True
 
@@ -1196,6 +1199,248 @@ def decide(out_dir: pathlib.Path, family_min_v2: int | None = None) -> dict:
 
 
 # ---------------------------------------------------------------------------
+# Decisions adapter (quick 261130-twx): OpenRouter decision models via
+# POST /api/alpha/decisions. Not an LLM — no title_en/summary, no commune name.
+# One request per item, three typed questions (noul crime, choice family,
+# choice region). Rows are shaped so score_fidelity() scores them unchanged:
+# "rejected" (crime noul < 0.5, family == other, refusal) -> status low_conf.
+# ---------------------------------------------------------------------------
+
+DECISIONS_URL = "https://openrouter.ai/api/alpha/decisions"
+DECISION_CONF_THRESHOLD = 0.8  # verified-cascade threshold (OpenRouter docs)
+
+DECISION_FAMILY_CRITERIA: dict[str, str] = {
+    "vida": "Homicide, femicide, attempted homicide, or injuries/assault causing harm (homicidio, femicidio, parricidio, lesiones, apuñalado, baleado).",
+    "robos_violentos": "Robbery with violence or intimidation against a person, even with injuries but no death (portonazo, encerrona, turbazo, asalto a mano armada, robo con violencia o intimidación).",
+    "vif": "Intra-family or partner violence without death (violencia intrafamiliar, agresión a pareja, maltrato habitual).",
+    "drogas": "Drug trafficking or drug-law crimes (tráfico, microtráfico, incautación de droga, Ley 20.000).",
+    "armas": "Illegal weapons possession or use, shootings without victims (porte ilegal de armas, tenencia de armas, disparos injustificados, balacera).",
+    "propiedad": "Theft or robbery without confrontation, burglary, vehicle theft, receiving stolen goods (hurto, robo en lugar habitado, robo de vehículo, receptación, robo de cables).",
+    "incivilidades": "Public disorder, damages, threats, public drunkenness or drug consumption in public (desórdenes, daños, amenazas, riñas).",
+    "sexuales": "Sexual crimes (violación, abuso sexual, estupro, grooming, pornografía infantil, acoso sexual). A killing stays vida.",
+    "other": "Not a crime incident (accident, fire, weather, policy, statistics) or a crime outside the families above.",
+}
+
+DECISION_REGION_CRITERIA: dict[str, str] = {
+    "r15": "Arica y Parinacota (Arica, Putre)",
+    "r01": "Tarapacá (Iquique, Alto Hospicio, Pozo Almonte)",
+    "r02": "Antofagasta (Antofagasta, Calama, Tocopilla)",
+    "r03": "Atacama (Copiapó, Vallenar, Caldera)",
+    "r04": "Coquimbo (La Serena, Coquimbo, Ovalle)",
+    "r05": "Valparaíso (Valparaíso, Viña del Mar, Quilpué, San Antonio, Los Andes)",
+    "r13": "Región Metropolitana de Santiago (Santiago, Puente Alto, Maipú, Las Condes, La Florida, Colina)",
+    "r06": "O'Higgins (Rancagua, San Fernando, Pichilemu)",
+    "r07": "Maule (Talca, Curicó, Linares)",
+    "r16": "Ñuble (Chillán, San Carlos)",
+    "r08": "Biobío (Concepción, Talcahuano, Los Ángeles, Coronel)",
+    "r09": "La Araucanía (Temuco, Padre Las Casas, Angol, Villarrica)",
+    "r14": "Los Ríos (Valdivia, La Unión)",
+    "r10": "Los Lagos (Puerto Montt, Osorno, Castro, Puerto Varas)",
+    "r11": "Aysén (Coyhaique, Puerto Aysén)",
+    "r12": "Magallanes (Punta Arenas, Puerto Natales)",
+    "unknown_or_abroad": "Place not stated, not in Chile, or nationwide.",
+}
+
+DECISION_QUESTIONS: dict[str, dict] = {
+    "is_crime": {
+        "type": "noul",
+        "instructions": (
+            "The state is a Chilean Spanish news headline and lead. Does it report a specific crime "
+            "incident or an identifiable criminal case (arrest, charge, trial, sentence)?"
+        ),
+        "criteria": {
+            "true": "A specific crime with an aggressor, suspect or criminal investigation.",
+            "false": "Accident (traffic, workplace), fire, natural death, suicide, weather, policy, budget, statistics or institutional news.",
+        },
+    },
+    "family": {
+        "type": "choice",
+        "instructions": "Which crime family does the incident in this Chilean Spanish news item belong to?",
+        "criteria": DECISION_FAMILY_CRITERIA,
+    },
+    "region": {
+        "type": "choice",
+        "instructions": "In which Chilean region did the incident happen?",
+        "criteria": DECISION_REGION_CRITERIA,
+    },
+}
+
+
+def _region_key_from_cut(cut: str | None) -> str | None:
+    """CUT -> region key (regions 1-9 are 4-digit CUTs, 10-16 are 5-digit)."""
+    if not cut:
+        return None
+    rid = int(cut[:1]) if len(cut) == 4 else int(cut[:2])
+    return f"r{rid:02d}"
+
+
+def fetch_decision_pricing(model: str) -> dict:
+    """Decision models are absent from /models/{id}/endpoints-style text listings;
+    read them from /models?output_modalities=all (memory: openrouter-decisions-models)."""
+    resp = requests.get("https://openrouter.ai/api/v1/models", params={"output_modalities": "all"}, timeout=20)
+    resp.raise_for_status()
+    for m in resp.json().get("data", []):
+        if m.get("id") == model:
+            p = m.get("pricing") or {}
+            in_price = float(p.get("prompt") or 0) * 1_000_000
+            out_price = float(p.get("completion") or 0) * 1_000_000
+            return {"endpoints": None, "in_min": in_price, "in_median": in_price, "in_max": in_price,
+                    "out_min": out_price, "out_median": out_price, "out_max": out_price,
+                    "response_format_all_endpoints": None}
+    raise LookupError(f"{model} not listed with output_modalities=all")
+
+
+class _DecisionHTTPError(Exception):
+    def __init__(self, status_code: int, body: str):
+        super().__init__(f"HTTP {status_code}: {body[:300]}")
+        self.status_code = status_code
+        self.body = body
+
+
+def _post_decision(model: str, state: str, api_key: str) -> dict:
+    @retry(
+        stop=stop_after_attempt(3),
+        wait=wait_exponential(multiplier=2, exp_base=2, max=20),
+        retry=retry_if_exception(
+            lambda e: isinstance(e, (requests.ConnectionError, requests.Timeout))
+            or (isinstance(e, _DecisionHTTPError) and (e.status_code == 429 or e.status_code >= 500))
+        ),
+        reraise=True,
+    )
+    def _inner():
+        r = requests.post(
+            DECISIONS_URL,
+            headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
+            json={"model": model, "state": state, "questions": DECISION_QUESTIONS},
+            timeout=classifier_mod.REQUEST_TIMEOUT_S,
+        )
+        if r.status_code != 200:
+            raise _DecisionHTTPError(r.status_code, r.text)
+        return r.json()
+
+    return _inner()
+
+
+def _answer(answers: dict, key: str, kind: str) -> dict | None:
+    a = (answers or {}).get(key)
+    if not isinstance(a, dict) or a.get("type") != kind:
+        return None  # refusal / missing / unexpected type = not answered (fail closed)
+    return a
+
+
+def run_decisions(
+    model: str,
+    golden_items: list[dict],
+    ledger_path: pathlib.Path,
+    spend_cap: float,
+    pricing: dict,
+    raw_path: pathlib.Path,
+) -> dict:
+    api_key = os.environ.get("OPENROUTER_API_KEY", "")
+    per_item: list[dict] = []
+    raw: list[dict] = []
+    spend_usd = 0.0
+    api_errors = 0
+    refusals = 0
+    latencies: list[float] = []
+    aborted = False
+
+    for item in golden_items:
+        gt = item["ground_truth"]
+        state = f"TITULAR: {item['headline']}\nBAJADA: {item['description'][:500]}"
+        allowed, ledger = _check_and_load_ledger(ledger_path, spend_cap, call_ceiling_usd(pricing))
+        if not allowed:
+            aborted = True
+            break
+        row: dict[str, Any] = {"id": item["id"]}
+        t0 = time.perf_counter()
+        try:
+            resp = _post_decision(model, state, api_key)
+        except Exception as exc:  # noqa: BLE001
+            api_errors += 1
+            row["status"] = "api_error"
+            row["error"] = str(exc)[:300]
+            raw.append({"id": item["id"], "error": str(exc)[:1000]})
+            per_item.append(row)
+            continue
+        latency = (time.perf_counter() - t0) * 1000.0
+        latencies.append(latency)
+        raw.append({"id": item["id"], "response": resp})
+        usd = float(((resp.get("usage") or {}).get("cost")) or 0.0)
+        spend_usd += usd
+        record_charge(ledger_path, ledger, model, "decisions", usd)
+
+        answers = resp.get("answers") or {}
+        a_crime = _answer(answers, "is_crime", "noul")
+        a_fam = _answer(answers, "family", "choice")
+        a_reg = _answer(answers, "region", "choice")
+        if a_crime is None or a_fam is None or a_reg is None:
+            refusals += 1
+
+        noul = a_crime.get("noul") if a_crime else None
+        crime_conf = (a_crime.get("confidence") if a_crime and a_crime.get("confidence") is not None
+                      else (max(noul, 1 - noul) if noul is not None else None))
+        fam = a_fam.get("choice") if a_fam else None
+        fam_conf = a_fam.get("confidence") if a_fam else None
+        reg = a_reg.get("choice") if a_reg else None
+        reg_conf = a_reg.get("confidence") if a_reg else None
+
+        predicted_crime = noul is not None and noul >= 0.5
+        rejected = (not predicted_crime) or fam in (None, "other")
+        gt_crime = gt.get("family") is not None
+        gt_region = _region_key_from_cut(gt.get("cut"))
+
+        row.update({
+            "latency_ms": round(latency, 1),
+            "usd": usd,
+            "served_by": resp.get("provider"),
+            "served_model": resp.get("model"),
+            "crime_noul": noul,
+            "crime_conf": crime_conf,
+            "crime_correct": predicted_crime == gt_crime,
+            "predicted_family": fam,
+            "family_conf": fam_conf,
+            "predicted_region": reg,
+            "region_conf": reg_conf,
+            "gt_family": gt.get("family"),
+            "gt_region": gt_region,
+            "rejected_in_prod": rejected,
+            "status": "low_conf" if rejected else "ok",
+        })
+        if gt.get("commune_name") is not None:
+            row["ground_truth_family"] = gt.get("family")
+            row["family_match"] = fam == gt.get("family")
+            row["region_match"] = reg == gt_region
+            row["commune_match"] = None  # decision models cannot name a commune
+        else:
+            row["null_correct"] = rejected
+        per_item.append(row)
+
+    raw_path.parent.mkdir(parents=True, exist_ok=True)
+    raw_path.write_text(json.dumps(raw, ensure_ascii=False, indent=2), encoding="utf-8")
+    lat_sorted = sorted(latencies)
+    p95 = lat_sorted[min(len(lat_sorted) - 1, int(0.95 * len(lat_sorted)))] if lat_sorted else None
+    return {
+        "provider": "openrouter-decisions",
+        "model": model,
+        "slug": "dec-" + model.replace("/", "-").replace(".", "-").replace(":", "-"),
+        "n_total": len(golden_items),
+        "api_errors": api_errors,
+        "refusals": refusals,
+        "parse_errors": 0,
+        "empty_content_count": 0,
+        "finish_length_count": 0,
+        "spend_usd": round(spend_usd, 6),
+        "mean_latency_ms": round(sum(latencies) / len(latencies), 1) if latencies else None,
+        "p95_latency_ms": round(p95, 1) if p95 is not None else None,
+        "status": "INCOMPLETE" if api_errors else "COMPLETE",
+        "aborted_spend_cap": aborted,
+        "per_item": per_item,
+        "pricing": pricing,
+    }
+
+
+# ---------------------------------------------------------------------------
 # CLI
 # ---------------------------------------------------------------------------
 
@@ -1238,6 +1483,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--spend-ledger", default=None)
     parser.add_argument("--spend-cap", type=float, default=0.50)
     parser.add_argument("--decide", action="store_true")
+    parser.add_argument("--decisions", action="store_true",
+                        help="score an OpenRouter decision model via /api/alpha/decisions (quick 261130-twx)")
     parser.add_argument("--score", default=None, help="path to a run-*.json to score with score_fidelity (FID-02, offline, no network)")
     parser.add_argument("--out-json", default=None, help="--score: path to write the fidelity result JSON")
     parser.add_argument("--out-md", default=None, help="--score: path to write the fidelity result markdown")
@@ -1267,6 +1514,22 @@ def main(argv: list[str] | None = None) -> int:
         status = result["decision"]["status"]
         print(status)
         return 0 if status != "INCOMPLETE" else 1
+
+    if args.decisions:
+        if not args.model:
+            parser.error("--decisions requires --model")
+        golden_items = json.loads(pathlib.Path(args.golden).read_text(encoding="utf-8"))
+        pricing = fetch_decision_pricing(args.model)
+        slug = "dec-" + args.model.replace("/", "-").replace(".", "-").replace(":", "-")
+        candidate = run_decisions(
+            args.model, golden_items, ledger_path, args.spend_cap, pricing, out_dir / f"raw-{slug}.json"
+        )
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / f"decisions-{slug}.json").write_text(
+            json.dumps(candidate, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        print(candidate["status"], "aborted_cap" if candidate["aborted_spend_cap"] else "")
+        return 0 if candidate["status"] == "COMPLETE" else 1
 
     if not args.provider or not args.model:
         parser.error("--provider and --model are required unless --decide")

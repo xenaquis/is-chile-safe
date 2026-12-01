@@ -1,0 +1,364 @@
+{
+  "provider": "openrouter",
+  "model": "openai/gpt-oss-120b",
+  "slug": "openai-gpt-oss-120b",
+  "reasoning_variant": "enabled_false",
+  "reasoning_extra_body": {
+    "reasoning": {
+      "enabled": false
+    }
+  },
+  "endpoints": 22,
+  "commune_correct": 0,
+  "family_correct": 0,
+  "parse_errors": 0,
+  "null_correct": 0,
+  "n_total": 79,
+  "n_labelled": 52,
+  "n_null": 27,
+  "empty_first_try": 0,
+  "empty_content_count": 0,
+  "finish_length_count": 0,
+  "api_errors": 79,
+  "transient": 0,
+  "reasoning_tokens_total": 0,
+  "mean_latency_ms": 0.0,
+  "mean_prompt_tokens": 0.0,
+  "mean_completion_tokens": 0.0,
+  "served_by_counts": {},
+  "spend_usd": 0.0,
+  "usage_cost_present": false,
+  "blended_usd_per_item": 0.0,
+  "response_format_all_endpoints": false,
+  "status": "INCOMPLETE",
+  "aborted_spend_cap": false,
+  "reasoning_unfixable": false,
+  "per_item": [
+    {
+      "id": "gs-001",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-002",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-003",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-004",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-005",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-006",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-007",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-008",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-009",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-010",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-011",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-012",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-013",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-014",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-015",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-016",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-017",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-018",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-019",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-020",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-021",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-022",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-023",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-024",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-025",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-026",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-027",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-028",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-029",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-030",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-031",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-032",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-033",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-034",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-035",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-036",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-037",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-038",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-039",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-040",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-041",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-042",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-043",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-044",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-045",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-046",
+      "status": "api_error"
+    },
+    {
+      "id": "gs-047",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-001",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-002",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-003",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-004",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-005",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-006",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-007",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-008",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-009",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-010",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-011",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-012",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-013",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-014",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-015",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-016",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-017",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-018",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-019",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-020",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-021",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-022",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-023",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-024",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-025",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-026",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-027",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-028",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-029",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-030",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-031",
+      "status": "api_error"
+    },
+    {
+      "id": "gs3-032",
+      "status": "api_error"
+    }
+  ],
+  "pricing": {
+    "endpoints": 22,
+    "in_min": 0.03,
+    "in_median": 0.09999999999999999,
+    "in_max": 0.35,
+    "out_min": 0.15,
+    "out_median": 0.55,
+    "out_max": 0.95,
+    "response_format_all_endpoints": false
+  }
+}
