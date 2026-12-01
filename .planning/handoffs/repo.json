@@ -1,3 +1,6 @@
 {
-  "cierre_deploy": "«Sí, push libre (Recomendado)» — owner 2026-12-01, a la pregunta: push directo a master si la suite local pasa y el cambio no toca el sitio ni el clasificador en vivo; pedir OK solo para cambios de producción (modelos, classifier.py, sitio)"
+  "cierre_deploy": "«Sí, push libre (Recomendado)» — owner 2026-12-01, a la pregunta: push directo a master si la suite local pasa y el cambio no toca el sitio ni el clasificador en vivo; pedir OK solo para cambios de producción (modelos, classifier.py, sitio)",
+  "lectura": [
+    "^curl -s \"https://openrouter\\.ai/api/v1/models\\?[a-z_=/,]+\"$"
+  ]
 }
