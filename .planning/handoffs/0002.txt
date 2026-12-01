@@ -1,0 +1,60 @@
+Relevo 0002 (2026-12-01T00:35Z) · repo C:\Users\Carlo\OneDrive - pjud.cl\Documentos\GitHub\Is Chile Safe · anterior: 0001 (reemplazado) · formato: v2 · skill: 0836b3f+ · modo: liviano · motores: pendiente → MOT-01 · cierre: push
+Si arriba no ves una línea «RELEVO NNNN» (no entraste por /go), corré primero: python "$HOME/.claude/skills/handoff-serial/references/arranque.py" --solo-chequeos --txt .planning/handoffs/0002.txt
+Retomás el mantenimiento de ischilesafe.com para el dueño (xenaquis). Toca un spike acotado para que el clasificador de noticias sea más robusto. 0001 queda reemplazado: afirmaba que los modelos de decisión de OpenRouter no existían, y eso era falso.
+<contexto>
+Manda `.planning/STATE.md` § Todos (entradas NEXT y MOT-01). Leela antes de actuar; el resto de STATE está desactualizado desde 2026-09 y no gobierna este paso.
+Leé `pipeline/experiments/eval_classifier.py` antes de correr nada: es el arnés y no hay que escribir otro. Leé `pipeline/news/classifier.py` y `model_config.py` solo si vas a cablear algo.
+Memoria: openrouter-decisions-models (contrato de la API y el error de búsqueda que no hay que repetir), laya-spike-no-go (línea base y precedente), granite-default-classifier.
+Docs de OpenRouter, ya leídos y guardados en el scratchpad de la sesión 2026-11-30, que no sobrevive: releelos desde https://openrouter.ai/docs/guides/features/decisions.md, https://openrouter.ai/docs/guides/community/extractions.md y https://openrouter.ai/docs/cookbook/evaluate-and-optimize/jev-verified-cascade.md.
+</contexto>
+<pedidos>
+- 0000.txt y 0001.txt: cumplidos, salvo el spike de 0001, que este relevo reemplaza.
+- 2026-12-01T00:13Z, textual: "hagamos lo mas robusto. que modelo estamos usando para clasificar las noticias? tal vez sería bueno hacer un check resumido para probar los nuevos modelos de openrouter especialistas en clasificacion como scaledown/classify-1 typesafe/jev-1.14 perplexity/pplx-decider-v1.2 perplexity/pplx-decider-flash-v1.2 google/gemini-decision-1 u otros mas baratos que el actual, que piensas? /handoff-serial"
+- 2026-12-01T00:19Z, textual: "buscaste mal en open router, siempre te equivocas. hay modelos de decision.. busca documentacion bien y replantea."
+</pedidos>
+<estado>
+- Clasificador en vivo: primary `openrouter:deepseek/deepseek-v4.1-flash` y backup `deepseek:deepseek-v4-flash`, según el log de la corrida news del 2026-11-30. Son la misma familia: una caída o deprecación de DeepSeek apaga las dos.
+- Modelos de decisión (verificado 2026-11-30): aparecen solo con `GET https://openrouter.ai/api/v1/models?output_modalities=all` (46 modelos con output `decisions`). Están los cinco que nombró el dueño. Algunos datos:
+  - Precio por M de tokens de entrada, salida gratis: pplx-decider-flash-v1.2 $0.01, pplx-decider-v1.2 $0.02, scaledown/classify-1 $0.04, jev-1.14 $0.042, gemini-decision-1 $0.10. Hay además pplx-decider[-flash]-v1.3:free.
+  - `choice` admite hasta 255 opciones en Perplexity y Gemini.
+- Endpoints:
+  - `POST /api/alpha/decisions` (alpha): preguntas tipadas noul (sí/no), choice, score y box; cada respuesta trae probabilidades y confidence.
+  - `POST /api/alpha/extractions`: sus campos text son spans copiados del input. No traducen ni resumen.
+- Lo que no hacen: no generan title_en ni summary, y ningún modelo documenta soporte de español. Microsoft lo dice explícito: "not intended for ... translation, or summarization". Por eso el LLM no se reemplaza.
+- Precedente: Laya (BERT de decisión, 2026-09-26) sacó family 60% en golden_set_v3 contra DeepSeek ~40/41.
+</estado>
+<decisiones>
+- orquestador 2026-11-30, replanteado tras la corrección del dueño: el spike tiene dos pistas.
+  - P1, modelos de decisión en dos roles. (a) Verificador independiente del LLM, como el "verified cascade" de los docs: el LLM clasifica y el modelo de decisión confirma crimen y familia; si discrepa o la confidence es < 0.8, se rechaza o se escala. Esto apunta a la fidelidad. (b) Modo degradado si caen los LLM: noul crimen + choice familia (7 familias CEAD + sexuales + other) + choice región (16 + fuera de Chile). El lugar sale de un span de extractions y pasa por el resolver nombre→CUT existente. El título se publica en el idioma original.
+  - P2, backup LLM de otra familia (qwen/qwen3.7-flash, z-ai/glm-5.3-flash, openai/gpt-oss-120b, google/gemma-3-12b-it), porque solo un LLM genera title_en y summary.
+- No reemplazar el LLM principal por un modelo de decisión: no puede generar los campos bilingües.
+- Cadencia news 6 h y R2 diario: no reabrir (STATE § Session Continuity).
+</decisiones>
+<reglas>
+- Métricas con el arnés existente, para comparar contra la línea base: `eval_classifier.py` + golden_set_v3. Si el arnés solo habla chat completions, agregale un adaptador para `/api/alpha/decisions`; no un arnés nuevo.
+- Gate P1(b), modo degradado: family >= 36/41 y not_crime >= 19/24. Es más bajo que el LLM porque se publica solo en caída, y queda declarado acá antes de medir.
+- Gate P1(a), verificador: que la confidence esté calibrada, es decir que sus errores estén concentrados en confidence < 0.8. Si los errores salen con confidence alta, NO-GO.
+- Gate P2: family >= 40/41, not_crime >= 19/24, JSON válido 100%, p95 dentro del timeout del pipeline. No se baja el gate para que alguien pase.
+- Gasto (cuota externa, centavos): una pasada por modelo; máximo 8 modelos de decisión y 4 LLM. La llave es OPENROUTER_API_KEY en `.env`. El dueño pidió un check resumido.
+- Cambiar NEWS_MODEL o NEWS_BACKUP_MODEL en vivo, o cablear el verificador en `classifier.py`, es un cambio de producción: solo con el gate pasado y con el visto bueno del dueño.
+- Ediciones al repo por `/gsd:quick`, como pide CLAUDE.md.
+</reglas>
+<riesgos>
+- [R1] La lista de decisiones es alpha y cambia (pasó de 15 a 46 modelos en días); un ID puede desaparecer. Chequeo 2.
+- [R2] El español no está documentado: el riesgo es que los modelos de decisión repitan el 60% de Laya. Por eso los gates quedan fijados de antemano.
+- [R3] Clef lee solo unos 2k tokens del state: mandale título + lead, no el artículo completo.
+- [R4] Las respuestas no son deterministas: confidence varía hasta 0.13 entre corridas (docs [RED]). El umbral de 0.8 tiene que sobrevivir ese ruido.
+- MEMORY.md supera los 6 KB: proponele al dueño qué compactar; no lo hagas sin preguntar.
+- MOT-01: falta el catálogo de motores de IA, hasta 2027-02-28 (STATE § Todos).
+</riesgos>
+<chequeos_al_arrancar>
+0. `t=$(git log -1 --format=%h -- .planning/handoffs/0002.txt); test -n "$t" || echo TXT_SIN_COMMIT; git log --oneline $t..HEAD -- .planning/STATE.md` → vacío · si no: leé ese diff primero (el doc manda)
+1. `git status --porcelain` → vacío · si no: hay trabajo sin commitear que no es de este relevo; miralo antes de tocar nada
+2. [manual: GET público a OpenRouter, fuera de la lista de lectura] `curl -s "https://openrouter.ai/api/v1/models?output_modalities=all"` y contá cuáles de scaledown/classify-1, typesafe/jev-1.14, perplexity/pplx-decider-v1.2, perplexity/pplx-decider-flash-v1.2, google/gemini-decision-1 siguen listados · esperado: los 5 · si falta alguno, sale de la lista [R1]
+</chequeos_al_arrancar>
+<proximo_paso>
+A. Abrí el quick task por GSD, leé eval_classifier.py y medí la línea base (deepseek/deepseek-v4.1-flash) más P1 (hasta 8 modelos de decisión, con las preguntas noul/choice de <decisiones>) sobre golden_set_v3 · hecho: `ls .planning/quick/*classifier*/*RESULTS*` existe, con una fila por modelo (family, not_crime, región, confidence de los aciertos y de los errores, costo de `usage.cost`) y las salidas crudas al lado
+B. Medí P2 (hasta 4 LLM de otra familia) con el gate P2 · hecho: `grep -c . .planning/quick/*classifier*/*RESULTS*` cuenta las filas de P1 y de P2
+C. Presentale al dueño el veredicto GO/NO-GO por pista y rol, con riesgo y reversa. No cablees nada sin su visto bueno, porque es un cambio de producción (fuente: deploy; <reglas>) · hecho: `git log -1 -- .planning/STATE.md` muestra el commit con la decisión del dueño en § Todos
+Hecho de la próxima sesión: veredicto medido para los 5 modelos que nombró el dueño y para el backup LLM, y la decisión del dueño registrada.
+</proximo_paso>
