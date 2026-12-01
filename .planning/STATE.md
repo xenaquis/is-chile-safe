@@ -188,13 +188,17 @@ are **not** v2.1-scoped, so they are carried here rather than left only in an ar
 
 ### Todos
 
-- **NEXT (2026-12-01): owner decision on the classifier spike — MEASURED in quick 261130-twx** (`.planning/quick/261130-twx-classifier-robustness-spike-openrouter-d/261130-twx-RESULTS.md`). Verdicts:
+- **NEXT (2026-12-01): measure commune placement for degraded mode.** The owner chose «Medir comuna degradado (Recomendado)» from the 4 options in RESULTS § "Possible next steps".
+  - Method: run `POST /api/alpha/extractions` with gemini-decision-1 (or the decisions model that wins), take the place span, pass it through `resolve_cut`, and score commune /41 on golden_set_v3. Budget ~$0.01.
+  - If the result passes, the degraded mode is ready for the owner's OK before any wiring; wiring stays a production change.
+  - Gate (proposed by the orchestrator, not the owner; declared before measuring): commune >= 36/41. This matches the degraded-mode family bar; the LLM scores 41/41.
+- **DONE (2026-12-01): owner decision on the classifier spike — MEASURED in quick 261130-twx** (`.planning/quick/261130-twx-classifier-robustness-spike-openrouter-d/261130-twx-RESULTS.md`). Verdicts:
   - P1(b) degraded mode: conditional GO for gemini-decision-1, gpt-6-luna-decisions and scaledown/classify-1. Commune placement is not measured.
   - P1(a) verifier as a hard reject: NO-GO.
   - Verifier in escalate mode with scaledown/classify-1: open for the owner (calibrated, but escalates 34% of items).
   - P2 LLM backup: NO-GO for all 4. Near-miss: qwen3.7-flash, family 39, `family:null` on non-crime items.
   - The incumbent itself scored 38/41 on this run (noise ±2).
-  - Nothing wired. Waiting on the owner's choice among the RESULTS § "Possible next steps". Original spike brief follows.
+  - Nothing wired. Owner chose next step (2026-12-01): measure commune placement for degraded mode, as in the NEXT entry above. Original spike brief follows.
 - *(spike brief, superseded by the line above)* **(2026-11-30, owner: "hagamos lo mas robusto"; replanteado tras corrección del owner): news-classifier robustness spike** — handoff `.planning/handoffs/0002.txt` (reemplaza 0001). Two tracks on golden_set_v3 (79 items) via `pipeline/experiments/eval_classifier.py`: (1) OpenRouter **decision models** (`POST /api/alpha/decisions`, listed only with `/api/v1/models?output_modalities=all`) as independent verifier / degraded-mode classifier — noul crime + choice family + choice region, place via extractions span -> existing name->CUT resolver; they cannot generate title_en/summary. (2) a non-DeepSeek LLM backup, because primary `openrouter:deepseek/deepseek-v4.1-flash` and backup `deepseek:deepseek-v4-flash` are the same family. Gate: family >=40/41, not_crime >=19/24 (DeepSeek baseline), calibrated confidence for the verifier role.
 - **MOT-01 (pendiente, hasta 2027-02-28): AI-engine catalog.** No `motores` catalog exists for this repo's AI flows (pipeline/news/classifier.py, model_config.py, clustering.py, experiments/*). Build it (handoff-serial `motores.py escanear --borrador` + `references/motores-plantilla.md`) — natural moment: right after the classifier spike, which measures the rows it needs.
 - **Held Dependabot PRs (2026-11-30):** #37 openai 2.53 -> 3.7 (major; production classifier SDK — test on golden set before merging), #18 typescript 7 (major, no security value). #35 pydantic 2.13.5 waiting on `@dependabot rebase`.
