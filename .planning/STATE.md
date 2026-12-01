@@ -188,7 +188,9 @@ are **not** v2.1-scoped, so they are carried here rather than left only in an ar
 
 ### Todos
 
-- (populated during planning)
+- **NEXT (2026-11-30, owner: "hagamos lo mas robusto"): news-classifier robustness spike** — handoff `.planning/handoffs/0001.txt`. Primary `openrouter:deepseek/deepseek-v4.1-flash` and backup `deepseek:deepseek-v4-flash` are the SAME model family (one DeepSeek outage/deprecation kills both — the Granite death of 2026-09-04 is the precedent). Spike on `pipeline/experiments/eval_classifier.py` + golden_set_v3 (79 items) with gate family >=40/41, not_crime >=19/24, comuna accuracy, JSON validity 100%, p95 latency. The 5 owner-named "classifier" models are NOT in OpenRouter's public catalog (checked 2026-11-30); decision APIs are NO-GO (Laya, 2026-09-26).
+- **MOT-01 (pendiente, hasta 2027-02-28): AI-engine catalog.** No `motores` catalog exists for this repo's AI flows (pipeline/news/classifier.py, model_config.py, clustering.py, experiments/*). Build it (handoff-serial `motores.py escanear --borrador` + `references/motores-plantilla.md`) — natural moment: right after the classifier spike, which measures the rows it needs.
+- **Held Dependabot PRs (2026-11-30):** #37 openai 2.53 -> 3.7 (major; production classifier SDK — test on golden set before merging), #18 typescript 7 (major, no security value). #35 pydantic 2.13.5 waiting on `@dependabot rebase`.
 
 ### Blockers
 
@@ -643,6 +645,7 @@ Decisions taken inline by the Fable orchestrator during the unattended run. Each
 
 ## Session Continuity
 
+**Last session (2026-11-30)**: account Actions quota audit (this repo is PUBLIC: its 491 Nov min bill $0; the 2000-min quota is eaten by private repos, ming-production 1159) -> quick 261130-rej heartbeat CEAD fix (12b5f2d, 889c41d; CEAD check non-blocking, reminder issue #57; #46/#47 closed; local CEAD scrape #2 identical, reverted) -> quick 261130-sjd cleared all 41 Dependabot alerts (PR #62 d7879ab: astro 7.4.13, Node 22.23.5 in both .nvmrc; prod verified). News 6h + R2 daily cadence deliberately kept. Next: see § Todos NEXT (classifier robustness spike), handoff 0001.txt.
 **Last session**: 2026-07-29 — v2.1 roadmap created: `.planning/ROADMAP.md` appended with Phase Details for 26–33, dependency graph (26 gates only clustering-in-27/28; 27 independent; 29 hard-gates 30), risk annotations (26 high-risk, 30 regression-risk), and mandatory per-phase protocol. `.planning/REQUIREMENTS.md` traceability filled: 54/54 requirements mapped to Phases 26–33, 100% coverage, no orphans. `.planning/STATE.md` updated: total_phases=8, Current Position points at Phase 26 as next to plan (Phase 27 can run in parallel — no dependency on 26). Next: `/gsd:plan-phase 26` (and/or `/gsd:plan-phase 27` in parallel).
 **Prior session**: 2026-06-20 — Phase 21 Plan 04 complete: avs-b-budget.mjs registered as validator #14 in all.mjs; 14/14 validators green; 1258 dist files (margin 16742 vs 18000 limit); 10/10 prose sample PASS programmatically. Phase 21 COMPLETE (4/4). Pending human: visual prose acceptance + GSC URL Inspection before expanding batch beyond 20 pairs.
 **Prior session (2026-06-19, v2.0 roadmap)**: v2.0 milestone roadmap written. 21/21 requirements mapped: CI-01..CI-10 → Phase 18, CMP-01..CMP-07 → Phase 21, GL-01..GL-04 → Phase 22. Phase 18 is the reserved number (intentional gap from v1.3). Hard dependency: Phase 21 depends on Phase 18. Phase 22 parallel with Phase 21. AdSense/Consent Mode deferred.

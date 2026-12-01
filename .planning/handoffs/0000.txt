@@ -1,0 +1,17 @@
+soluciona esto con ultracode: 
+
+<pasted_content id="4c46">
+Contexto: la cuenta de GitHub xenaquis agotó la cuota gratis de GitHub Actions (2.000 min/mes para repos privados; este repo figura como público, así que si lo es, verifica por qué aparece en el consumo). En noviembre 2026 la cuenta usó 2.500 min en total y los pagos/limite de gasto están bloqueando los jobs de otros repos (el deploy de restriccionhoy falló con "recent account payments have failed or your spending limit needs to be increased"). Hay que bajar el consumo.
+
+Este repo consumió ~491 min en noviembre (segundo de la cuenta). Corridas del mes:
+- News Pipeline, cron '0 */6 * * *' (cada 6 h): 78 corridas, todas success
+- R2 Research Archive, cron '30 5 * * *' (diario): 30 corridas, success
+- Pipeline Heartbeat, cron '0 12 * * *' (diario): 29 corridas, 24 con FALLO y 5 success. Un heartbeat que falla casi siempre no está aportando señal.
+- CI y dependabot: pocas corridas
+
+Lo que necesito de ti: revisa .github/workflows y decide, con criterio de este proyecto:
+1. Pipeline Heartbeat: ¿por qué falla 24 de 29? Si el fallo es falso positivo o el check está mal (umbral de 4 días para el archivo R2, regla del límite de trimestre del CEAD), arréglalo o desactívalo. Si ya no tiene utilidad, deshabilítalo (`gh workflow disable`) o bórralo, y deja una nota del porqué.
+2. News Pipeline: ¿necesita correr cada 6 h? Evaluar cada 12 o 24 h según cuánto cambia la fuente; o mover a un Worker con cron (no consume minutos de Actions).
+3. R2 Research Archive: confirmar que la frecuencia diaria se justifica.
+Meta: bajar de ~491 a ≲ 200 min/mes. Dime qué cambiarías y qué riesgo tiene cada cambio, y aplica solo lo seguro, en commits separados y reversibles.
+</pasted_content id="4c46">

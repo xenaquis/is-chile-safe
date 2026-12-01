@@ -1,0 +1,54 @@
+Relevo 0001 (2026-12-01T00:15Z) · repo C:\Users\Carlo\OneDrive - pjud.cl\Documentos\GitHub\Is Chile Safe · anterior: 0000 (cumplido) · formato: v2 · skill: 0836b3f+ · modo: liviano · motores: pendiente → MOT-01 · cierre: push
+Si arriba no ves una línea «RELEVO NNNN» (no entraste por /go), corré primero: python "$HOME/.claude/skills/handoff-serial/references/arranque.py" --solo-chequeos --txt .planning/handoffs/0001.txt
+Retomás el mantenimiento de ischilesafe.com para el dueño (xenaquis): la sesión 2026-11-30 cerró la auditoría de minutos de Actions, el arreglo del heartbeat y las 41 alertas de Dependabot. Lo que queda es un spike acotado para que el clasificador de noticias sea más robusto.
+<contexto>
+Manda `.planning/STATE.md` § Todos (la entrada NEXT y MOT-01) y § Session Continuity, primera línea. Leelos antes de actuar; el resto de STATE está desactualizado desde 2026-09 y no gobierna este paso.
+Leé `pipeline/news/model_config.py` y `pipeline/news/classifier.py` solo si vas a cambiar el modelo o el backup. Leé `pipeline/experiments/eval_classifier.py` antes de correr el spike: es el arnés, no escribas otro.
+Memoria relevante: laya-spike-no-go (las APIs de decisión fueron NO-GO), granite-default-classifier (el precedente de un modelo que murió), actions-quota-private-repos.
+</contexto>
+<pedidos>
+- 0000.txt (2026-11-30): auditoría de minutos de Actions. Cumplido: ver STATE § Session Continuity.
+- 2026-11-30T22:59Z: "1. dale. 2. dale. 3 y 4 elije tu todo" (push, cerrar issues, CEAD local, host Iquique). Cumplido.
+- 2026-11-30T23:31Z: "revisala y dejemos todo listo" (alertas Dependabot). Cumplido: PR #62.
+- 2026-12-01T00:13Z, textual: "hagamos lo mas robusto. que modelo estamos usando para clasificar las noticias? tal vez sería bueno hacer un check resumido para probar los nuevos modelos de openrouter especialistas en clasificacion como scaledown/classify-1 typesafe/jev-1.14 perplexity/pplx-decider-v1.2 perplexity/pplx-decider-flash-v1.2 google/gemini-decision-1 u otros mas baratos que el actual, que piensas? /handoff-serial"
+- orquestador: al dueño ya se le respondió qué modelo clasifica y qué opino de su lista (resumen en <estado>). El spike es el paso que sigue.
+</pedidos>
+<estado>
+- Clasificador en vivo (log de la corrida news del 2026-11-30): primary `openrouter:deepseek/deepseek-v4.1-flash`, backup `deepseek:deepseek-v4-flash` (DeepSeek directo). Las dos son de la misma familia, así que una caída o deprecación de DeepSeek apaga las dos. Ese es el riesgo de robustez real; el costo no lo es.
+- Costo actual: unos 50-60 ítems clasificados por día (el ledger de "vistos" clasifica cada candidato una sola vez). Con deepseek-v4.1-flash, a $0.051/M de entrada y $0.567/M de salida en OpenRouter, eso son centavos al mes. Un modelo más barato ahorra centavos: no es motivo para cambiar.
+- Los 5 modelos que nombró el dueño (scaledown/classify-1, typesafe/jev-1.14, perplexity/pplx-decider-v1.2, perplexity/pplx-decider-flash-v1.2, google/gemini-decision-1) NO aparecen en `https://openrouter.ai/api/v1/models` (consultado 2026-11-30). Solo existe `typesafe/jev-router`, que es un enrutador de precio variable, no un clasificador. Jev es la misma clase de API de decisión que Laya, que fue NO-GO el 2026-09-26 con family 60%, sin poder producir title_en/summary ni elegir comuna.
+- Candidatos reales con response_format en OpenRouter (precio combinado aprox. 85% entrada + 15% salida, $/M; la referencia v4.1-flash = 0.128):
+  - `deepseek/deepseek-v4.1-flash-1017`: 0.047. Snapshot fijado de la misma familia: más barato y sin cambios silenciosos, pero no diversifica.
+  - De otra familia, para el backup: `qwen/qwen3.7-flash` 0.045, `z-ai/glm-5.3-flash` 0.042, `openai/gpt-oss-120b` (precio sin :batch por verificar), `google/gemma-3-12b-it` 0.065, `mistralai/mistral-small-24b-instruct-2501` 0.054.
+- El resto de la sesión 2026-11-30 quedó cerrado y pusheado (HEAD a0f34c5 más este relevo). Heartbeat 12b5f2d/889c41d; PR #62 d7879ab; issues #46/#47 cerrados; #57 abierto a propósito como recordatorio de CEAD.
+</estado>
+<decisiones>
+- orquestador 2026-11-30: no se adoptan APIs de decisión o clasificación pura como reemplazo. El clasificador tiene que emitir JSON con familia, comuna, title_en/summary; como mucho servirían de prefiltro crimen/no-crimen, y solo si superan el gate.
+- orquestador 2026-11-30: la meta del spike es diversificar el backup a otra familia de modelos y evaluar fijar el primary a un snapshot. Bajar costo no es la meta.
+- Cadencia news 6 h y R2 diario: se mantienen (STATE § Session Continuity). No reabrir.
+</decisiones>
+<reglas>
+- Usá el arnés existente (`pipeline/experiments/eval_classifier.py` + golden_set_v3, 79 ítems). Así los números se comparan con la línea base registrada en la memoria laya-spike-no-go (DeepSeek ~40/41 family, 19-20/24 not_crime).
+- Gate para que un candidato sea backup: family >= 40/41, not_crime >= 19/24, accuracy de comuna sin caer frente a DeepSeek, JSON válido 100%, p95 de latencia dentro del timeout del pipeline. Si no lo pasa, NO-GO registrado. No bajes el gate para que alguien pase.
+- Gasta cuota externa (OpenRouter, centavos): tope de 6 candidatos por 79 ítems y una sola pasada cada uno; la llave está en `.env` (OPENROUTER_API_KEY). Por qué: el dueño pidió un check resumido, no un barrido.
+- Cambiar NEWS_MODEL / NEWS_BACKUP_MODEL en vivo (gh variable set) es un cambio de producción: hacelo solo con el gate pasado y avisando al dueño. El código por defecto vive en model_config.py; el valor en vivo sale de vars del repo.
+- Ediciones al repo por GSD (`/gsd:quick`), según CLAUDE.md.
+</reglas>
+<riesgos>
+- [R1] Los IDs de OpenRouter cambian seguido: un candidato listado acá puede haber desaparecido o cambiado de precio al arrancar. Chequeo 2.
+- [R2] El arnés puede estar atado a un proveedor (DeepSeek/OpenRouter) o a variables de entorno viejas; leelo antes de correr, no supongas su interfaz.
+- [R3] Un modelo nuevo puede devolver JSON válido con texto en otro idioma o comunas inventadas: el gate de comuna lo tiene que atrapar, revisalo a mano en 5 ítems.
+- MEMORY.md mide 6825 B (> 6 KB): proponele al dueño qué entradas viejas compactar; no lo hagas sin preguntar.
+- MOT-01: falta el catálogo de motores de IA, hasta 2027-02-28 (STATE § Todos).
+</riesgos>
+<chequeos_al_arrancar>
+0. `t=$(git log -1 --format=%h -- .planning/handoffs/0001.txt); test -n "$t" || echo TXT_SIN_COMMIT; git log --oneline $t..HEAD -- .planning/STATE.md` → vacío · si no: leé ese diff primero (el doc manda)
+1. `git status --porcelain` → vacío · si no: hay trabajo sin commitear que no es de este relevo; miralo antes de tocar nada
+2. `curl -s https://openrouter.ai/api/v1/models | python -c "import sys,json;ids={m['id'] for m in json.load(sys.stdin)['data']};print(sorted(i for i in ['deepseek/deepseek-v4.1-flash','deepseek/deepseek-v4.1-flash-1017','qwen/qwen3.7-flash','z-ai/glm-5.3-flash','openai/gpt-oss-120b','google/gemma-3-12b-it'] if i not in ids))"` → `[]` · si no: los que falten salen de la lista de candidatos [R1]
+3. `gh api repos/xenaquis/is-chile-safe/dependabot/alerts?state=open --jq length` → `0` · si no: hay alertas nuevas; anotalas en STATE § Todos y seguí con el spike
+</chequeos_al_arrancar>
+<proximo_paso>
+A. Abrí el quick task por GSD, leé eval_classifier.py y corré la línea base actual (deepseek/deepseek-v4.1-flash) más los candidatos del chequeo 2 (máx. 6) sobre golden_set_v3 · hecho: `ls .planning/quick/*classifier*/*RESULTS*` existe y trae una fila por modelo (family, not_crime, comuna, JSON válido, p95), con las salidas crudas de eval_classifier.py al lado
+B. Si un candidato de otra familia pasa el gate: proponé al dueño fijarlo como NEWS_BACKUP_MODEL (y, si el snapshot -1017 empata, como primary), con riesgo y reversa · hecho: `gh variable list` muestra NEWS_BACKUP_MODEL con el modelo elegido y la siguiente corrida de news-pipeline sale success con ese backup en su preflight; o, si nadie pasa, NO-GO escrito en STATE § Todos y en memoria
+Hecho de la próxima sesión: el dueño tiene un veredicto GO/NO-GO medido por candidato, y el backup diversificado está aplicado o descartado con razón.
+</proximo_paso>
