@@ -1,0 +1,62 @@
+Relevo 0003 (2026-12-01T01:49Z) · repo C:\Users\Carlo\OneDrive - pjud.cl\Documentos\GitHub\Is Chile Safe · anterior: 0002 (cumplido) · formato: v2 · skill: 0836b3f+ · modo: liviano · verif: omitida(liviano; gasto ~$0.01 ya elegido por el dueño) · motores: pendiente → MOT-01 · cierre: push
+Si arriba no ves una línea «RELEVO NNNN» (no entraste por /go), corré primero: python "$HOME/.claude/skills/handoff-serial/references/arranque.py" --solo-chequeos --txt .planning/handoffs/0003.txt
+Retomás el mantenimiento de ischilesafe.com para el dueño (xenaquis). Toca medir si un modelo de decisión de OpenRouter ubica la comuna de una noticia. Es lo que falta para el «modo degradado», que publicaría noticias si se caen los LLM.
+<contexto>
+Manda `.planning/STATE.md` § Todos, entrada NEXT (2026-12-01). Leela antes de actuar. El resto de STATE está desactualizado desde 2026-09.
+- El spike medido está en `.planning/quick/261130-twx-classifier-robustness-spike-openrouter-d/261130-twx-RESULTS.md`. Sus tablas y la sección de próximos pasos dan el contexto de este paso.
+- El arnés es `pipeline/experiments/eval_classifier.py`. Su modo `--decisions` (función `run_decisions`) ya llama a `/api/alpha/decisions`. Extendelo; no escribas otro arnés.
+- El resumidor es `.planning/quick/261130-twx-classifier-robustness-spike-openrouter-d/summarize.py`, que reusa `score_fidelity`.
+- El resolver nombre→CUT es `pipeline/news/resolver.py#resolve_cut`.
+- Memoria: classifier-spike-decisions-2026-12 (veredictos y piso de ruido) y openrouter-decisions-models (contrato de la API).
+- Leé https://openrouter.ai/docs/guides/community/extractions.md solo si tomás la rama de extractions (A1).
+</contexto>
+<pedidos>
+- 0002.txt: cumplido. Spike medido y veredicto presentado; detalle en STATE § Todos.
+- 2026-12-01T01:06Z, por AskUserQuestion, a la pregunta de deploy: "Sí, push libre (Recomendado)". Está registrado como `cierre_deploy` en `.planning/handoffs/repo.json`: push directo a master si la suite local pasa y el cambio no toca el sitio ni el clasificador en vivo.
+- 2026-12-01T01:06Z, por AskUserQuestion, a la pregunta sobre el siguiente paso del spike: "Medir comuna degradado (Recomendado)".
+- orquestador: el umbral comuna >= 36/41 lo propuse yo, no el dueño (está así en STATE).
+</pedidos>
+<estado>
+Manda STATE § Todos NEXT, actualizado en 5044f18. Lo que ningún doc registra:
+- `google/gemini-decision-1` no está en la tabla de modelos de `/api/alpha/extractions` (docs leídos el 2026-12-01). Esa ruta la sirven:
+  - cloudflare/clairic
+  - inception/mercury-decide
+  - inference-net/schematron-v2-small y schematron-v2-turbo
+  - liquid/d1.2 y d1.2-ultra
+  - perplexity/pplx-decider-v1.3 y pplx-decider-flash-v1.3
+  - scaledown/extract
+- Se listan con `GET /api/v1/models?endpoints=/api/alpha/extractions`; `output_modalities` no los selecciona.
+- Pendientes del dueño sin respuesta: compactar MEMORY.md (7.2 KB, el límite es 6 KB) y STATE.md (230 KB).
+</estado>
+<decisiones>
+- dueño 2026-12-01: medir la comuna para el modo degradado. Se descartaron por ahora la rehabilitación de qwen, el verificador en sombra y cerrar el spike.
+- dueño 2026-12-01: push libre a master con la condición de arriba (repo.json `cierre_deploy`).
+- orquestador: el modo degradado no publica sin CUT, porque el mapa necesita la comuna para el pin. Por eso esta medición decide si el modo degradado sirve.
+- Siguen vigentes de 0002: no reemplazar el LLM principal por un modelo de decisión (no genera title_en ni summary), y no reabrir la cadencia news 6 h ni la de R2 diario.
+</decisiones>
+<reglas>
+- Ediciones por `/gsd:quick`, como pide CLAUDE.md.
+- Cablear el modo degradado en `classifier.py` o `scrape_news.py` es un cambio de producción. Requiere el gate pasado y el OK del dueño: no entra en el push libre.
+- Gasto: una pasada por modelo, con un máximo de 3 modelos. La llave es OPENROUTER_API_KEY en `.env`.
+- Python con PYTHONIOENCODING=utf-8, y rutas Windows (C:/...) dentro de python. Las rutas POSIX /c/... fallaron en esta sesión.
+- Antes del push: `cierre.py push --ci-local "pytest"`. `pytest` pelado es la invocación aceptada; con rutas o `python -m` no cuenta. La CI de GitHub no corre en commits de `.planning`/experiments.
+</reglas>
+<riesgos>
+- [R1] La API de decisiones es alpha y cambia; un ID puede desaparecer. Antes de gastar, verificá que gemini-decision-1 y el modelo de extracción siguen listados (chequeo 1).
+- [R2] El piso de ruido es ±2 sobre 41 en una sola pasada. Un resultado de 35 a 37 contra el umbral 36 no es concluyente: decilo así, no lo redondees.
+- MOT-01: falta el catálogo de motores de IA, con plazo 2027-02-28 (STATE § Todos).
+</riesgos>
+<chequeos_al_arrancar>
+0. `t=$(git log -1 --format=%h -- .planning/handoffs/0003.txt); test -n "$t" || echo TXT_SIN_COMMIT; git log --oneline $t..HEAD -- .planning/STATE.md .planning/handoffs/repo.json` → vacío · si no: leé ese diff primero (el doc manda)
+1. [manual: GET público a OpenRouter, curl no está en lectura] `curl -s "https://openrouter.ai/api/v1/models?endpoints=/api/alpha/extractions"` y `?output_modalities=all` → google/gemini-decision-1 en el segundo, y al menos uno de liquid/d1.2-ultra o perplexity/pplx-decider-v1.3 en el primero · si no: sale de la lista; elegí otro modelo de la tabla de <estado> [R1]
+2. `grep -c "def run_decisions" pipeline/experiments/eval_classifier.py` → `1` · si no: el adaptador se perdió; buscalo en 84d2573 antes de seguir
+3. `grep -c "Medir comuna degradado" .planning/STATE.md` → `1` · si no: la decisión del dueño no está registrada; no midas sin ella
+</chequeos_al_arrancar>
+<proximo_paso>
+A. Abrí `/gsd:quick` y medí la comuna sobre las 41 noticias no disputadas de golden_set_v3. El umbral es comuna >= 36/41, contando como acierto el CUT que da `resolve_cut` igual al del ground truth. Hay dos ramas; podés medir las dos si el gasto entra en el máximo de 3 modelos:
+  - A1, extractions: un campo `text` «lugar del hecho» con liquid/d1.2-ultra o pplx-decider-v1.3. El span pasa por `resolve_cut`, usando la región de gemini-decision-1 como desempate.
+  - A2, solo decisiones: gemini-decision-1 responde una choice de región y después una choice de comuna, restringida a las comunas de esa región (todas tienen menos de 255).
+  · hecho: hay una fila por rama y modelo, con comuna /41, costo de `usage.cost` y p95, en un addendum de 261130-twx-RESULTS.md o en un quick nuevo. Las salidas crudas quedan al lado.
+B. Pedile al dueño que decida si se cablea el modo degradado, presentándole el veredicto completo (familia, no-crimen y comuna) con riesgo y reversa, porque cablearlo es un cambio de producción fuera del push libre (fuente: alcance). Sin respuesta, no cablees nada. · hecho: `git log -1 -- .planning/STATE.md` muestra el commit con la decisión del dueño en § Todos.
+Hecho de la próxima sesión: comuna medida para gemini-decision-1 en al menos una rama, y la decisión del dueño sobre cablear o no registrada en STATE.
+</proximo_paso>
